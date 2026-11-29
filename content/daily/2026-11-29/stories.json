@@ -1,116 +1,103 @@
 {
  "lead": {
-  "kicker": "Last Call",
-  "headline": "Bad things grabbed the Finest’s running back first",
-  "dek": "The best answer for Santa Clara’s Finest’s hole at running back was Chris Rodriguez Jr. At Sun 8:20 AM, Bad things man bad things, the team the Finest are trying to catch, added him. The Finest answered ten minutes later with Aaron Jones Sr.",
-  "matchup_key": "w12-m4",
-  "roster_ids": [5, 7, 3, 4],
-  "pull": "The Finest needed a running back. Their opponent went and got him.",
+  "kicker": "After the Early Games",
+  "headline": "Maye flips it. Cherry Blossom’s two receivers never played.",
+  "dek": "Cherry Blossom led 71.72 to 57.7 this morning. Then the early games happened, Tee Higgins and Parker Washington put up two zeros from Cherry Blossom’s starting lineup, and Maye I touch your TDs? came back to lead 118.42 to 100.64. Maye is now 99.7% to win.",
+  "matchup_key": "w12-m2",
+  "by_roster_id": 3,
+  "roster_ids": [3, 4, 7, 5],
+  "pull": "Two starting receivers. Two zeros. One player left.",
   "body": [
-   "This morning’s brief said the Finest’s cleanest fix at running back was Chris Rodriguez Jr., unrostered, projecting 16.06, added 255,681 times across Sleeper. Somebody in R.A.T.S. was listening. At Sun 8:20 AM it was Bad things man bad things, the Finest’s opponent today, who added Rodriguez, dropped Jordyn Tyson and slid the new guy straight into its FLEX. That isn’t a waiver claim. That’s a blocking assignment.",
-   "The Finest answered at Sun 8:30 AM: Aaron Jones Sr. in, Ryan Flournoy out. Bhayshul Tuten is out of the lineup now, with Jones and Cam Skattebo (16.15) at running back. The hole is filled. It’s just filled with 11.15 projected points instead of 16.06, a 4.91-point difference that went to the other sideline. Every starter the Finest have is now a real player, and nine of them are still to play.",
-   "Where it stands: Bad things leads 36.4 to 26.2, with eight starters left. Live projection: Bad things 163.0, the Finest 150.0. Bad things is 63.5% to win. For a 3-8 team at 25.7% playoff odds, 36.5% is a real shot, and Joe Burrow (22.63) is the reason to keep watching. But Bad things just got deeper on purpose, and that matters.",
-   "The other half of the race got easier. Tee Higgins went from Questionable to Out, so Cherry Blossom now has two Out receivers in its starting lineup and five starters left, two of them the Out receivers. Maye I touch your TDs? trails 71.72 to 57.7 with eight to play, projects 158.4 to 136.25 and is now 76.9% to win, up from 65.8% this morning. Tre Tucker (7.38) can cover one slot through Sun 5:20 PM. The other slot has no answer on the bench.",
-   "My read hasn’t changed, it’s just firmer: Maye beats a Cherry Blossom team that is running out of bodies, the Finest put up a fight with nine starters and come up short against a Bad things team that just took their best option off the board. If that lands, Maye goes to 4-8, the Finest to 3-9, and Maye’s 70.8% playoff odds start looking like a seat with its name on it."
+   "I’ve covered this team all season, and I’ve never written a sentence this pleasant: Maye I touch your TDs? is winning, and it isn’t close. This morning it trailed Cherry Blossom 71.72 to 57.7. After the early window it leads 118.42 to 100.64. That’s a 31.8-point swing in one afternoon, and Maye’s win odds went from 76.9% at last call to 99.7% now.",
+   "Here is the busted lineup, and it’s a big one. Tee Higgins and Parker Washington were both listed Out, both stayed in Cherry Blossom’s WR slots, and both of their games are final. Two starters, zero points each. Tre Tucker is still sitting on the bench, and the wire had Jakobi Meyers (12.35 projected) this morning. Instead Cherry Blossom played the early games with nine starters, and its live projection is now 116.21.",
+   "Maye didn’t need the help, but it took it. Cam Ward scored 24.42 against a 13.19 projection. Zay Flowers put up 22.0 in the FLEX, Amon-Ra St. Brown 21.6, Emmett Johnson 19.6 and Christian Watson 16.5. Maye still has five players going: Washington Commanders D/ST is playing now, Fernando Mendoza, Harold Fannin Jr. and Matt Gay go Sun 5:20 PM, and Bucky Irving goes Mon 5:15 PM. Live projection: 176.24.",
+   "Cherry Blossom has one player left, Christian McCaffrey, with 3.5 points so far and 15.57 projected to come. It trails by 17.78. That isn’t a deficit you chase with one running back. That’s a deficit you file.",
+   "And the other half of the playoff race went Maye’s way too. Bad things man bad things leads Santa Clara’s Finest 129.18 to 103.04 and is 98.4% to win. Both 3-8 teams chasing that last seat woke up alive this morning. If this holds, Maye goes to 4-8 and the Finest to 3-9, and the race has a leader."
   ]
  },
  "quick_hits": [
   {
-   "kicker": "Developing",
-   "headline": "Cherry Blossom is down two receivers now",
-   "roster_ids": [4, 3],
-   "body": "Tee Higgins and Parker Washington are both Out and both still in Cherry Blossom’s WR slots. Tucker (7.38) covers one through Sun 5:20 PM. For the other, the wire has Jakobi Meyers (12.35), Josh Cameron (9.38) and Brian Thomas Jr. (7.35), all unrostered and all locking at Sun 10:00 AM. Cherry Blossom leads by 14.02 and is 23.1% to win; a full lineup is how that number climbs."
+   "kicker": "Still in Doubt",
+   "headline": "Big Stric leads AB81, and has only Jeanty left",
+   "roster_ids": [1, 8],
+   "body": "Big Stric Energy leads 82.06 to 79.3, the only matchup where the trailing team is the favorite. AB81 has Jaxon Smith-Njigba (2.7 so far, 24.0 projected) and Rhamondre Stevenson (5.7) still playing and is 83.1% to win. Big Stric has Ashton Jeanty at Sun 5:20 PM and a 2.76-point cushion that JSN can erase on one catch."
   },
   {
-   "kicker": "Developing",
-   "headline": "AB81 still has Herbert at QB, Darnold until 1:25",
-   "roster_ids": [8, 1],
-   "body": "Justin Herbert is Out and still in AB81’s first QB slot. Sam Darnold projects 15.5 and doesn’t lock until Sun 1:25 PM, so there’s time. With him in, AB81 projects 142.49 to Big Stric’s 114.56 and is 80.2% to win. George Kittle (10.93) over Mark Andrews (7.98) is worth a look while they’re in there."
+   "kicker": "Busted Lineup",
+   "headline": "AB81 started Herbert. Cost so far: 1.12.",
+   "roster_ids": [8],
+   "body": "Justin Herbert is Out, stayed in AB81’s first QB slot and locked in when his game kicked off at Sun 1:05 PM. That’s a zero at quarterback in the one matchup still in doubt. The comic relief: Sam Darnold, the bench answer, has 1.12 so far. AB81 trails by 2.76, so every one of those points would have counted."
   },
   {
    "kicker": "Bench Watch",
-   "headline": "AB81’s bench already has 43.0",
-   "roster_ids": [8],
-   "body": "DeVonta Smith scored 43.0 on AB81’s bench. In the lineup, Germie Bernard got 6.8 and Rico Dowdle 6.4. AB81 leads anyway, 34.3 to 24.44, which tells you how Big Stric’s Thursday went."
+   "headline": "The Finest left Blake Corum’s 28.5 on the bench",
+   "roster_ids": [7, 5],
+   "body": "Blake Corum scored 28.5 on the Finest’s bench. In the lineup, Colston Loveland (now listed Out) has -0.5 in the FLEX and Cam Skattebo has 7.3 at running back. Corum for Loveland alone is 29.0 points, more than the 26.14 the Finest trail by. They’re 1.6% to win with Baker Mayfield and Stefon Diggs left."
   },
   {
-   "kicker": "Game-Time Thought",
-   "headline": "Maye could still squeeze more out of FLEX",
-   "roster_ids": [3],
-   "body": "Breece Hall (12.57) is in Maye’s FLEX while Drake London (14.62) sits, and both lock at Sun 10:00 AM. At QB, Deshaun Watson is still unrostered at 15.72, 3.39 more than Fernando Mendoza in the same Sun 5:20 PM game. Maye is the favorite either way; a 3-8 team chasing a playoff seat takes every point it can."
-  },
-  {
-   "kicker": "Big Stric",
-   "headline": "Big Stric needs Jefferson and Collins, both",
-   "roster_ids": [1],
-   "body": "Big Stric trails AB81 by 9.86 with six starters left projecting 84.94: Geno Smith, Ashton Jeanty, Nico Collins, Justin Jefferson, Braelon Allen and Jacksonville Jaguars D/ST. It’s 19.8% to win and 3.5% to make the playoffs. Jordan Love’s 10.62 and DK Metcalf’s 12.6 are already on the bench."
+   "kicker": "Move of the Day",
+   "headline": "Rodriguez: 21.8 for Bad things",
+   "roster_ids": [5, 7],
+   "body": "Bad things grabbed Chris Rodriguez Jr. at Sun 8:20 AM, the running back the Finest needed, and he scored 21.8 in its FLEX. The Finest’s answer ten minutes later, Aaron Jones Sr., scored 14.0. Good add, honestly. It just came second, and that’s a 7.8-point gap in a game the Finest are losing."
   },
   {
    "kicker": "Formality",
-   "headline": "Poochinski has three left and a 126.58 cushion",
+   "headline": "Poochinski is at 215.54, and Gibbs did 48.2 of it",
    "roster_ids": [2, 6],
-   "body": "Chase Brown, Chris Olave and San Francisco 49ers D/ST are all Poochinski has to play, and it projects 221.05 to deeboliciouskins’ 165.35. deeboliciouskins has seven starters left, Ja’Marr Chase and Jayden Daniels among them. It is 98% Poochinski."
+   "body": "Jahmyr Gibbs scored 48.2, Javonte Williams 33.3 and Dak Prescott 26.54. Poochinski leads deeboliciouskins 215.54 to 132.1, an 83.44-point margin, with only Seattle Seahawks D/ST still playing. Jonathan Taylor’s 32.9 and D’Andre Swift’s 29.2 would win most weeks for deeboliciouskins. This wasn’t most weeks."
+  },
+  {
+   "kicker": "Big Stric",
+   "headline": "Big Stric’s bench outscored two starters",
+   "roster_ids": [1],
+   "body": "Josh Allen has 5.54 at QB and Rashee Rice 3.9 in the FLEX. On the bench: Jordan Love 10.62 and DK Metcalf 12.6. Big Stric is still ahead, which says something about AB81’s day, but it’s 16.9% to stay there."
   }
  ],
  "previews": {
   "w12-m1": {
-   "headline": "AB81, once Darnold is in",
-   "blurb": "AB81 leads 34.3 to 24.44, projects 142.49 to 114.56 and is 80.2% to win. Big Stric’s six starters need a Jefferson-and-Collins afternoon to catch AB81’s seven.",
+   "headline": "AB81, through JSN",
+   "blurb": "Big Stric leads 82.06 to 79.3 with only Jeanty left. AB81 has JSN and Stevenson playing now, projects 112.4 to 95.47 and is 83.1% to win despite a zero at QB.",
    "pick": 8
   },
   "w12-m2": {
-   "headline": "Maye, and it isn’t close anymore",
-   "blurb": "Cherry Blossom leads 71.72 to 57.7, but Maye has eight starters left and Cherry Blossom has two Out receivers among its five. Maye projects 158.4 to 136.25 and is 76.9% to win.",
+   "headline": "Maye, after a 31.8-point swing",
+   "blurb": "Maye leads 118.42 to 100.64 with five players left. Cherry Blossom has McCaffrey and two zeros at receiver. Maye projects 176.24 to 116.21 and is 99.7% to win.",
    "pick": 3
   },
   "w12-m3": {
-   "headline": "Poochinski, since Thursday",
-   "blurb": "184.64 to 58.06 with three Poochinski starters left. deeboliciouskins projects 165.35 and is 2% to win.",
+   "headline": "Poochinski, by 83.44 and counting",
+   "blurb": "215.54 to 132.1, one Poochinski player left. deeboliciouskins has Jayden Daniels and Drew Stevens playing and 0.0% left in the win column.",
    "pick": 2
   },
   "w12-m4": {
-   "headline": "Bad things, now with Rodriguez",
-   "blurb": "Bad things leads 36.4 to 26.2, added the Finest’s best running back option at Sun 8:20 AM and is 63.5% to win. The Finest have nine starters left and Burrow to lean on.",
+   "headline": "Bad things, with the Rodriguez receipt",
+   "blurb": "Bad things leads 129.18 to 103.04, has three left to the Finest’s two, projects 172.29 to 129.83 and is 98.4% to win. Corum’s 28.5 on the Finest bench is the what-if.",
    "pick": 5
   }
  },
  "decision_notes": {
-  "w12-r4-s5": {
-   "headline": "Cherry Blossom at WR: the wire, before 10",
-   "blurb": "Parker Washington is Out and the bench has no receiver left once Tucker covers Higgins. Jakobi Meyers (12.35) is the best unrostered option, Josh Cameron (9.38) the fallback. Both lock at Sun 10:00 AM."
-  },
-  "w12-r4-s4": {
-   "headline": "Cherry Blossom at WR: Tucker for Higgins",
-   "blurb": "Higgins is now Out. Tucker (7.38) is the bench answer and his game doesn’t start until Sun 5:20 PM, so this one can wait. The other receiver slot can’t."
-  },
-  "w12-r8-s0": {
-   "headline": "AB81 at QB: Darnold, by 1:25",
-   "blurb": "Herbert is Out. Darnold projects 15.5 and plays Sun 1:25 PM. It’s the difference between 80.2% and a fight."
-  },
   "w12-r7-s3": {
-   "headline": "The Finest made the RB call: Tuten out",
-   "blurb": "Tuten is out of the lineup, with Cam Skattebo (16.15) and new add Aaron Jones Sr. (11.15) at running back. Not the 16.06 they wanted, because Bad things got there first."
+   "headline": "The Finest’s RB call: Skattebo for Tuten",
+   "blurb": "Tuten came out, Cam Skattebo got the spot and has 7.3. Aaron Jones Sr. added 14.0 at the other RB slot. Blake Corum scored 28.5 on the bench."
   }
  },
- "alert_notes": {},
+ "alert_notes": {
+  "4": "Started Tee Higgins and Parker Washington, both Out, both games final: two zeros at WR. Now trails Maye by 17.78 with one player left.",
+  "8": "Started Justin Herbert (Out) at QB; the slot locked at Sun 1:05 PM. AB81 trails Big Stric by 2.76 with two players still going."
+ },
  "trending_notes": {
-  "10219": "Added 255,681 times, and in R.A.T.S. by Bad things at Sun 8:20 AM, the Finest’s opponent. Projects 16.06 in Bad things’ FLEX.",
-  "5947": "Added 104,442 times, unrostered, 12.35 projected. Cherry Blossom’s best answer for Parker Washington’s slot, locking at 10.",
-  "13394": "Added 119,972 times, unrostered, 9.38 projected. Cherry Blossom’s fallback at WR.",
-  "11631": "Added 101,345 times, unrostered, 7.35 projected. A third Cherry Blossom option, about what Tucker gives.",
-  "4017": "Added 104,392 times and still unrostered at 15.72, 3.39 more than Maye’s Fernando Mendoza in the same game.",
-  "1373": "Starting at QB for Big Stric Energy at 18.32. Big Stric needs him big.",
-  "5012": "Dropped 38,070 times and starting at tight end for AB81 at 7.98, with Kittle (10.93) on the bench.",
-  "11783": "Dropped by the Finest at Sun 8:30 AM to make room for Aaron Jones Sr."
+  "10219": "Added 337,419 times, and by Bad things at Sun 8:20 AM. Scored 21.8 in its FLEX against the Finest.",
+  "4017": "Added 209,960 times, still unrostered, projects 15.72 in the Sun 5:20 PM game, the same one as Maye’s Fernando Mendoza (12.59).",
+  "1373": "Starting at QB for Big Stric Energy and scored 13.62."
  },
  "move_grades": {
   "2026-11-29-m1": {
    "grade": "A",
-   "blurb": "Bad things added Chris Rodriguez Jr. (16.06) for Jordyn Tyson (11.67) and put him in the FLEX. Better player, and it took the Finest’s best option off the board. Two wins, one move."
+   "blurb": "Chris Rodriguez Jr. for Jordyn Tyson, straight into the FLEX, and Rodriguez scored 21.8. A better player, and it took the Finest’s best option off the board. Two wins, one move."
   },
   "2026-11-29-m2": {
    "grade": "B-",
-   "blurb": "The Finest needed a body at running back and got one: Aaron Jones Sr. (11.15) for Ryan Flournoy. The right call with what was left, ten minutes too late for the better one."
+   "blurb": "Aaron Jones Sr. for Ryan Flournoy. Jones scored 14.0, which is what the move was for. Ten minutes too late for the better option, and the bigger problem turned out to be Corum on the bench."
   }
  },
  "external_facts": [
@@ -119,8 +106,12 @@
    "source": "nflverse schedule, data/raw/games.csv (week 12; ET converted to PT)"
   },
   {
-   "claim": "Computed from facts.json: Rodriguez 16.06 - Jones 11.15 = 4.91; Cherry Blossom lead 71.72 - 57.7 = 14.02; Bad things lead 36.4 - 26.2 = 10.2; AB81 lead 34.3 - 24.44 = 9.86; Poochinski lead 184.64 - 58.06 = 126.58; Watson 15.72 - Mendoza 12.33 = 3.39; moves at Sun 8:20 AM and Sun 8:30 AM are ten minutes apart. Maye's win probability in this morning's earlier edition was 65.8%. If Maye wins and the Finest lose, Maye goes from 3-8 to 4-8 and the Finest to 3-9.",
-   "source": "content/daily/2026-11-29/facts.json and the earlier 2026-11-29 edition"
+   "claim": "From this morning's last-call edition of today's brief: Cherry Blossom led Maye 71.72 to 57.7; Maye was 76.9% to win; Bad things led the Finest 36.4 to 26.2 and was 63.5% to win; AB81 was 80.2% to win; Poochinski was 98% to win; Jakobi Meyers projected 12.35 and was unrostered.",
+   "source": "content/daily/2026-11-29/stories.json, last_call update (commit e443710)"
+  },
+  {
+   "claim": "Computed from facts.json: Maye lead 118.42 - 100.64 = 17.78; swing from -14.02 to +17.78 = 31.8; Bad things lead 129.18 - 103.04 = 26.14; Big Stric lead 82.06 - 79.3 = 2.76; Poochinski lead 215.54 - 132.1 = 83.44; Corum 28.5 minus Loveland -0.5 = 29.0; Rodriguez 21.8 - Jones 14.0 = 7.8. If Maye wins and the Finest lose, Maye goes from 3-8 to 4-8 and the Finest to 3-9.",
+   "source": "content/daily/2026-11-29/facts.json"
   }
  ]
 }
