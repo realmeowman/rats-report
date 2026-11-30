@@ -1,77 +1,71 @@
 {
  "lead": {
-  "kicker": "After the Late Games",
-  "headline": "AB81 posts 139.7 with a zero at QB",
-  "dek": "After the early games AB81 trailed Big Stric Energy 82.06 to 79.3 and had a zero at quarterback. Then Rhamondre Stevenson scored 42.0 and Jaxon Smith-Njigba 26.8. AB81 leads 139.7 to 81.96, a 60.5-point swing in one window, and is 100% to win.",
-  "matchup_key": "w12-m1",
-  "by_roster_id": 8,
-  "roster_ids": [8, 1],
-  "pull": "One window. A 60.5-point swing. A zero at quarterback.",
+  "kicker": "After Sunday Night",
+  "headline": "Down 33.34, the Finest hand Monday to Mayfield",
+  "dek": "Three matchups are done. The fourth comes down to one Monday game: Santa Clara’s Finest trail Bad things man bad things 145.98 to 112.64 and have Baker Mayfield left. Bad things has Chuba Hubbard and Tetairoa McMillan. The Finest are 0.1% to win.",
+  "matchup_key": "w12-m4",
+  "by_roster_id": 7,
+  "roster_ids": [7, 5],
+  "pull": "Mayfield has to beat two Bad things starters by 33.34. He projects 15.53.",
   "body": [
-   "I’ve covered this franchise all season, and I’ve learned not to trust a lead or a deficit until the afternoon games are done. At 1:48 PM AB81 trailed Big Stric Energy 82.06 to 79.3, with Justin Herbert’s zero sitting in its first QB slot. It’s now 139.7 to 81.96. AB81 leads by 57.74 and has nobody left to play. It doesn’t need anybody.",
-   "The afternoon belonged to two players. Rhamondre Stevenson had 5.7 after the early games. He finished with 42.0 in AB81’s FLEX, against a 15.28 projection. Jaxon Smith-Njigba had 2.7 and finished with 26.8. Between them they added 60.4 points this afternoon, which is the whole comeback and then some.",
-   "Here’s the part that makes it absurd. AB81 did this with Herbert, listed Out, at QB. Zero points, locked in at Sun 1:05 PM. Sam Darnold scored 17.04 on the bench. DeVonta Smith scored 43.0 on the bench while Germie Bernard scored 6.8 at WR. AB81 left a small fortune on the pine and still won by a mile. That’s not a lineup. That’s a flex.",
-   "Big Stric Energy has one player left, Ashton Jeanty in the Sun 5:20 PM game, projected for 13.17. It needs 57.74. Its live projection is 95.13. That isn’t a comeback scenario. That’s a weather forecast for a different city.",
-   "If it holds, AB81 goes to 8-4 and Big Stric to 2-10. And the rest of the league is just as settled: Poochinski is final and won, Maye I touch your TDs? already leads Cherry Blossom with four players still to come, and Bad things man bad things is 99.9% to beat Santa Clara’s Finest. The only drama left tonight is the margin."
+   "I’ve covered this franchise all season, so I know what a Monday lifeline looks like. This one is thin. Sunday is over, and Santa Clara’s Finest trail Bad things man bad things 145.98 to 112.64. Of the four R.A.T.S. matchups, this is the only one where the loser hasn’t been decided yet. Technically.",
+   "Here’s the math, and it’s brutal. The Finest have one player left, Baker Mayfield, projected for 15.53. Bad things has two, Chuba Hubbard and Tetairoa McMillan, projected for 29.56 between them. All three play in the same game, Mon 5:15 PM. For the Finest to win, Mayfield has to outscore Hubbard and McMillan combined by more than 33.34. If Bad things’ pair hits its projection, Mayfield needs 62.9. That isn’t a target. That’s a career highlight reel.",
+   "The live projections say the same thing louder: Bad things 175.54, the Finest 128.17. Bad things is 99.9% to win. The Finest are 0.1%.",
+   "And the sting is that the Finest had this closer. Blake Corum scored 28.5 on the bench. Colston Loveland, now Out, scored -0.5 in the FLEX. Swap them and the Finest trail by 4.34 going into Monday, which is a game, not a prayer. Rome Odunze put up 26.7 and Joe Burrow 19.14. It wasn’t enough to cover the hole.",
+   "If it holds, Bad things goes to 9-3 and the Finest to 3-9. That matters because Maye I touch your TDs?, the other 3-8 team in the hunt for the last playoff seat, already has its win locked. The league’s simulations had Maye at 70.8% to make the playoffs entering the week and the Finest at 25.7%. Monday is the Finest’s chance to keep that gap from growing. One QB. One game. 33.34 points."
   ]
  },
  "quick_hits": [
   {
-   "kicker": "Busted Lineup",
-   "headline": "Cherry Blossom is done, and the two zeros stand",
-   "roster_ids": [4, 3],
-   "body": "Cherry Blossom finished at 116.24 with Tee Higgins and Parker Washington, both Out, scoring zero in its WR slots. Maye I touch your TDs? is already ahead at 126.42 and still has Fernando Mendoza, Harold Fannin Jr. and Matt Gay at Sun 5:20 PM plus Bucky Irving at Mon 5:15 PM. Two empty receiver slots in a game you lose. That’s the one that’ll get replayed."
+   "kicker": "Locked",
+   "headline": "Maye’s night window: 35.86 points and a clinch",
+   "roster_ids": [3, 4],
+   "body": "Maye I touch your TDs? had 126.42 after the late games. Fernando Mendoza scored 11.96, Harold Fannin Jr. 10.9 and Matt Gay 13.0 at night, and Maye now leads Cherry Blossom 162.28 to 116.24. Cherry Blossom has nobody left, so Maye has won, with Bucky Irving still to play Mon 5:15 PM. Maye goes to 4-8, Cherry Blossom to 6-6."
   },
   {
-   "kicker": "Playoff Race",
-   "headline": "Maye 4-8, the Finest 3-9, if it holds",
-   "roster_ids": [3, 7],
-   "body": "Maye leads by 10.18 with four players left and is 100% to win. Santa Clara’s Finest trail Bad things by 33.34 with only Baker Mayfield left, projected for 15.43, and are 0.1% to win. Both 3-8 teams chasing that last seat woke up even. They won’t go to bed that way."
+   "kicker": "Busted Lineup",
+   "headline": "Cherry Blossom’s two zeros, final and filed",
+   "roster_ids": [4],
+   "body": "Cherry Blossom started Tee Higgins and Parker Washington, both Out, and got zero from both WR slots. It lost by 46.04. The bench had no rescue either: Tre Tucker scored 3.4 and Puka Nacua 0.0. Two receivers who didn’t play, in a week the fix had to come off the wire. That one goes in the weekly edition’s Busted Lineups, in bold."
+  },
+  {
+   "kicker": "Final",
+   "headline": "AB81 139.7, Big Stric 95.76",
+   "roster_ids": [8, 1],
+   "body": "Ashton Jeanty scored 13.8 for Big Stric Energy at night, beating his 13.17 projection, and it moved the margin from 57.74 to 43.94. AB81 won with Justin Herbert, Out, scoring zero at QB and DeVonta Smith’s 43.0 on the bench. AB81 goes to 8-4. Big Stric goes to 2-10."
+  },
+  {
+   "kicker": "Final",
+   "headline": "Poochinski’s 212.54 holds up",
+   "roster_ids": [2, 6],
+   "body": "Poochinski beat deeboliciouskins 212.54 to 151.76, led by Jahmyr Gibbs’ 48.2 and Javonte Williams’ 33.3. Poochinski goes to 10-2. deeboliciouskins drops to 6-6, level with Cherry Blossom."
   },
   {
    "kicker": "Monday Watch",
    "headline": "Four R.A.T.S. starters, one Monday game",
    "roster_ids": [5, 7, 3],
-   "body": "Monday’s only game, Mon 5:15 PM, carries Bad things’ Chuba Hubbard and Tetairoa McMillan, the Finest’s Mayfield and Maye’s Irving. Bad things has a 33.34-point cushion and a 175.61 live projection. The Finest need Mayfield to outscore both Bad things players by 33.34. Their live projection is 128.07."
-  },
-  {
-   "kicker": "Final",
-   "headline": "Poochinski 212.54, deeboliciouskins 151.76",
-   "roster_ids": [2, 6],
-   "body": "Poochinski is final and won by 60.78. Jahmyr Gibbs scored 48.2, Javonte Williams 33.3 and Dak Prescott 26.54. deeboliciouskins got 32.9 from Jonathan Taylor and 29.2 from D’Andre Swift and still lost by 60.78. If it holds, Poochinski goes to 10-2 and deeboliciouskins to 6-6."
-  },
-  {
-   "kicker": "Bench Watch",
-   "headline": "Corum’s 28.5 sat while Loveland scored -0.5",
-   "roster_ids": [7],
-   "body": "Blake Corum finished with 28.5 on the Finest’s bench. Colston Loveland, now Out, has -0.5 in the FLEX. That swap is 29.0 points. The Finest trail by 33.34, so it wouldn’t have flipped this one on its own, but it would have made Monday interesting. Rome Odunze’s 26.7 deserved better company."
-  },
-  {
-   "kicker": "Big Stric",
-   "headline": "Big Stric’s bench outscored its QB1 again",
-   "roster_ids": [1],
-   "body": "Josh Allen finished with 5.54 at QB while Jordan Love scored 10.62 on the bench. DK Metcalf put up 12.6 on the bench while Rashee Rice scored 3.9 in the FLEX. AB81 was 80.2% to win at last call. Big Stric is 0.0% now. Ashton Jeanty plays for pride."
+   "body": "Mon 5:15 PM carries Bad things’ Hubbard and McMillan, the Finest’s Mayfield and Maye’s Irving. Only one of them can still change a result, and it’s Mayfield. Irving is playing for Maye’s margin; Bad things’ pair is playing to keep a 33.34-point cushion."
   }
  ],
  "previews": {
   "w12-m1": {
-   "headline": "AB81, by 57.74 and done",
-   "blurb": "AB81 leads 139.7 to 81.96 with no one left. Big Stric has Ashton Jeanty at Sun 5:20 PM, projected for 13.17, and a 95.13 live projection. AB81 is 100% to win.",
+   "headline": "Final: AB81 by 43.94",
+   "blurb": "AB81 139.7, Big Stric Energy 95.76. Jeanty’s 13.8 trimmed the margin. Herbert’s zero didn’t matter.",
    "pick": 8
   },
   "w12-m2": {
-   "headline": "Maye, already ahead with four to play",
-   "blurb": "Maye leads 126.42 to 116.24 and Cherry Blossom is finished. Mendoza, Fannin and Gay play Sun 5:20 PM, Irving Mon 5:15 PM. Maye projects 176.38 and is 100% to win.",
+   "headline": "Maye has it, with Irving to come",
+   "blurb": "Maye leads 162.28 to 116.24 and Cherry Blossom is done. Irving plays Mon 5:15 PM, projected for 20.73. Maye’s live projection is 183.01.",
    "pick": 3
   },
   "w12-m3": {
-   "headline": "Poochinski, final, by 60.78",
-   "blurb": "212.54 to 151.76, both sides done. Gibbs’ 48.2 led everybody on the field.",
+   "headline": "Final: Poochinski by 60.78",
+   "blurb": "212.54 to 151.76. Gibbs’ 48.2 led everybody on the field.",
    "pick": 2
   },
   "w12-m4": {
-   "headline": "Bad things, waiting on Monday",
-   "blurb": "Bad things leads 145.98 to 112.64 with Hubbard and McMillan left; the Finest have Mayfield. Bad things projects 175.61 to 128.07 and is 99.9% to win.",
+   "headline": "Bad things, 33.34 up with two left",
+   "blurb": "Bad things leads 145.98 to 112.64 with Hubbard and McMillan to play; the Finest have Mayfield, all Mon 5:15 PM. Bad things projects 175.54 to 128.17 and is 99.9% to win.",
    "pick": 5
   }
  },
@@ -82,37 +76,36 @@
   }
  },
  "alert_notes": {
-  "4": "Started Tee Higgins and Parker Washington, both Out: two zeros at WR. Finished at 116.24 and already trails Maye, which still has four players left.",
-  "8": "Started Justin Herbert (Out) at QB; the slot locked at Sun 1:05 PM. Won anyway: leads Big Stric 139.7 to 81.96 while Sam Darnold scored 17.04 on the bench."
+  "4": "Started Tee Higgins and Parker Washington, both Out: two zeros at WR. Lost to Maye 162.28 to 116.24.",
+  "8": "Started Justin Herbert (Out) at QB; the slot locked at Sun 1:05 PM. Won anyway, 139.7 to 95.76, with Sam Darnold’s 17.04 on the bench."
  },
  "trending_notes": {
-  "10219": "Added 326,772 times, and by Bad things at Sun 8:20 AM. Scored 21.8 in its FLEX against the Finest.",
-  "4017": "Added 215,776 times, still unrostered, projects 15.61 in the Sun 5:20 PM game, the same one as Maye’s Fernando Mendoza (12.19).",
-  "5947": "Added 151,662 times and still unrostered. He was the WR on the wire this morning while Cherry Blossom played two zeros at receiver.",
-  "5012": "Dropped 79,506 times. AB81 started him at TE and he scored 4.0. AB81 won by 57.74 anyway.",
-  "12545": "Dropped 54,432 times, on Bad things’ bench, where he scored 14.22."
+  "10219": "Added 313,191 times, and by Bad things at Sun 8:20 AM. Scored 21.8 in its FLEX, a big part of the 33.34-point cushion the Finest are chasing Monday.",
+  "5947": "Added 144,966 times and still unrostered. Cherry Blossom played two zeros at receiver this week.",
+  "5012": "Dropped 87,129 times. AB81 started him at TE and he scored 4.0. AB81 won by 43.94 anyway.",
+  "12545": "Dropped 61,392 times, on Bad things’ bench, where he scored 14.22."
  },
  "move_grades": {
   "2026-11-29-m1": {
    "grade": "A",
-   "blurb": "Chris Rodriguez Jr. for Jordyn Tyson, straight into the FLEX, and Rodriguez scored 21.8. A better player, and it took the Finest’s best option off the board. Bad things now leads the Finest by 33.34."
+   "blurb": "Chris Rodriguez Jr. for Jordyn Tyson, straight into the FLEX, and Rodriguez scored 21.8. Bad things takes a 33.34-point lead into Monday."
   },
   "2026-11-29-m2": {
    "grade": "B-",
-   "blurb": "Aaron Jones Sr. for Ryan Flournoy. Jones scored 14.0, which is what the move was for. Ten minutes too late for the better option, and the bigger problem turned out to be Corum on the bench."
+   "blurb": "Aaron Jones Sr. for Ryan Flournoy. Jones scored 14.0, which is what the move was for. The bigger problem turned out to be Corum’s 28.5 on the bench."
   }
  },
  "external_facts": [
   {
-   "claim": "Week 12 Sunday kickoffs (Pacific): NO at CIN, BAL at HOU, NYG at IND, TEN at JAX, NYJ at MIA, ATL at MIN Sun 10:00 AM; NE at LAC Sun 1:05 PM; WAS at ARI, SEA at SF Sun 1:25 PM; LV at CLE Sun 5:20 PM; CAR at TB Mon 5:15 PM.",
+   "claim": "Week 12 kickoffs (Pacific): NE at LAC Sun 1:05 PM; LV at CLE Sun 5:20 PM; CAR at TB Mon 5:15 PM.",
    "source": "nflverse schedule, data/raw/games.csv (week 12; ET converted to PT)"
   },
   {
-   "claim": "From the after_early edition of today's brief (published 1:48 PM): Big Stric Energy led AB81 82.06 to 79.3; Rhamondre Stevenson had 5.7 and Jaxon Smith-Njigba 2.7. From this morning's last-call edition: AB81 was 80.2% to win.",
-   "source": "content/daily/2026-11-29/stories.json, after_early update (commit 30c22ab)"
+   "claim": "From the after_late edition of today's brief (published 4:49 PM): Maye I touch your TDs? led Cherry Blossom 126.42 to 116.24; AB81 led Big Stric Energy 139.7 to 81.96, a margin of 57.74.",
+   "source": "content/daily/2026-11-29/stories.json, after_late update (commit a309f6b)"
   },
   {
-   "claim": "Computed from facts.json: AB81 lead 139.7 - 81.96 = 57.74; swing from -2.76 to +57.74 = 60.5; Stevenson 42.0 - 5.7 = 36.3 plus JSN 26.8 - 2.7 = 24.1 is 60.4; Maye lead 126.42 - 116.24 = 10.18; Bad things lead 145.98 - 112.64 = 33.34; Poochinski margin 212.54 - 151.76 = 60.78; Corum 28.5 minus Loveland -0.5 = 29.0. If current leaders win: AB81 7-4 to 8-4, Big Stric 2-9 to 2-10, Maye 3-8 to 4-8, Cherry Blossom 6-5 to 6-6, Poochinski 9-2 to 10-2, deeboliciouskins 6-5 to 6-6, Santa Clara's Finest 3-8 to 3-9.",
+   "claim": "Computed from facts.json: Bad things lead 145.98 - 112.64 = 33.34; Hubbard 15.46 + McMillan 14.1 = 29.56; 33.34 + 29.56 = 62.9; with Corum (28.5) for Loveland (-0.5), a 29.0 swap, the Finest would trail by 33.34 - 29.0 = 4.34; Maye night window Mendoza 11.96 + Fannin 10.9 + Gay 13.0 = 35.86; Maye margin 162.28 - 116.24 = 46.04; AB81 margin 139.7 - 95.76 = 43.94; Poochinski margin 212.54 - 151.76 = 60.78. Records if current leaders win: AB81 7-4 to 8-4, Big Stric 2-9 to 2-10, Maye 3-8 to 4-8, Cherry Blossom 6-5 to 6-6, Poochinski 9-2 to 10-2, deeboliciouskins 6-5 to 6-6, Bad things 8-3 to 9-3, Santa Clara's Finest 3-8 to 3-9.",
    "source": "content/daily/2026-11-29/facts.json"
   }
  ]
