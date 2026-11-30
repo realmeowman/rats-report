@@ -1,0 +1,97 @@
+{
+ "lead": {
+  "kicker": "Monday Night Math",
+  "headline": "Maye banked its win. The Finest need a Monday miracle.",
+  "dek": "Two 3-8 teams entered Week 12 chasing the last playoff seat. Maye I touch your TDs? has already beaten Cherry Blossom. Santa Clara’s Finest trail Bad things man bad things by 33.34 with one player left, and are 0.1% to win.",
+  "matchup_key": "w12-m4",
+  "roster_ids": [7, 3, 5],
+  "pull": "Mayfield has to outscore two Bad things starters by more than 33.34. He projects 15.53.",
+  "body": [
+   "Sunday settled three of the four R.A.T.S. matchups, and the most important result wasn’t the biggest score. It was Maye I touch your TDs? beating Cherry Blossom 162.28 to 116.24. That puts Maye at 4-8 with Bucky Irving still to play, and it hands all the pressure to the one team that matters to Maye: Santa Clara’s Finest.",
+   "Here is the race, per the league’s simulations entering the week. Five teams were already at 100% to make the playoffs. Maye was at 70.8%. The Finest were at 25.7%. Big Stric Energy was at 3.5%. That’s a two-team fight for the last seat, and only one of the two did its job this weekend.",
+   "The Finest still have Monday, in theory. They trail Bad things man bad things 145.98 to 112.64. Their last player is Baker Mayfield, projected for 15.53. Bad things has Chuba Hubbard and Tetairoa McMillan, projected for 29.56 between them, and all three play in the same game at 5:15 PM. Mayfield has to beat that pair by more than 33.34. If they hit their projections, he needs 62.9. The live projections say 175.54 to 128.17, and the win odds say 99.9% to 0.1%.",
+   "The stars weren’t the problem. Rome Odunze scored 26.7 and Joe Burrow 19.14. The hole was everywhere else: Colston Loveland -0.5 in the FLEX, Isaiah Likely 4.0 at TE, the Houston Texans D/ST 3.0. Three slots, 6.5 points combined. Against a team with Bijan Robinson’s 26.3 and Chris Rodriguez Jr.’s 21.8, that’s not a lineup. That’s a donation.",
+   "My read: Monday can’t end the Finest’s season, but it can make the climb a lot steeper. A loss drops them to 3-9, a full game behind Maye. Root for Mayfield if you’re the Finest. Everyone else in the hunt for that seat is rooting for Hubbard and McMillan to show up and cash a meaningless 9-3."
+  ]
+ },
+ "quick_hits": [
+  {
+   "kicker": "Lucky Charms",
+   "headline": "AB81 keeps winning with its hands tied",
+   "roster_ids": [8, 1],
+   "body": "AB81 beat Big Stric Energy 139.7 to 95.76 with a zero at QB (Justin Herbert, Out) and DeVonta Smith’s 43.0 on the bench. Rhamondre Stevenson’s 42.0 in the FLEX did the heavy lifting. AB81 goes to 8-4 with a 30-47 all-play record and a league-high +2.7 luck rating. The wins are real. The team, I’m less sure about."
+  },
+  {
+   "kicker": "QB Gap",
+   "headline": "deeboliciouskins’ quarterbacks: 15.26 points",
+   "roster_ids": [6, 2],
+   "body": "Patrick Mahomes scored 7.16 and Jayden Daniels 8.1. Poochinski’s pair, Caleb Williams and Dak Prescott, scored 51.84. That gap is most of a 60.78-point loss. T.J. Hockenson’s 18.3 and the Minnesota Vikings D/ST’s 19.0 sat on the bench, too. deeboliciouskins falls to 6-6."
+  },
+  {
+   "kicker": "Busted Lineups",
+   "headline": "Three starters who never played, zero results changed",
+   "roster_ids": [4, 8],
+   "body": "The weekend’s final busted tally: Cherry Blossom started Tee Higgins and Parker Washington, AB81 started Justin Herbert, all three Out. Cherry Blossom lost by 46.04 and its only WR on the bench, Tre Tucker, scored 3.4, so no swap saves it. AB81 won anyway. Cherry Blossom drops to 6-6, level with deeboliciouskins."
+  },
+  {
+   "kicker": "Rock Bottom",
+   "headline": "Big Stric’s Josh Allen: 5.54 on a 20.18 projection",
+   "roster_ids": [1],
+   "body": "Big Stric Energy needed its star and got 5.54 from Josh Allen and 0.7 from Saquon Barkley. Jordan Love scored 10.62 on the bench. Big Stric goes to 2-10 with 3.5% playoff odds entering the week. At this point that’s not a number. It’s a rounding courtesy."
+  },
+  {
+   "kicker": "Monday Watch",
+   "headline": "Four R.A.T.S. starters, one game, 5:15 PM",
+   "roster_ids": [3, 5, 7],
+   "body": "Bucky Irving (Maye, projected 20.73) plays for margin. Hubbard and McMillan (Bad things) play to protect a 33.34-point cushion. Mayfield (the Finest) plays for a season. The weekly edition publishes tonight after the final whistle."
+  }
+ ],
+ "previews": {
+  "w12-m1": {
+   "headline": "Final: AB81 by 43.94",
+   "blurb": "AB81 139.7, Big Stric Energy 95.76. Stevenson’s 42.0 covered for a zero at QB.",
+   "pick": 8
+  },
+  "w12-m2": {
+   "headline": "Maye has it, Irving still to come",
+   "blurb": "Maye leads 162.28 to 116.24 and Cherry Blossom is done. Irving projects 20.73; Maye’s live projection is 183.01.",
+   "pick": 3
+  },
+  "w12-m3": {
+   "headline": "Final: Poochinski by 60.78",
+   "blurb": "212.54 to 151.76. Jahmyr Gibbs’ 48.2 and Javonte Williams’ 33.3 led the rout; Poochinski goes to 10-2.",
+   "pick": 2
+  },
+  "w12-m4": {
+   "headline": "Bad things, 33.34 up with two left",
+   "blurb": "Hubbard and McMillan against Mayfield, all at 5:15 PM. Bad things projects 175.54 to 128.17 and is 99.9% to win.",
+   "pick": 5
+  }
+ },
+ "alert_notes": {
+  "4": "Started Tee Higgins and Parker Washington, both Out: two zeros at WR. Lost to Maye 162.28 to 116.24; the bench’s lone receiver scored 3.4.",
+  "8": "Started Justin Herbert (Out) at QB. Won anyway, 139.7 to 95.76, with Sam Darnold’s 17.04 on the bench."
+ },
+ "trending_notes": {
+  "5947": "Jakobi Meyers: added 132,828 times and still unrostered. Cherry Blossom just played two zeros at receiver and has Puka Nacua on IR.",
+  "2505": "Darren Waller: the most-added player in football, 467,289 times, and unrostered here. Cherry Blossom has Brock Bowers Out behind Travis Kelce.",
+  "4017": "Deshaun Watson: added 193,456 times and dropped 149,080, Questionable, unrostered. In a two-QB league, someone will kick the tires.",
+  "11783": "Ryan Flournoy: dropped 118,936 times, including by Santa Clara’s Finest on Sunday for Aaron Jones Sr.",
+  "10219": "Chris Rodriguez Jr.: added 285,705 times, and Bad things got there first. 21.8 in the FLEX this week."
+ },
+ "move_grades": {},
+ "external_facts": [
+  {
+   "claim": "Week 12 Monday game: CAR at TB, Mon 5:15 PM Pacific.",
+   "source": "nflverse schedule, data/raw/games.csv (week 12; ET converted to PT)"
+  },
+  {
+   "claim": "Ryan Flournoy was dropped by Santa Clara's Finest for Aaron Jones Sr. on Sunday.",
+   "source": "content/daily/2026-11-29/facts.json new_moves (move 2026-11-29-m2)"
+  },
+  {
+   "claim": "Computed from facts.json: Bad things lead 145.98 - 112.64 = 33.34; Hubbard 15.46 + McMillan 14.1 = 29.56; 33.34 + 29.56 = 62.9; Finest Loveland -0.5 + Likely 4.0 + Texans D/ST 3.0 = 6.5; deeboliciouskins QBs 7.16 + 8.1 = 15.26; Poochinski QBs 25.3 + 26.54 = 51.84; margins AB81 139.7 - 95.76 = 43.94, Maye 162.28 - 116.24 = 46.04, Poochinski 212.54 - 151.76 = 60.78. Records after Week 12 results: AB81 7-4 to 8-4, Big Stric 2-9 to 2-10, Maye 3-8 to 4-8, Cherry Blossom 6-5 to 6-6, Poochinski 9-2 to 10-2, deeboliciouskins 6-5 to 6-6, Bad things 8-3 to 9-3 if it holds, Santa Clara's Finest 3-8 to 3-9 if it loses.",
+   "source": "content/daily/2026-11-30/facts.json"
+  }
+ ]
+}
