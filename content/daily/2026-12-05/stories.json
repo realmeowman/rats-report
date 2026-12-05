@@ -1,0 +1,127 @@
+{
+ "lead": {
+  "kicker": "Upset Alert",
+  "headline": "Three Thursday leads, three underdogs, one playoff seat",
+  "dek": "Santa Clara’s Finest, deeboliciouskins and AB81 all lead after Thursday night, and all three are projected to lose. The Finest’s lead got shakier overnight: Bhayshul Tuten is Out and Joe Burrow is back on the injury report, with the last playoff seat on the line.",
+  "matchup_key": "w13-m3",
+  "roster_ids": [7, 3, 6, 5, 8, 2],
+  "pull": "Three teams lead. Three teams are underdogs. Thursday was the head start. Sunday is the race.",
+  "body": [
+   "Three R.A.T.S. teams woke up Saturday with a lead, and all three are underdogs. Santa Clara’s Finest lead Maye I touch your TDs? 32.0 to 6.0. deeboliciouskins leads Bad things man bad things 22.2 to 0.0. AB81 leads 10-2 Poochinski 12.74 to 0.0. Their win probabilities: 28.6%, 35.5% and 34.5%. Only Big Stric Energy, up 9.2 to 6.4 on Cherry Blossom, has the lead and the favorite tag, at 61.2%. Thursday’s points are banked. Sunday’s are still projections, and the projections like the teams that are trailing.",
+   "Start with the matchup of the week, because it’s the only one with a playoff seat attached. The Finest’s 26.0-point cushion got worse overnight. Bhayshul Tuten is now Out with the ankle, Cam Skattebo is Out with a calf, and the last option at flex is Denzel Boston (9.1), who is Questionable with a quad. Then the bigger one: Joe Burrow, off the injury report yesterday, is back on it. Questionable, ankle, 20.26 projected, with Bryce Young (14.54) behind him. That call is due Sun 1:25 PM. The Finest’s projection fell from 148.31 to 142.55, and Maye’s win probability rose from 67% to 71.4%.",
+   "Maye’s side of the injury report is the same three names. Brock Purdy (20.02) is still Questionable, now listed as personal; Joe Milton (15.23) is the fallback, 4.79 points lighter, due Sun 1:05 PM. Christian Watson (16.92, concussion) or Jaylen Waddle (11.38) at receiver, 5.54 lighter, due Sun 10:00 AM. Harold Fannin Jr. (10.6, concussion) still has no tight end behind him, and Kyle Pitts Sr. (9.86) is still on the wire. The stakes haven’t moved: Maye is 4-8 at 92.4% playoff odds, the Finest 3-9 at 7.6%. Even a Finest win only ties the records, and Maye has 1942.2 points for to the Finest’s 1670.24.",
+   "Upset alert No. 1 is AB81, and it’s the real one. As set, AB81 projects 110.4. Sorted, it projects 156.04, just 3.88 short of Poochinski’s 159.92. The sorting: George Kittle (13.99) for Mark Andrews’ bye. Sam Darnold (19.89) over Justin Herbert (13.67, Questionable, concussion), worth 6.22, and that one can wait until Mon 5:15 PM. And Mike Evans (16.84, Achilles) or DeVonta Smith (15.18, back), both Questionable, into Derrick Henry’s bye spot by Sun 10:00 AM. Poochinski, meanwhile, is basically done: 158.6 as set, 159.92 at best.",
+   "Upset alert No. 2 is deeboliciouskins, and it’s a longer shot. As set, 127.69. Sorted, 152.74, still 12.74 behind Bad things’ 165.48. T.J. Hockenson (10.51) for Tyler Warren’s bye is the easy one. DJ Moore (12.95) can cover Jonathan Taylor’s bye or Malik Nabers’ heel, not both. Bad things has no such problem: James Cook III is off the injury report, and Matthew Golden (16.88, ankle) is the only Questionable starter, with Emeka Egbuka (10.0) healthy behind him.",
+   "My picks: Maye, Poochinski, Bad things, Big Stric. If one of the Thursday leaders holds on, I’m betting it’s AB81. A 12.74-point head start plus a fully sorted lineup is a coin flip with a cushion, and nobody else in this league can say that."
+  ]
+ },
+ "quick_hits": [
+  {
+   "kicker": "Wire Fix Gone",
+   "headline": "Cherry Blossom’s receiver fix just went Out",
+   "roster_ids": [4, 1],
+   "body": "Chimere Dike, yesterday’s best wire answer, is Out with a shoulder and has been dropped 629,631 times across Sleeper. Parker Washington is Out too, Tee Higgins (14.39) is Questionable with a hamstring, and the Baltimore Ravens D/ST are on bye with no defense on the bench. Cherry Blossom projects 129.03 to Big Stric’s 140.88. Treylon Burks (8.26) at receiver cuts that to 3.59, and any wire defense that projects better than that flips it."
+  },
+  {
+   "kicker": "Simplified",
+   "headline": "Barkley is cleared, so Jacobs has one job",
+   "roster_ids": [1],
+   "body": "Saquon Barkley is off the injury report, so Big Stric Energy’s only call is Josh Jacobs (12.66, Questionable, finger) for Braelon Allen, who is on bye. That takes Big Stric from 132.63 to 145.29, due Sun 10:00 AM. A 2-10 team with 0% playoff odds and the best spoiler odds in the league: 61.2%."
+  },
+  {
+   "kicker": "Thursday Ledger",
+   "headline": "Only one Thursday starter beat his projection",
+   "roster_ids": [7, 8, 1, 4],
+   "body": "Nine R.A.T.S. starters played Thursday night and only Kenneth Walker III (19.0 against 17.1) beat his number. The biggest miss was AB81’s Kyren Williams: 2.5 against 12.36. Rashee Rice (9.2 against 13.61) and Travis Kelce (6.4 against 11.76) both came up short, which is why Big Stric leads Cherry Blossom 9.2 to 6.4."
+  },
+  {
+   "kicker": "Insurance",
+   "headline": "Bad things’ backup plan is down to Egbuka",
+   "roster_ids": [5],
+   "body": "James Cook III is off the injury report, so the only open call is Matthew Golden (16.88, ankle). Carnell Tate (13.35) is the higher projection behind him, but he’s Questionable with a shoulder too. Emeka Egbuka (10.0) is the healthy answer. At 9-3, Bad things man bad things projects 165.48 and is a 64.5% favorite."
+  },
+  {
+   "kicker": "Fine Tuning",
+   "headline": "Poochinski’s last call is worth 1.32 points",
+   "roster_ids": [2],
+   "body": "The San Francisco 49ers D/ST (7.96) over the Seattle Seahawks D/ST (6.64). That’s it. Poochinski is 10-2 with 100% playoff odds and projects 158.6 as set. AB81 has to do all the work in this matchup."
+  }
+ ],
+ "previews": {
+  "w13-m1": {
+   "headline": "Big Stric, unless Cherry Blossom shops twice",
+   "blurb": "Big Stric Energy 140.88, Cherry Blossom 129.03, 61.2% Big Stric. Jacobs in for Braelon Allen is Big Stric’s only move. Cherry Blossom needs a receiver and a defense off the wire, and with both it gets close.",
+   "pick": 1
+  },
+  "w13-m2": {
+   "headline": "AB81 leads, and sorted it’s within 3.88",
+   "blurb": "Poochinski 159.92, AB81 143.4, 65.5% Poochinski. AB81 leads 12.74 to 0.0 and has the best upset case of the weekend, but only with Kittle, Darnold and Evans or Smith in. Poochinski is set.",
+   "pick": 2
+  },
+  "w13-m3": {
+   "headline": "Matchup of the week: Finest up 26.0, losing ground",
+   "blurb": "Maye I touch your TDs? 165.48, Santa Clara’s Finest 142.55, 71.4% Maye. Tuten is Out and Burrow is Questionable. Purdy, Watson and Fannin are Questionable on the other side. A Maye win clinches the last playoff seat.",
+   "pick": 3
+  },
+  "w13-m4": {
+   "headline": "deebo up 22.2, Bad things up 15.5 on paper",
+   "blurb": "Bad things man bad things 165.48, deeboliciouskins 149.98, 64.5% Bad things. deebo has two byes and a Questionable Nabers to cover; Bad things has one Questionable receiver and a healthy backup.",
+   "pick": 5
+  }
+ },
+ "decision_notes": {
+  "w13-r7-s0": {
+   "headline": "The Finest at QB: Burrow is back on the report",
+   "blurb": "Joe Burrow (20.26) is Questionable with an ankle. Bryce Young (14.54) is the fallback, 5.72 lighter. Due Sun 1:25 PM. The Finest can’t afford to lose those points, and can’t afford a zero either."
+  },
+  "w13-r7-s8": {
+   "headline": "The Finest at flex: Boston is the last man standing",
+   "blurb": "Bhayshul Tuten and Cam Skattebo are both Out. Denzel Boston (9.1) is Questionable with a quad and is the only option on the bench. Due Sun 10:00 AM. If Boston can’t go, the answer comes off the wire."
+  },
+  "w13-r3-s6": {
+   "headline": "Maye at TE: Pitts is still out there",
+   "blurb": "Harold Fannin Jr. (10.6) is Questionable with a concussion and has no backup. Kyle Pitts Sr. (9.86) is unrostered. With a playoff seat riding on it, I’d swap Malachi Fields (7.92) for Pitts today."
+  },
+  "w13-r3-s0": {
+   "headline": "Maye at QB: Purdy or Milton",
+   "blurb": "Brock Purdy (20.02) is Questionable, listed as personal. Joe Milton (15.23) is 4.79 lighter. Due Sun 1:05 PM."
+  },
+  "w13-r8-s2": {
+   "headline": "AB81 at RB: Evans, Smith or Kittle",
+   "blurb": "Derrick Henry is on bye. The fix runs through the flex: Mike Evans (16.84) or DeVonta Smith (15.18), both Questionable, or George Kittle (13.99) if he isn’t already covering Mark Andrews. Due Sun 10:00 AM."
+  },
+  "w13-r8-s0": {
+   "headline": "AB81 at QB: Darnold over Herbert",
+   "blurb": "Justin Herbert (13.67) is Questionable with a concussion. Sam Darnold (19.89) projects 6.22 more. The deadline is Mon 5:15 PM, but the projection already made the call."
+  },
+  "w13-r4-s10": {
+   "headline": "Cherry Blossom at DEF: Ravens on bye",
+   "blurb": "No defense on the bench. This one has to come off the wire, and against a 140.88 projection every point counts."
+  },
+  "w13-r6-s2": {
+   "headline": "deebo at RB: White, or the Moore shuffle",
+   "blurb": "Jonathan Taylor is on bye. Rachaad White (5.55) is the straight swap. DJ Moore (12.95) is the better play if Nabers is healthy enough to keep his spot. Due Sun 10:00 AM."
+  }
+ },
+ "alert_notes": {},
+ "trending_notes": {
+  "12540": "Chimere Dike: dropped 629,631 times and Out with a shoulder. He was Cherry Blossom’s best receiver fix yesterday. Not anymore.",
+  "8135": "Treylon Burks: added 128,506 times, projects 8.26, unrostered. Cherry Blossom’s best healthy receiver on the trending list.",
+  "12492": "Pat Bryant: added 56,936 times, projects 8.21, unrostered. Cherry Blossom’s second option.",
+  "7553": "Kyle Pitts Sr.: projects 9.86, unrostered. Maye I touch your TDs? has no tight end behind Fannin’s concussion.",
+  "11557": "Joe Milton: Maye’s insurance behind Purdy, added 68,692 times. Projects 15.23.",
+  "JAX": "Jacksonville Jaguars D/ST: dropped 53,496 times across Sleeper, projects 5.72. Still starting for Big Stric Energy.",
+  "5012": "Mark Andrews: on bye and dropped 41,697 times. AB81 has George Kittle (13.99) on the bench."
+ },
+ "move_grades": {},
+ "external_facts": [
+  {
+   "claim": "Yesterday's brief (2026-12-04): Finest projected 148.31, Maye win probability 67%, Joe Burrow off the injury report, Chimere Dike the suggested Cherry Blossom fix.",
+   "source": "content/daily/2026-12-04/facts.json and stories.json"
+  },
+  {
+   "claim": "Computed from facts: 32.0 - 6.0 = 26.0; Purdy 20.02 - Milton 15.23 = 4.79; Watson 16.92 - Waddle 11.38 = 5.54; Burrow 20.26 - Young 14.54 = 5.72; Poochinski 159.92 - AB81 best 156.04 = 3.88; Darnold 19.89 - Herbert 13.67 = 6.22; Bad things 165.48 - deebo best 152.74 = 12.74; Big Stric 140.88 - (Cherry 129.03 + Burks 8.26) = 3.59; 49ers D/ST 7.96 - Seahawks D/ST 6.64 = 1.32; 165.48 - 149.98 = 15.5. Nine Thursday starters: Rice, Kelce, Kyren Williams, Stafford, Emmett Johnson, Walker, Corum, Mahomes, Kansas City Chiefs D/ST.",
+   "source": "content/daily/2026-12-05/facts.json"
+  }
+ ]
+}
