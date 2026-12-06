@@ -2,7 +2,7 @@
  "date": "2026-12-06",
  "since_ms": 1796269631093,
  "last_tx_ms": 1796549045646,
- "last_run": "2026-12-06T08:48-08:00",
+ "last_run": "2026-12-06T13:48-08:00",
  "decisions_by_date": {
   "2026-11-27": {
    "w12-r8-s0": {
@@ -1420,39 +1420,6 @@
      "injury": null
     }
    },
-   "w13-r4-s4": {
-    "roster_id": 4,
-    "slot": "WR",
-    "reason": "injury",
-    "current": {
-     "name": "Tee Higgins",
-     "pos": "WR",
-     "proj": 0.0,
-     "injury": "Out"
-    }
-   },
-   "w13-r4-s5": {
-    "roster_id": 4,
-    "slot": "WR",
-    "reason": "injury",
-    "current": {
-     "name": "Parker Washington",
-     "pos": "WR",
-     "proj": 0.0,
-     "injury": "Out"
-    }
-   },
-   "w13-r8-s0": {
-    "roster_id": 8,
-    "slot": "QB",
-    "reason": "upgrade",
-    "current": {
-     "name": "Justin Herbert",
-     "pos": "QB",
-     "proj": 13.63,
-     "injury": null
-    }
-   },
    "w13-r8-s2": {
     "roster_id": 8,
     "slot": "RB",
@@ -1464,78 +1431,12 @@
      "injury": null
     }
    },
-   "w13-r8-s5": {
-    "roster_id": 8,
-    "slot": "WR",
-    "reason": "upgrade",
-    "current": {
-     "name": "Germie Bernard",
-     "pos": "WR",
-     "proj": 7.14,
-     "injury": null
-    }
-   },
    "w13-r8-s6": {
     "roster_id": 8,
     "slot": "TE",
     "reason": "bye",
     "current": {
      "name": "Mark Andrews",
-     "pos": "TE",
-     "proj": 0.0,
-     "injury": null
-    }
-   },
-   "w13-r8-s8": {
-    "roster_id": 8,
-    "slot": "FLEX",
-    "reason": "upgrade",
-    "current": {
-     "name": "Rico Dowdle",
-     "pos": "RB",
-     "proj": 8.79,
-     "injury": null
-    }
-   },
-   "w13-r7-s8": {
-    "roster_id": 7,
-    "slot": "FLEX",
-    "reason": "injury",
-    "current": {
-     "name": "Bhayshul Tuten",
-     "pos": "RB",
-     "proj": 0.0,
-     "injury": "Out"
-    }
-   },
-   "w13-r5-s5": {
-    "roster_id": 5,
-    "slot": "WR",
-    "reason": "injury",
-    "current": {
-     "name": "Matthew Golden",
-     "pos": "WR",
-     "proj": 17.03,
-     "injury": "Questionable"
-    }
-   },
-   "w13-r6-s2": {
-    "roster_id": 6,
-    "slot": "RB",
-    "reason": "bye",
-    "current": {
-     "name": "Jonathan Taylor",
-     "pos": "RB",
-     "proj": 0.0,
-     "injury": null
-    }
-   },
-   "w13-r6-s6": {
-    "roster_id": 6,
-    "slot": "TE",
-    "reason": "bye",
-    "current": {
-     "name": "Tyler Warren",
      "pos": "TE",
      "proj": 0.0,
      "injury": null
