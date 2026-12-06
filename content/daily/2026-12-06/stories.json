@@ -1,138 +1,134 @@
 {
  "lead": {
   "kicker": "Last Call",
-  "headline": "Maye’s injury report clears. The Finest need a miracle.",
-  "dek": "Brock Purdy and Harold Fannin Jr. are off the report, and Maye I touch your TDs? is 72.7% to win and clinch the last playoff seat. Santa Clara’s Finest lead 32.0 to 6.0, still have Joe Burrow’s ankle to sweat, and need help from the wire, maybe even from a 1:24 AM drop.",
-  "matchup_key": "w13-m3",
-  "roster_ids": [3, 7, 4],
-  "pull": "The Finest have the lead. Maye has the roster.",
+  "headline": "Higgins is out. Cherry Blossom needs two receivers.",
+  "dek": "Tee Higgins went from Questionable to Out after the morning brief, and Cherry Blossom now has two empty WR slots and no receiver on the bench. Big Stric Energy went from 55.1% to 68.5% without lifting a finger. Two wire adds would flip it back.",
+  "matchup_key": "w13-m1",
+  "roster_ids": [4, 1],
+  "pull": "Two WR slots. Zero receivers on the bench. One wire.",
   "body": [
-   "Last call. The first Sunday kickoff is Sun 10:00 AM, and the race for the last R.A.T.S. playoff seat starts with two numbers pointing in opposite directions. Santa Clara’s Finest lead Maye I touch your TDs? 32.0 to 6.0 on Thursday points. The projections finish it 166.52 to 142.01 for Maye. That’s a 26.0-point head start up against a 24.51-point projection gap, and Maye is 72.7% to win.",
-   "Everything that broke overnight broke Maye’s way. Brock Purdy is off the injury report and projects 20.42, so the Joe Milton contingency (15.33) stays on the bench. Harold Fannin Jr. is off it too, at 10.45, so yesterday’s tight end scramble ended without a wire move. One call is left: Christian Watson (17.02, Questionable, concussion) or Jaylen Waddle (11.7), 5.32 points apart, due Sun 10:00 AM. Maye’s win probability was 71.4% yesterday. It only went up.",
-   "The Finest still have two open calls, and neither one is easy. Joe Burrow is still Questionable with the ankle, projecting 20.13, with Bryce Young (14.54) behind him, 5.59 lighter. That one’s due Sun 1:25 PM. At flex, Bhayshul Tuten is Out and the only bench answer is Denzel Boston (9.01, Questionable, quad), due Sun 10:00 AM. The wire has better: Chris Rodriguez Jr. projects 12.65 and Devin Singletary 10.67, both unrostered. Rodriguez over Boston is worth 3.64.",
-   "Then there’s the wrinkle. At 1:24 AM, Cherry Blossom dropped Bo Nix, a quarterback projecting 17.48, to pick up a defense. That’s 1.5 more than Baker Mayfield (15.98) and 2.94 more than Young. If the waiver clock lets anyone get to him before kickoff, he’s the best Burrow insurance in the league, and the team that needs him most is the Finest.",
-   "Do all of it, Rodriguez for Boston and Nix for Mayfield, and the Finest project 147.15. That’s still 19.37 behind Maye. Which is the whole story: the Finest can’t sort their way into this seat. They need Maye’s starters to come up short. The stakes are the same as yesterday. Maye is 4-8 with 92.4% playoff odds, the Finest 3-9 at 7.6%. A Maye win clinches. A Finest win only ties the records, and Maye still has 1942.2 points for to the Finest’s 1670.24.",
-   "My pick is Maye. Thursday gave the Finest the lead. Saturday night gave Maye its quarterback and its tight end back. That’s the better trade."
+   "Last call, take two. The morning brief had Cherry Blossom one receiver away from favorite. Then Tee Higgins, projected 14.29 at 5:42 AM, was ruled Out with the hamstring. Now Cherry Blossom is two receivers away, and the bench has none. Parker Washington is still Out in the other WR slot. Tre Tucker is on bye. Puka Nacua is on IR.",
+   "The math did the rest. Cherry Blossom’s live projection fell from 135.58 to 121.78. Big Stric Energy, which hasn’t made a move since, now projects 141.69 and is 68.5% to win, up from 55.1%. Big Stric leads 9.2 to 6.4 off Thursday. A 2-10 team with 0% playoff odds is suddenly the comfortable side of this matchup.",
+   "Here’s the fix, and it’s a good one. Keenan Allen (9.34) is unrostered and the best healthy receiver on the trending list. Chris Rodriguez Jr. (12.65) is unrostered too. Slide Jameson Williams from flex into the second WR slot, put Rodriguez at flex, Allen at receiver, and Cherry Blossom projects 143.77. That’s 2.08 ahead of Big Stric as it stands. The bench has room to cut: the Baltimore Ravens D/ST and Tre Tucker are both on bye.",
+   "Cherry Blossom already showed it will work the wire on a weekend. It grabbed the Detroit Lions D/ST at 1:24 AM to cover the Ravens’ bye. I’m assuming the receiver calls get made the same way. If they do, this is a coin flip with a Josh Jacobs finger in the middle of it.",
+   "Because Big Stric has its own open call. Jacobs (12.78) is still Questionable and is the only runner who can replace Braelon Allen, who is on bye. Big Stric projects 141.69 with him and 128.91 without. Fully patched, Cherry Blossom beats both numbers.",
+   "Cherry Blossom is 6-6 and already in the playoffs, so this is about seeding and pride. That’s still two empty slots on a playoff team. My pick stays Cherry Blossom, on the assumption the front office fills them before kickoff."
   ]
  },
  "quick_hits": [
   {
-   "kicker": "Coin Flip",
-   "headline": "Cherry Blossom is one receiver from favorite",
-   "roster_ids": [4, 1],
-   "body": "Cherry Blossom’s 1:24 AM move filled the Ravens’ bye with the Detroit Lions D/ST (6.57), and Big Stric Energy’s win probability fell from 61.2% to 55.1%. One hole is left: Parker Washington, Out, in a WR slot with no receiver on the bench. Keenan Allen (9.34) off the wire makes it 144.92 to 140.93 on paper. Slide Jameson Williams to receiver and put Chris Rodriguez Jr. (12.65) at flex, and it’s 148.23."
+   "kicker": "Seat Watch",
+   "headline": "Burrow and Watson clear. Maye still 73.5%.",
+   "roster_ids": [3, 7],
+   "body": "Joe Burrow is off the injury report and projects 19.57 for Santa Clara’s Finest. Christian Watson is off it too, so Maye I touch your TDs? keeps its 17.14 receiver and the Waddle question is gone. Net effect: Maye 166.59, Finest 141.06, Maye up from 72.7% to 73.5%. The Finest still lead 32.0 to 6.0, and a Maye win still clinches the last playoff seat."
   },
   {
-   "kicker": "10:00 AM",
-   "headline": "Big Stric’s whole day is Josh Jacobs’ finger",
-   "roster_ids": [1],
-   "body": "Josh Jacobs (12.72, Questionable, finger) for Braelon Allen, who is on bye, is Big Stric Energy’s only open call, due Sun 10:00 AM. With him it projects 140.93. Without him, 128.21. A 2-10 team with 0% playoff odds is still a 55.1% favorite, and still starting the Jacksonville Jaguars D/ST (5.65), dropped 49,260 times across Sleeper."
+   "kicker": "Finest Flex",
+   "headline": "Boston is healthy. Rodriguez is still better.",
+   "roster_ids": [7],
+   "body": "Bhayshul Tuten is Out at flex. Denzel Boston is off the injury report and projects 8.75. Chris Rodriguez Jr. (12.65) off the wire is 3.9 better and makes it 144.96 to 166.59. That still leaves the Finest 21.63 short on paper, nine players left to Maye’s ten. The Finest need Maye’s starters to miss."
   },
   {
    "kicker": "To-Do List",
-   "headline": "AB81 has four calls and three deadlines",
+   "headline": "AB81’s list got shorter by one injury tag",
    "roster_ids": [8, 2],
-   "body": "George Kittle (14.17) for Mark Andrews’ bye and Mike Evans (17.09, Questionable, Achilles) into the flex for Derrick Henry’s bye, both by Sun 10:00 AM. DeVonta Smith (15.28, Questionable, back) for Germie Bernard (7.14) by Sun 1:05 PM. Sam Darnold (19.15) for Justin Herbert (13.67, Questionable, concussion) by Mon 5:15 PM. Do all four and AB81 projects 142.97 to Poochinski’s 160.93: 33.3%, with a 12.74-point lead in the bank."
+   "body": "Mike Evans is off the report (17.09), so the flex fix for Derrick Henry’s bye is clean. George Kittle (14.17) for Mark Andrews is due Sun 10:00 AM, DeVonta Smith (15.34, Questionable, back) for Germie Bernard by Sun 1:05 PM, and Sam Darnold (19.1) over Justin Herbert by Mon 5:15 PM. Do it all and AB81 projects 142.97 to Poochinski’s 161.54: 32.7%."
   },
   {
    "kicker": "RB Math",
-   "headline": "deebo’s backup plan beats Rachaad White",
+   "headline": "deebo has Nabers back and one runner short",
    "roster_ids": [6, 5],
-   "body": "T.J. Hockenson (10.51) for Tyler Warren is due Sun 1:25 PM, same as the Malik Nabers call (15.3, Questionable, heel). If Nabers plays, DJ Moore (12.95) slides in for Jonathan Taylor’s bye. If he doesn’t, Moore covers Nabers and the RB spot falls to Rachaad White (5.48). Chris Rodriguez Jr. (12.65) off the wire beats that by 7.17."
+   "body": "Malik Nabers is off the injury report and projects 15.3, which takes DJ Moore off the table at running back. Jonathan Taylor’s bye now falls to Rachaad White (5.47), or to Chris Rodriguez Jr. (12.65) off the wire, 7.18 better. T.J. Hockenson (10.51) for Tyler Warren is due Sun 1:25 PM."
   },
   {
-   "kicker": "Insurance",
-   "headline": "Bad things’ last call: Golden or Egbuka",
+   "kicker": "10:00 AM",
+   "headline": "Bad things: Golden or Tate, healthier options now",
    "roster_ids": [5],
-   "body": "Matthew Golden (16.86, Questionable, ankle) is Bad things man bad things’ only open call, due Sun 10:00 AM. Carnell Tate (13.25) is Questionable too, so Emeka Egbuka (10.0) is the healthy answer. At 9-3, Bad things projects 167.09 and is 66.2% against a deebo team that leads 22.2 to 0.0."
+   "body": "Matthew Golden (17.03) is still Questionable with the ankle. Carnell Tate is off the report and projects 13.16, 3.87 lighter, and Emeka Egbuka (10.0) is there too. At 9-3, Bad things man bad things projects 167.35 and is 67.4% against a deebo team that leads 22.2 to 0.0 with seven players left."
   }
  ],
  "previews": {
   "w13-m1": {
-   "headline": "Pick: Cherry Blossom, once it finds a receiver",
-   "blurb": "Big Stric Energy 140.93, Cherry Blossom 135.58, 55.1% Big Stric, with Big Stric up 9.2 to 6.4. Cherry Blossom’s projection still carries a zero at WR. Any healthy receiver off the wire flips it on paper. I’m assuming the call gets made.",
+   "headline": "Pick: Cherry Blossom, if it finds two receivers",
+   "blurb": "Big Stric Energy 141.69, Cherry Blossom 121.78, 68.5% Big Stric, Big Stric up 9.2 to 6.4. Higgins and Washington are both Out with no receiver on the bench. Keenan Allen and Chris Rodriguez Jr. off the wire make it 143.77. I’m assuming the calls get made.",
    "pick": 4
   },
   "w13-m2": {
-   "headline": "Pick: Poochinski, the only team with nothing to do",
-   "blurb": "Poochinski 160.93, AB81 142.97, 66.7% Poochinski. AB81 leads 12.74 to 0.0, but its best possible lineup (155.61) still trails Poochinski as set, and two of the fixes are Questionable.",
+   "headline": "Pick: Poochinski, still nothing to do",
+   "blurb": "Poochinski 161.54, AB81 142.97, 67.3% Poochinski. AB81 leads 12.74 to 0.0 with seven players left and three byes or upgrades to sort. Its best lineup (155.61) still trails Poochinski as set.",
    "pick": 2
   },
   "w13-m3": {
    "headline": "Pick: Maye, and the last playoff seat",
-   "blurb": "Maye I touch your TDs? 166.52, Santa Clara’s Finest 142.01, 72.7% Maye. The Finest lead 32.0 to 6.0. Purdy and Fannin are cleared; Burrow is still Questionable. A Maye win clinches.",
+   "blurb": "Maye I touch your TDs? 166.59, Santa Clara’s Finest 141.06, 73.5% Maye. The Finest lead 32.0 to 6.0. Every Questionable tag in this game has cleared; the Finest are left with the Tuten hole at flex. A Maye win clinches.",
    "pick": 3
   },
   "w13-m4": {
-   "headline": "Pick: Bad things, by 17.4 on paper",
-   "blurb": "Bad things man bad things 167.09, deeboliciouskins 149.69, 66.2% Bad things. deebo leads 22.2 to 0.0 and has byes at RB and TE plus a Questionable Nabers. Bad things has one Questionable receiver and a healthy backup.",
+   "headline": "Pick: Bad things, by 18.8 on paper",
+   "blurb": "Bad things man bad things 167.35, deeboliciouskins 148.55, 67.4% Bad things. deebo leads 22.2 to 0.0 but still has byes at RB and TE to cover. Bad things has eleven players left and a healthy Tate behind Golden.",
    "pick": 5
   }
  },
  "decision_notes": {
-  "w13-r3-s5": {
-   "headline": "Maye at WR: Watson or Waddle, by 10:00 AM",
-   "blurb": "Christian Watson (17.02) is Questionable with a concussion. Jaylen Waddle (11.7) is healthy and 5.32 lighter. With Purdy and Fannin cleared, this is Maye’s last open call before the clinch."
-  },
-  "w13-r7-s0": {
-   "headline": "The Finest at QB: Burrow, Young, or Nix?",
-   "blurb": "Joe Burrow (20.13) is still Questionable with the ankle. Bryce Young (14.54) is 5.59 lighter. Bo Nix (17.48), dropped by Cherry Blossom at 1:24 AM, would be the better fallback if he can be claimed in time. Due Sun 1:25 PM."
-  },
-  "w13-r7-s8": {
-   "headline": "The Finest at flex: Boston or the wire",
-   "blurb": "Bhayshul Tuten is Out. Denzel Boston (9.01) is Questionable with a quad. Chris Rodriguez Jr. (12.65) is unrostered and 3.64 better. I’d make that swap before Sun 10:00 AM."
+  "w13-r4-s4": {
+   "headline": "Cherry Blossom at WR: Higgins is Out",
+   "blurb": "Tee Higgins was ruled Out with the hamstring after the morning brief. No receiver on the bench, so this one goes to the wire: Keenan Allen (9.34) is the best healthy receiver trending, Pat Bryant (8.48) the next."
   },
   "w13-r4-s5": {
-   "headline": "Cherry Blossom at WR: who replaces Washington?",
-   "blurb": "Parker Washington is Out and the bench has no receiver. Keenan Allen (9.34) is the best healthy receiver on the trending list. Chris Rodriguez Jr. (12.65) works too if Jameson Williams moves from flex to receiver. Either one flips the projection."
+   "headline": "Cherry Blossom at WR, again: Washington’s slot",
+   "blurb": "Parker Washington is still Out. Move Jameson Williams from flex to receiver and put Chris Rodriguez Jr. (12.65) at flex. Both fixes together: 143.77, ahead of Big Stric’s 141.69."
   },
   "w13-r4-s10": {
    "headline": "Cherry Blossom at DEF: Lions in, 1:24 AM",
-   "blurb": "The Ravens are on bye, so Cherry Blossom added the Detroit Lions D/ST (6.57) and dropped Bo Nix. Call made, hole filled, and Big Stric’s edge shrank to 55.1%."
-  },
-  "w13-r8-s2": {
-   "headline": "AB81 at RB: Evans in, an RB slides over",
-   "blurb": "Derrick Henry is on bye. Move Rhamondre Stevenson or Rico Dowdle from flex to RB and put Mike Evans (17.09, Questionable, Achilles) at flex. If Evans can’t go, DeVonta Smith takes the flex instead. Due Sun 10:00 AM."
-  },
-  "w13-r8-s5": {
-   "headline": "AB81 at WR: Smith for Bernard",
-   "blurb": "DeVonta Smith (15.28, Questionable, back) projects 8.14 more than Germie Bernard (7.14). Due Sun 1:05 PM. If Smith is active, this is the easiest call on the board."
+   "blurb": "The Ravens are on bye, so Cherry Blossom added the Detroit Lions D/ST (6.58) and dropped Bo Nix. Call made. Proof the front office works the weekend wire."
   },
   "w13-r1-s3": {
    "headline": "Big Stric at RB: Jacobs or nothing",
-   "blurb": "Braelon Allen is on bye and Josh Jacobs (12.72) is Questionable with a finger. Ashton Jeanty is on bye too, so the bench has no other runner. Due Sun 10:00 AM."
+   "blurb": "Braelon Allen and Ashton Jeanty are both on bye. Josh Jacobs (12.78) is Questionable with the finger and the only answer on the bench. Due Sun 10:00 AM."
+  },
+  "w13-r7-s8": {
+   "headline": "The Finest at flex: Boston or the wire",
+   "blurb": "Bhayshul Tuten is Out. Denzel Boston (8.75) is now healthy. Chris Rodriguez Jr. (12.65) is unrostered and 3.9 better. Due Sun 10:00 AM."
+  },
+  "w13-r8-s2": {
+   "headline": "AB81 at RB: Evans, cleared, into the flex",
+   "blurb": "Derrick Henry is on bye. Slide Rhamondre Stevenson or Rico Dowdle to RB and put Mike Evans (17.09), now off the injury report, at flex. Due Sun 10:00 AM."
+  },
+  "w13-r8-s0": {
+   "headline": "AB81 at QB: Darnold over Herbert",
+   "blurb": "Justin Herbert is off the injury report but projects 13.63. Sam Darnold projects 19.1, 5.47 more. That call can wait until Mon 5:15 PM."
   },
   "w13-r6-s2": {
-   "headline": "deebo at RB: Moore shuffle, White, or the wire",
-   "blurb": "Jonathan Taylor is on bye. DJ Moore (12.95) is the best answer if Nabers plays. If not, Chris Rodriguez Jr. (12.65) off the wire beats Rachaad White (5.48) by 7.17."
+   "headline": "deebo at RB: White or the wire",
+   "blurb": "Jonathan Taylor is on bye and Nabers is healthy, so the Moore shuffle is off. Rachaad White (5.47) is the bench answer. Chris Rodriguez Jr. (12.65) beats him by 7.18."
   },
   "w13-r5-s5": {
-   "headline": "Bad things at WR: Golden or Egbuka",
-   "blurb": "Matthew Golden (16.86) is Questionable with an ankle, Carnell Tate (13.25) with a shoulder. Emeka Egbuka (10.0) is the healthy option. Due Sun 10:00 AM."
+   "headline": "Bad things at WR: Golden or Tate",
+   "blurb": "Matthew Golden (17.03) is still Questionable. Carnell Tate (13.16) is cleared and the obvious backup. Due Sun 10:00 AM."
   }
  },
  "alert_notes": {},
  "trending_notes": {
-  "10219": "Chris Rodriguez Jr.: projects 12.65, unrostered, added 88,281 times. The best wire answer for the Finest’s flex, deebo’s RB hole or Cherry Blossom’s flex shuffle.",
-  "6130": "Devin Singletary: the most-added player on Sleeper (951,210), projects 10.67, unrostered. Still beats Denzel Boston and Rachaad White.",
-  "1479": "Keenan Allen: projects 9.34, unrostered. The best healthy receiver on the trending list, and Cherry Blossom has a WR slot to fill.",
-  "12540": "Chimere Dike: now on IR. He was Cherry Blossom’s wire answer two days ago. Dropped 489,537 times since.",
-  "13286": "Jadarian Price: Out with a torn ACL and dropped 1,047,762 times across Sleeper. Still on Poochinski’s bench.",
-  "JAX": "Jacksonville Jaguars D/ST: dropped 49,260 times, projects 5.65, and still starting for Big Stric Energy."
+  "1479": "Keenan Allen: projects 9.34, unrostered, added 105,244 times. Cherry Blossom has two WR slots and no receivers. That’s the whole pitch.",
+  "10219": "Chris Rodriguez Jr.: projects 12.65, unrostered, added 106,407 times. Fits Cherry Blossom’s flex, the Finest’s flex or deebo’s RB hole.",
+  "12492": "Pat Bryant: projects 8.48, unrostered. Cherry Blossom’s second-best receiver option if it wants two real receivers.",
+  "6130": "Devin Singletary: the most-added player on Sleeper (1,100,340), projects 10.2, unrostered. Still beats Denzel Boston and Rachaad White.",
+  "13286": "Jadarian Price: Out with a torn ACL, dropped 1,202,832 times across Sleeper, still on Poochinski’s bench.",
+  "JAX": "Jacksonville Jaguars D/ST: dropped 72,342 times, projects 5.65, still starting for Big Stric Energy."
  },
  "move_grades": {
   "2026-12-06-m1": {
    "grade": "B-",
-   "blurb": "Cherry Blossom needed a defense and got the Lions (6.57) at 1:24 AM, which moved Big Stric’s win probability from 61.2% to 55.1%. The drop is the curious part: Bo Nix projects 17.48 in a two-QB league, and the backup behind Jared Goff and Trevor Lawrence is now Michael Penix Jr. (Questionable, back), while the Ravens D/ST, on bye, stayed on the roster."
+   "blurb": "Cherry Blossom needed a defense and got the Lions (6.58) at 1:24 AM. Fine. The drop was Bo Nix (17.49) in a two-QB league. Michael Penix Jr. is off the injury report now, so the QB room survived it. The receiver room is the problem."
   }
  },
  "external_facts": [
   {
-   "claim": "Yesterday's brief (2026-12-05): Big Stric Energy win probability 61.2%, Maye win probability 71.4%, AB81 sorted lineup within 3.88 of Poochinski, Chimere Dike suggested as Cherry Blossom's receiver fix (2026-12-04).",
-   "source": "content/daily/2026-12-05/facts.json and stories.json"
+   "claim": "Earlier version of today's brief (2026-12-06 last call, generated 5:42 AM, commit 62fd29d): Big Stric Energy win probability 55.1%, Cherry Blossom projection 135.58, Tee Higgins Questionable projecting 14.29, Maye win probability 72.7%.",
+   "source": "git show 62fd29d:content/daily/2026-12-06/facts.json"
   },
   {
-   "claim": "Computed from facts: Watson 17.02 - Waddle 11.7 = 5.32; Burrow 20.13 - Young 14.54 = 5.59; Rodriguez 12.65 - Boston 9.01 = 3.64; Nix 17.48 - Mayfield 15.98 = 1.5; Nix 17.48 - Young 14.54 = 2.94; Finest 142.01 + 3.64 + 1.5 = 147.15; Maye 166.52 - 147.15 = 19.37; Cherry 135.58 + Keenan Allen 9.34 = 144.92; Cherry 135.58 + Rodriguez 12.65 = 148.23; Big Stric 140.93 - Jacobs 12.72 = 128.21; Smith 15.28 - Bernard 7.14 = 8.14; Rodriguez 12.65 - White 5.48 = 7.17; Bad things 167.09 - deebo 149.69 = 17.4.",
+   "claim": "Computed from facts: Cherry 121.78 + Keenan Allen 9.34 + Rodriguez 12.65 = 143.77; 143.77 - 141.69 = 2.08; Big Stric 141.69 - Jacobs 12.78 = 128.91; Finest 141.06 + (12.65 - 8.75 = 3.9) = 144.96; 166.59 - 144.96 = 21.63; Smith 15.34 - Bernard 7.14 = 8.2; Darnold 19.1 - Herbert 13.63 = 5.47; Rodriguez 12.65 - White 5.47 = 7.18; Golden 17.03 - Tate 13.16 = 3.87; Bad things 167.35 - deebo 148.55 = 18.8.",
    "source": "content/daily/2026-12-06/facts.json"
   }
  ]
