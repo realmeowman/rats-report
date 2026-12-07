@@ -1,0 +1,139 @@
+{
+ "lead": {
+  "kicker": "Monday Night Math",
+  "headline": "Tonight decides the top two seeds",
+  "dek": "Poochinski leads AB81 75.66 to 42.9 with four players left to AB81’s one. If the lead holds, Poochinski and Bad things man bad things lock up the top two seeds tonight. If Jaxon Smith-Njigba pulls off a miracle, the race goes to the final week.",
+  "matchup_key": "w13-m2",
+  "by_roster_id": 2,
+  "roster_ids": [
+   2,
+   8,
+   5
+  ],
+  "pull": "AB81 needs 87.48 points from one receiver. Poochinski is 99.5%.",
+  "body": [
+   "Three of this week’s four games are settled and the playoff field is set. One question is left, and it’s worth a lot: who gets the top two seeds, the two spots that skip the first round. The answer runs through tonight’s game, where Poochinski leads AB81 75.66 to 42.9.",
+   "Here’s the math. Poochinski still has Dak Prescott, CeeDee Lamb, Javonte Williams and Brandon Aubrey, projected for 54.72 together. AB81 has Jaxon Smith-Njigba, projected 26.64. If Poochinski’s four just hit their number, JSN has to score 87.48 by himself. The live projection is Poochinski 130.38, AB81 69.54. The model gives Poochinski 99.5%.",
+   "Why it matters. Bad things man bad things is beating deeboliciouskins 153.6 to 100.0 with only Zach Charbonnet and George Pickens left, so call that one a win. If Poochinski holds on, the standings read Poochinski 11-2, Bad things 10-3, AB81 8-5 with one regular-season week left. AB81 can’t catch either of them, and both top seeds are decided tonight. If AB81 pulls off the upset, it’s Poochinski 10-3, Bad things 10-3, AB81 9-4, and week 14 turns into a three-team fight for two seeds.",
+   "AB81 still has two lineup calls to make before the game. Derrick Henry is in the RB slot and Mark Andrews is at TE, both on bye, and nobody on the bench plays tonight. The free-agent pool does have options: Emanuel Wilson, a running back playing tonight, projects 5.78, and tight end AJ Barner projects 8.18. That’s 13.96 projected points against an 87.48 hill. It won’t solve the problem. It makes the problem smaller, and in a 0.5% spot that’s all a front office can do.",
+   "Poochinski has done its work: Jahmyr Gibbs 23.5, Caleb Williams 21.16. AB81 has been the league’s luckiest team all season, with a luck score of +3.3 and a 33-51 all-play record. Tonight it needs all of it at once.",
+   "My pick: Poochinski. The weekly edition lands tonight, as soon as the game is final."
+  ]
+ },
+ "quick_hits": [
+  {
+   "kicker": "Clinched",
+   "headline": "Maye I touch your TDs? takes the last spot",
+   "roster_ids": [
+    3,
+    7
+   ],
+   "body": "The last playoff spot came down to one head-to-head game, and Maye I touch your TDs? won it 174.42 to 149.0. Maye went into the week at 92.4%, the Finest at 7.6%, and with one game left the Finest can’t make up the gap. Brock Purdy scored 29.32 and Cam Ward 26.1. That’s two quarterbacks putting up 55.42 in a two-QB league, which is the whole point of the format."
+  },
+  {
+   "kicker": "Busted",
+   "headline": "Cherry Blossom played with two empty WR slots",
+   "roster_ids": [
+    4,
+    1
+   ],
+   "body": "Tee Higgins and Parker Washington started at WR, both were Out, and both scored 0.0. Cherry Blossom lost to Big Stric Energy 140.54 to 108.48, a 32.06-point margin, and two zeros is a lot to spot anyone. The bench couldn’t have helped either: Puka Nacua on IR, Michael Penix Jr. Out, Brock Bowers and Tre Tucker on bye. Cherry Blossom is in the playoffs anyway, but its receiver room needs work before then."
+  },
+  {
+   "kicker": "Busted",
+   "headline": "AB81 left Kittle’s 14.8 on the bench",
+   "roster_ids": [
+    8
+   ],
+   "body": "Mark Andrews started at TE on bye. George Kittle scored 14.8 on AB81’s bench. DeVonta Smith added 16.0 there too, and Mike Evans 9.4. Kittle wouldn’t have closed a 32.76-point gap by himself, but AB81 now needs a miracle tonight and Kittle’s 14.8 would have made it a smaller one."
+  },
+  {
+   "kicker": "Upset Special",
+   "headline": "Eliminated Big Stric plays spoiler with ten",
+   "roster_ids": [
+    1,
+    4
+   ],
+   "body": "Big Stric Energy has been out of the race for a while, and it still put up 140.54. It did that with Braelon Allen on bye in the RB slot all weekend. Justin Jefferson scored 40.9, more than Cherry Blossom’s two empty WR slots plus its flex Jameson Williams combined. A 2-10 team just picked a fight with a playoff team and won."
+  },
+  {
+   "kicker": "QB Watch",
+   "headline": "deeboliciouskins needs a quarterback",
+   "roster_ids": [
+    6
+   ],
+   "body": "Jayden Daniels scored 0.4 and is now listed Out with an ankle injury. deeboliciouskins has no quarterback on its bench in a two-QB league, and the playoffs start in two weeks. Shedeur Sanders was added 180,568 times on Sleeper this week and is unrostered here. That should be the first waiver claim of the week."
+  },
+  {
+   "kicker": "Bench Envy",
+   "headline": "Carnell Tate scored 30.7 on the bench",
+   "roster_ids": [
+    5
+   ],
+   "body": "Bad things man bad things is beating deeboliciouskins 153.6 to 100.0, so it won’t matter this week, but Carnell Tate scored 30.7 on the Bad things bench and the Chicago Bears D/ST scored 15.0 there. The start/sit calls go back under the microscope when the playoffs start."
+  }
+ ],
+ "previews": {
+  "w13-m1": {
+   "headline": "Final: Big Stric Energy",
+   "blurb": "Big Stric 140.54, Cherry Blossom 108.48. Justin Jefferson 40.9; Cherry Blossom’s two WR slots 0.0.",
+   "pick": 1
+  },
+  "w13-m2": {
+   "headline": "Tonight: Poochinski 99.5%",
+   "blurb": "Poochinski 75.66, AB81 42.9. Prescott, Lamb, Javonte Williams and Aubrey (54.72 projected) vs. Jaxon Smith-Njigba (26.64). A Poochinski win locks up both top seeds.",
+   "pick": 2
+  },
+  "w13-m3": {
+   "headline": "Final: Maye clinches",
+   "blurb": "Maye I touch your TDs? 174.42, Santa Clara’s Finest 149.0. The last playoff spot goes to Maye.",
+   "pick": 3
+  },
+  "w13-m4": {
+   "headline": "Bad things, effectively final",
+   "blurb": "Bad things man bad things 153.6, deeboliciouskins 100.0. Charbonnet vs. Pickens tonight is just for stats. Projection: 169.94 to 113.46.",
+   "pick": 5
+  }
+ },
+ "decision_notes": {
+  "w13-r8-s6": {
+   "headline": "What will AB81 do at TE?",
+   "blurb": "Mark Andrews is at TE on bye. AJ Barner plays tonight, projects 8.18 and is unrostered. If AB81 wants to go down swinging, this is the move I’d make."
+  },
+  "w13-r8-s2": {
+   "headline": "What will AB81 do at RB?",
+   "blurb": "Derrick Henry is in the RB slot on bye and the bench has no running back playing tonight. Emanuel Wilson projects 5.78 and is unrostered. A small gain, but it costs nothing to try."
+  },
+  "w13-r1-s3": {
+   "headline": "Big Stric at RB: the bye that didn’t matter",
+   "blurb": "Braelon Allen sat on bye in the RB slot all weekend, and Big Stric won 140.54 to 108.48 anyway."
+  }
+ },
+ "alert_notes": {
+  "4": "Tee Higgins and Parker Washington started at WR, both Out, both 0.0. Lost to Big Stric Energy 140.54 to 108.48.",
+  "8": "Derrick Henry (RB) and Mark Andrews (TE) are on bye in the lineup, with George Kittle’s 14.8 on the bench. Both slots can still be filled from free agency before tonight’s game.",
+  "7": "Bhayshul Tuten started at flex, Out, 0.0. Lost 174.42 to 149.0, a 25.42-point margin, so the zero didn’t decide it.",
+  "1": "Braelon Allen started at RB on bye. Big Stric won 140.54 to 108.48 anyway."
+ },
+ "trending_notes": {
+  "11435": "Emanuel Wilson: plays tonight, projects 5.78, unrostered, added 632,979 times on Sleeper. A fill for AB81’s Henry slot.",
+  "11603": "AJ Barner: plays tonight, projects 8.18, unrostered. A fill for AB81’s Andrews slot.",
+  "12524": "Shedeur Sanders: added 180,568 times on Sleeper and unrostered here. deeboliciouskins has no backup quarterback behind an Out Jayden Daniels.",
+  "13286": "Jadarian Price: Poochinski’s running back is Out with a knee ACL injury and was dropped 425,619 times on Sleeper. That bench spot could go to a playoff stash."
+ },
+ "move_grades": {},
+ "external_facts": [
+  {
+   "claim": "Monday night game is DAL at SEA (2026-12-07).",
+   "source": "data/raw/games.csv (nflverse schedule)"
+  },
+  {
+   "claim": "League settings: 6 playoff teams, playoffs start week 15, so week 14 is the last regular-season week; with 6 teams in a Sleeper bracket the top two seeds skip the first round.",
+   "source": "data/raw/2026/league.json"
+  },
+  {
+   "claim": "Computed from facts: 75.66 - 42.9 = 32.76; 32.76 + 54.72 = 87.48; 5.78 + 8.18 = 13.96; 140.54 - 108.48 = 32.06; 174.42 - 149.0 = 25.42; 29.32 + 26.1 = 55.42; 153.6 - 100.0 = 53.6. Records after week 13 from the 12-game records: Poochinski 10-2 plus a win = 11-2 (or 10-3 with a loss); Bad things 9-3 plus a win = 10-3; AB81 8-4 = 8-5 or 9-4. Maye 4-8 + win = 5-8; Santa Clara's Finest 3-9 + loss = 3-10, max 4-10 after week 14, so Maye clinched. With a Poochinski win, AB81's best finish (9-5) trails both Poochinski's and Bad things' worst finish (10-4 and 11-3).",
+   "source": "content/daily/2026-12-07/facts.json"
+  }
+ ]
+}
