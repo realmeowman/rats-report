@@ -1,114 +1,106 @@
 {
  "lead": {
-  "kicker": "After the Late Games",
-  "headline": "Jefferson 40.9. Big Stric Energy flips Cherry Blossom.",
-  "dek": "At halftime of the day, Cherry Blossom led by 34.66 with two zeros at receiver. Now Big Stric Energy leads 136.04 to 96.78 and is 99.8% to win. Those two zeros are about to cost a playoff team a game.",
-  "matchup_key": "w13-m1",
-  "by_roster_id": 1,
-  "roster_ids": [1, 4],
-  "pull": "Big Stric scored 87.62 after the early games. Cherry Blossom scored 13.7.",
+  "kicker": "After Sunday Night",
+  "headline": "One game left. AB81 needs 87.49 from it.",
+  "dek": "Three matchups are done. The fourth comes down to Monday night: Poochinski leads AB81 75.66 to 42.9, and Poochinski still has four players in that game. AB81 has one. Poochinski is 99.5%.",
+  "matchup_key": "w13-m2",
+  "by_roster_id": 8,
+  "roster_ids": [8, 2],
+  "pull": "Poochinski’s four Monday players project 54.73. AB81’s one projects 26.65.",
   "body": [
-   "Three hours ago this page said Cherry Blossom was winning with two empty chairs. The chairs are still empty, and Cherry Blossom isn’t winning anymore. Big Stric Energy, the 2-10 team, leads 136.04 to 96.78, a 39.26-point swing in its favor after trailing 83.08 to 48.42 at the 1:48 PM update.",
-   "Justin Jefferson did most of it: 40.9 points against a 17.07 projection. Jordan Love added 24.76, Saquon Barkley 23.8, Josh Allen 22.68. From the early update to now, Big Stric scored 87.62. Cherry Blossom scored 13.7, nearly all of it from Jonah Coleman, who finished at 16.3.",
-   "Now the busted lineup gets its bill. Tee Higgins and Parker Washington started at WR, both were Out, both scored 0.0. Cherry Blossom is losing by 39.26, and it played the whole day with two of its eleven slots at zero. That’s a playoff team, 6-6, handing a game to a team that came into Sunday with 0.0% playoff odds.",
-   "What’s left: one player each on Sunday night. Big Stric has Nico Collins (14.47 projected) for Houston at Pittsburgh. Cherry Blossom has Jaylen Warren (12.9 projected) on the other side of that same game. Warren would have to outscore Collins by 39.26. Live projection: Big Stric 150.51, Cherry Blossom 109.68.",
-   "And Big Stric did it with its own hole. Braelon Allen sat on bye in the RB slot all day, and Dalton Kincaid scored 14.1 on the bench. It didn’t matter. Jefferson covered for everybody.",
-   "My pick stays Big Stric Energy, now at 99.8%. Only the one Sunday-night game stands between Big Stric and its third win."
+   "Sunday is over and the week has exactly one question left. Poochinski leads AB81 75.66 to 42.9, a 32.76-point gap, and the scoreboard hasn’t moved on Poochinski’s side since the morning games ended. It doesn’t need to. Dak Prescott, CeeDee Lamb, Javonte Williams and Brandon Aubrey all play Monday night, projected for 54.73 between them.",
+   "AB81’s Monday roster is one man: Jaxon Smith-Njigba, projected 26.65, on the other side of that same game. Here’s the math, plainly. JSN has to outscore Poochinski’s four by 32.76. If the Poochinski contingent merely hits its projection, AB81 needs 87.49 points out of Monday night. One receiver, asked to be a whole offense.",
+   "How AB81 got here: Sunday night added 1.6 points. Germie Bernard scored 1.3, Rico Dowdle 0.3. Justin Herbert finished at 6.96 and Kyren Williams at 2.5. Rhamondre Stevenson’s 15.6 was the only starter who showed up. Meanwhile DeVonta Smith (16.0), George Kittle (14.8) and Mike Evans (9.4) scored on the bench, and Derrick Henry and Mark Andrews are still sitting in the RB and TE slots on bye.",
+   "That’s the one live wire in this story. Those two bye slots are still open, and the bench has no Monday answer for either one, so the only fix is the wire. Emanuel Wilson, a Monday running back, projects 5.78 and is unrostered. So is AJ Barner, a Monday tight end at 8.18. Together that’s 13.96 projected points, not 87.49. It turns a miracle into a slightly smaller miracle, which in this league counts as strategy.",
+   "Poochinski, for its part, already did the work: Jahmyr Gibbs 23.5, Caleb Williams 21.16, Chase Brown 10.3. Live projection: Poochinski 130.39, AB81 69.55. Both teams have locked up their playoff spots, so the stakes are a win in the standings, not a season. AB81 has been the league’s luckiest team all year (+3.3 in luck, a 33-51 all-play record). Monday night is where luck either holds or sends the bill.",
+   "My pick is Poochinski, 99.5%. If JSN wins this by himself, I’ll write the apology column."
   ]
  },
  "quick_hits": [
   {
-   "kicker": "Monday Math",
-   "headline": "Poochinski’s four Cowboys vs. AB81’s JSN",
-   "roster_ids": [2, 8],
-   "body": "Poochinski leads 75.66 to 41.3 and hasn’t scored since the early update: Dak Prescott, CeeDee Lamb, Javonte Williams and Brandon Aubrey all play Monday in Dallas at Seattle. AB81 has Germie Bernard and Rico Dowdle tonight, then Jaxon Smith-Njigba (26.7 projected) on the other side of that Monday game. Poochinski is 96.2%; it’s the only matchup with real doubt left."
-  },
-  {
-   "kicker": "Final",
-   "headline": "Maye I touch your TDs? finishes at 174.42",
-   "roster_ids": [3, 7],
-   "body": "Every Maye starter has played. Brock Purdy 29.32, Cam Ward 26.1, Drake London 22.8, Bucky Irving 20.8, Will Reichard 13.0. Santa Clara’s Finest climbed to 143.0, but its last player is the Houston Texans D/ST, projected 7.49, and it needs 31.42."
-  },
-  {
-   "kicker": "Busted",
-   "headline": "The Finest: Tuten 0.0, Bryce Young 20.2 on the bench",
-   "roster_ids": [7],
-   "body": "Bhayshul Tuten was Out and stayed in the flex. Bryce Young scored 20.2 on the bench. Rome Odunze (29.9) and Baker Mayfield (20.36) did their part. The Finest came into the day with 7.6% playoff odds and are about to lose to a team they led 32.0 to 6.0 at last call."
-  },
-  {
-   "kicker": "Locked",
-   "headline": "Bad things up 42.68 with two left",
-   "roster_ids": [5, 6],
-   "body": "Bad things man bad things leads deeboliciouskins 142.68 to 100.0, and the comeback the early math predicted happened: Matthew Golden 25.6, Kirk Cousins 22.68, Tetairoa McMillan 22.4. C.J. Stroud plays tonight and Zach Charbonnet on Monday. deebo has only George Pickens (13.45 projected) left. Bad things is at 100.0%."
-  },
-  {
-   "kicker": "Injury Watch",
-   "headline": "Jayden Daniels: 0.4 points, now Out",
-   "roster_ids": [6],
-   "body": "deeboliciouskins started Jayden Daniels at QB. He scored 0.4 and is now listed Out with an ankle injury. Ja’Marr Chase’s 29.2 kept deebo in it for a while. Two-QB league: watch deebo’s quarterback room this week."
+   "kicker": "Busted, Final",
+   "headline": "Cherry Blossom’s empty receivers, final bill: 32.06",
+   "roster_ids": [4, 1],
+   "body": "Big Stric Energy beat Cherry Blossom 140.54 to 108.48 with nobody left to play. Tee Higgins and Parker Washington started at WR, both were Out, both scored 0.0. The bench had no rescue either: Puka Nacua 0.0, Michael Penix Jr. 0.0, Brock Bowers and Tre Tucker on bye. A 6-6 playoff team played the whole day with two of its eleven slots at zero and lost to a team with 0.0% playoff odds."
   },
   {
    "kicker": "Sunday Night",
-   "headline": "Who needs Houston at Pittsburgh",
-   "roster_ids": [1, 4, 8, 5, 7],
-   "body": "Nico Collins (Big Stric), Jaylen Warren (Cherry Blossom), Germie Bernard and Rico Dowdle (AB81), C.J. Stroud (Bad things) and the Houston Texans D/ST (the Finest). Collins vs. Warren is the only head-to-head that could still flip a result, and only by a miracle."
+   "headline": "Warren beats Collins, nothing changes",
+   "roster_ids": [4, 1],
+   "body": "The Sunday-night head-to-head went to Cherry Blossom: Jaylen Warren 11.7, Nico Collins 4.5. That cut 7.2 off the margin. Big Stric still had Justin Jefferson’s 40.9, which is what happens when one receiver outscores two empty slots by himself."
+  },
+  {
+   "kicker": "Final",
+   "headline": "Maye closes it, Finest finish at 149.0",
+   "roster_ids": [3, 7],
+   "body": "Maye I touch your TDs? 174.42, Santa Clara’s Finest 149.0, final. The Houston Texans D/ST added 6.0 on Sunday night for the Finest. Bhayshul Tuten sat at flex, Out, 0.0, and Bryce Young scored 20.2 on the bench. The margin was 25.42, so this one goes down as a loss with a busted lineup rather than a loss because of one."
+  },
+  {
+   "kicker": "Bench Envy",
+   "headline": "Bad things won by 53.6 and benched 30.7",
+   "roster_ids": [5, 6],
+   "body": "Bad things man bad things leads deeboliciouskins 153.6 to 100.0, with C.J. Stroud adding 12.82 on Sunday night. Zach Charbonnet (16.33 projected) and George Pickens (13.46 projected) play Monday for pride only. The funny part: Carnell Tate scored 30.7 on the Bad things bench, and the Chicago Bears D/ST put up 15.0 there too."
+  },
+  {
+   "kicker": "QB Watch",
+   "headline": "deebo’s quarterback room needs a visit",
+   "roster_ids": [6],
+   "body": "Jayden Daniels scored 0.4 and is now listed Out with an ankle injury. In a two-QB league, deeboliciouskins has no quarterback on the bench. That’s the first call of the week for this front office."
+  },
+  {
+   "kicker": "Monday Guide",
+   "headline": "Who’s still playing Monday night",
+   "roster_ids": [2, 8, 5, 6],
+   "body": "Poochinski: Dak Prescott, CeeDee Lamb, Javonte Williams, Brandon Aubrey. AB81: Jaxon Smith-Njigba. Bad things: Zach Charbonnet. deebo: George Pickens. Only one of those rooting interests can still change a result, and it belongs to AB81."
   }
  ],
  "previews": {
   "w13-m1": {
-   "headline": "Pick: Big Stric Energy, 99.8%",
-   "blurb": "Big Stric 136.04, Cherry Blossom 96.78. Nico Collins vs. Jaylen Warren on Sunday night decides nothing unless Warren beats Collins by 39.26. Projection: 150.51 to 109.68.",
+   "headline": "Final: Big Stric Energy",
+   "blurb": "Big Stric 140.54, Cherry Blossom 108.48, nobody left on either side. Justin Jefferson 40.9; Cherry Blossom’s two WR slots 0.0.",
    "pick": 1
   },
   "w13-m2": {
-   "headline": "Pick: Poochinski, but Monday decides it",
-   "blurb": "Poochinski 75.66, AB81 41.3. Poochinski’s four Cowboys project 54.49; AB81’s three left project 42.62. Projection: 130.15 to 83.92, 96.2% Poochinski.",
+   "headline": "Pick: Poochinski, 99.5% into Monday",
+   "blurb": "Poochinski 75.66, AB81 42.9. Poochinski’s four Monday players project 54.73; AB81’s Jaxon Smith-Njigba projects 26.65. Projection: 130.39 to 69.55.",
    "pick": 2
   },
   "w13-m3": {
-   "headline": "Pick: Maye, done at 174.42",
-   "blurb": "Maye I touch your TDs? 174.42 with nobody left. Santa Clara’s Finest 143.0 with the Houston Texans D/ST (7.49 projected) to go.",
+   "headline": "Final: Maye I touch your TDs?",
+   "blurb": "Maye 174.42, Santa Clara’s Finest 149.0. Brock Purdy 29.32, Cam Ward 26.1. The Finest’s Rome Odunze scored 29.9 in a losing effort.",
    "pick": 3
   },
   "w13-m4": {
-   "headline": "Pick: Bad things, comeback complete",
-   "blurb": "Bad things man bad things 142.68, deeboliciouskins 100.0. Projection: 176.01 to 113.45. George Pickens is deebo’s last player.",
+   "headline": "Pick: Bad things, by a lot",
+   "blurb": "Bad things man bad things 153.6, deeboliciouskins 100.0. Charbonnet vs. Pickens on Monday is garbage time. Projection: 169.93 to 113.46.",
    "pick": 5
   }
  },
  "decision_notes": {
-  "w13-r4-s10": {
-   "headline": "Cherry Blossom at DEF: the Lions paid 10.0",
-   "blurb": "The 1:24 AM add, the Detroit Lions D/ST, projected 6.58 and scored 10.0. The one weekend call Cherry Blossom made was a good one. It wasn’t enough."
-  },
-  "w13-r6-s2": {
-   "headline": "deebo at RB: Swift in for Taylor",
-   "blurb": "Jonathan Taylor’s bye went to D’Andre Swift (14.93 projected). Swift finished with 3.5."
-  },
-  "w13-r6-s6": {
-   "headline": "deebo at TE: Hockenson in for Warren",
-   "blurb": "T.J. Hockenson took Tyler Warren’s bye slot and scored 10.8, right on his 10.53 projection."
-  },
-  "w13-r1-s3": {
-   "headline": "Big Stric at RB: Braelon Allen’s bye stood",
-   "blurb": "Braelon Allen stayed in the RB slot on bye. Josh Jacobs (10.7) and Dalton Kincaid (14.1) scored on the bench. Big Stric leads by 39.26 anyway."
-  },
   "w13-r8-s2": {
-   "headline": "AB81 at RB: Henry’s bye stood",
-   "blurb": "Derrick Henry stayed on bye in the RB slot. AB81 trails by 34.36 heading into Monday."
+   "headline": "AB81 at RB: still Henry, still a bye",
+   "blurb": "Derrick Henry is still in the RB slot on bye and the bench has no Monday runner. Emanuel Wilson (5.78 projected, unrostered) plays Monday. In a 32.76-point hole, every point is worth a waiver claim."
   },
   "w13-r8-s6": {
-   "headline": "AB81 at TE: Andrews’ bye stood",
-   "blurb": "Mark Andrews stayed on bye at TE while George Kittle scored 14.8 on the bench. DeVonta Smith added 16.0 there too."
+   "headline": "AB81 at TE: the Andrews slot is still open",
+   "blurb": "Mark Andrews sits at TE on bye. AJ Barner, a Monday tight end, projects 8.18 and is unrostered. It won’t close 32.76 alone, but it’s the last lever AB81 has."
+  },
+  "w13-r1-s3": {
+   "headline": "Big Stric at RB: the bye that didn’t matter",
+   "blurb": "Braelon Allen stayed on bye in the RB slot all weekend. Big Stric won 140.54 to 108.48 anyway."
+  },
+  "w13-r4-s10": {
+   "headline": "Cherry Blossom at DEF: the Lions paid 10.0",
+   "blurb": "The 1:24 AM add, the Detroit Lions D/ST, projected 6.58 and scored 10.0. The best call of Cherry Blossom’s weekend."
   }
  },
  "alert_notes": {
-  "4": "Tee Higgins and Parker Washington started at WR, both Out, both 0.0. Cherry Blossom now trails Big Stric Energy 136.04 to 96.78; Big Stric is 99.8%.",
-  "7": "Bhayshul Tuten started at flex, Out, 0.0, with Bryce Young’s 20.2 on the bench. The Finest trail Maye 174.42 to 143.0."
+  "4": "Tee Higgins and Parker Washington started at WR, both Out, both 0.0. Final: Big Stric Energy 140.54, Cherry Blossom 108.48.",
+  "7": "Bhayshul Tuten started at flex, Out, 0.0. Final: Maye I touch your TDs? 174.42, Santa Clara’s Finest 149.0."
  },
  "trending_notes": {
-  "6130": "Devin Singletary: added 867,312 times on Sleeper, projects 10.26, unrostered. The best runner on the wire for Big Stric’s or AB81’s RB hole.",
-  "1479": "Keenan Allen: projects 9.34, Questionable, unrostered, added 137,004 times. A receiver for a team whose WR slots just went 0.0 and 0.0."
+  "11435": "Emanuel Wilson: plays Monday, projects 5.78, unrostered, added 752,094 times on Sleeper. The most-added Monday running back on the wire, and a fill for AB81’s Henry slot.",
+  "11603": "AJ Barner: plays Monday, projects 8.18, unrostered. A tight end for AB81’s open Andrews slot, if AB81 wants to go down swinging."
  },
  "move_grades": {
   "2026-12-06-m1": {
@@ -118,15 +110,11 @@
  },
  "external_facts": [
   {
-   "claim": "Earlier version of today's brief (after_early, generated 1:48 PM, commit bea2674): Cherry Blossom led Big Stric Energy 83.08 to 48.42; Poochinski led AB81 75.66 to 27.2; Maye led the Finest 164.42 to 122.1; deeboliciouskins led Bad things 85.7 to 67.1.",
-   "source": "git show bea2674:content/daily/2026-12-06/facts.json"
-  },
-  {
    "claim": "Sunday night game is HOU at PIT (2026-12-06); Monday night is DAL at SEA (2026-12-07).",
    "source": "data/raw/games.csv (nflverse schedule)"
   },
   {
-   "claim": "Computed from facts: 136.04 - 96.78 = 39.26; 136.04 - 48.42 = 87.62; 96.78 - 83.08 = 13.7; 83.08 - 48.42 = 34.66; 75.66 - 41.3 = 34.36; 174.42 - 143.0 = 31.42; 142.68 - 100.0 = 42.68; win_prob 0.998 = 99.8%, 0.962 = 96.2%, 1.0 = 100.0%; Big Stric playoff odds 0.0 = 0.0%; Finest playoff odds 0.076 = 7.6%; Finest led Maye 32.0 to 6.0 at last call (commit 8fe2129).",
+   "claim": "Computed from facts: 75.66 - 42.9 = 32.76; 32.76 + 54.73 = 87.49; 5.78 + 8.18 = 13.96; 140.54 - 108.48 = 32.06; 11.7 - 4.5 = 7.2; 174.42 - 149.0 = 25.42; 153.6 - 100.0 = 53.6; Bernard 1.3 + Dowdle 0.3 = 1.6; win_prob 0.995 = 99.5%; Big Stric playoff odds 0.0 = 0.0%.",
    "source": "content/daily/2026-12-06/facts.json"
   }
  ]
