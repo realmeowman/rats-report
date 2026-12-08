@@ -2,7 +2,7 @@
  "publication": "The R.A.T.S. Report",
  "season": "2026",
  "week": 13,
- "generated_at": "2026-12-07T21:42-08:00",
+ "generated_at": "2026-12-08T05:42-08:00",
  "league": {
   "num_teams": 8,
   "format": "2-QB PPR",
@@ -8882,12 +8882,12 @@
     "projected_final_wins": 3.4,
     "games_left": 1,
     "next_week": {
-     "projected": 154.14,
+     "projected": 154.45,
      "lineup": [
       {
        "name": "Josh Allen",
        "pos": "QB",
-       "proj": 20.44,
+       "proj": 20.48,
        "slot": "QB"
       },
       {
@@ -8905,25 +8905,25 @@
       {
        "name": "Saquon Barkley",
        "pos": "RB",
-       "proj": 14.67,
+       "proj": 14.78,
        "slot": "RB"
       },
       {
        "name": "Justin Jefferson",
        "pos": "WR",
-       "proj": 18.07,
+       "proj": 18.08,
        "slot": "WR"
       },
       {
        "name": "Nico Collins",
        "pos": "WR",
-       "proj": 15.87,
+       "proj": 15.88,
        "slot": "WR"
       },
       {
        "name": "Tucker Kraft",
        "pos": "TE",
-       "proj": 10.55,
+       "proj": 10.56,
        "slot": "TE"
       },
       {
@@ -8935,19 +8935,19 @@
       {
        "name": "Jacksonville Jaguars D/ST",
        "pos": "DEF",
-       "proj": 8.31,
+       "proj": 8.27,
        "slot": "DEF"
-      },
-      {
-       "name": "Rashee Rice",
-       "pos": "WR",
-       "proj": 13.18,
-       "slot": "FLEX"
       },
       {
        "name": "Jalen Coker",
        "pos": "WR",
-       "proj": 13.07,
+       "proj": 13.22,
+       "slot": "FLEX"
+      },
+      {
+       "name": "Rashee Rice",
+       "pos": "WR",
+       "proj": 13.2,
        "slot": "FLEX"
       }
      ],
@@ -8971,12 +8971,12 @@
     "projected_final_wins": 11.6,
     "games_left": 1,
     "next_week": {
-     "projected": 131.03,
+     "projected": 131.06,
      "lineup": [
       {
        "name": "Caleb Williams",
        "pos": "QB",
-       "proj": 22.16,
+       "proj": 22.21,
        "slot": "QB"
       },
       {
@@ -8992,19 +8992,19 @@
       {
        "name": "Quinshon Judkins",
        "pos": "RB",
-       "proj": 12.3,
+       "proj": 12.14,
        "slot": "RB"
       },
       {
        "name": "Luther Burden III",
        "pos": "WR",
-       "proj": 16.91,
+       "proj": 16.96,
        "slot": "WR"
       },
       {
        "name": "Chris Olave",
        "pos": "WR",
-       "proj": 13.58,
+       "proj": 13.76,
        "slot": "WR"
       },
       {
@@ -9020,13 +9020,13 @@
       {
        "name": "Seattle Seahawks D/ST",
        "pos": "DEF",
-       "proj": 8.5,
+       "proj": 8.42,
        "slot": "DEF"
       },
       {
        "name": "Chase Brown",
        "pos": "RB",
-       "proj": 10.24,
+       "proj": 10.23,
        "slot": "FLEX"
       },
       {
@@ -9064,7 +9064,7 @@
     "projected_final_wins": 5.6,
     "games_left": 1,
     "next_week": {
-     "projected": 159.87,
+     "projected": 160.74,
      "lineup": [
       {
        "name": "Brock Purdy",
@@ -9087,7 +9087,7 @@
       {
        "name": "Omarion Hampton",
        "pos": "RB",
-       "proj": 12.21,
+       "proj": 12.22,
        "slot": "RB"
       },
       {
@@ -9099,19 +9099,19 @@
       {
        "name": "Zay Flowers",
        "pos": "WR",
-       "proj": 17.07,
+       "proj": 17.09,
        "slot": "WR"
       },
       {
        "name": "Harold Fannin Jr.",
        "pos": "TE",
-       "proj": 10.51,
+       "proj": 10.86,
        "slot": "TE"
       },
       {
        "name": "Will Reichard",
        "pos": "K",
-       "proj": 6.78,
+       "proj": 6.82,
        "slot": "K"
       },
       {
@@ -9129,7 +9129,7 @@
       {
        "name": "Drake London",
        "pos": "WR",
-       "proj": 13.73,
+       "proj": 14.18,
        "slot": "FLEX"
       }
      ],
@@ -9153,7 +9153,7 @@
     "projected_final_wins": 6.5,
     "games_left": 1,
     "next_week": {
-     "projected": 135.43,
+     "projected": 134.44,
      "lineup": [
       {
        "name": "Jared Goff",
@@ -9164,7 +9164,7 @@
       {
        "name": "Trevor Lawrence",
        "pos": "QB",
-       "proj": 18.53,
+       "proj": 18.41,
        "slot": "QB"
       },
       {
@@ -9194,25 +9194,25 @@
       {
        "name": "Travis Kelce",
        "pos": "TE",
-       "proj": 12.69,
+       "proj": 12.7,
        "slot": "TE"
       },
       {
        "name": "Jake Bates",
        "pos": "K",
-       "proj": 8.02,
+       "proj": 7.29,
        "slot": "K"
       },
       {
        "name": "Baltimore Ravens D/ST",
        "pos": "DEF",
-       "proj": 7.81,
+       "proj": 7.73,
        "slot": "DEF"
       },
       {
        "name": "Jaylen Warren",
        "pos": "RB",
-       "proj": 11.77,
+       "proj": 11.7,
        "slot": "FLEX"
       },
       {
@@ -9242,30 +9242,30 @@
     "projected_final_wins": 10.7,
     "games_left": 1,
     "next_week": {
-     "projected": 156.59,
+     "projected": 156.51,
      "lineup": [
       {
        "name": "C.J. Stroud",
        "pos": "QB",
-       "proj": 19.44,
+       "proj": 19.45,
        "slot": "QB"
       },
       {
        "name": "Kirk Cousins",
        "pos": "QB",
-       "proj": 17.41,
+       "proj": 17.42,
        "slot": "QB"
       },
       {
        "name": "Bijan Robinson",
        "pos": "RB",
-       "proj": 19.18,
+       "proj": 18.83,
        "slot": "RB"
       },
       {
        "name": "Chuba Hubbard",
        "pos": "RB",
-       "proj": 18.68,
+       "proj": 18.61,
        "slot": "RB"
       },
       {
@@ -9299,13 +9299,13 @@
       {
        "name": "James Cook III",
        "pos": "RB",
-       "proj": 16.46,
+       "proj": 16.52,
        "slot": "FLEX"
       },
       {
        "name": "Tetairoa McMillan",
        "pos": "WR",
-       "proj": 15.02,
+       "proj": 15.28,
        "slot": "FLEX"
       }
      ],
@@ -9333,7 +9333,7 @@
     "projected_final_wins": 6.4,
     "games_left": 1,
     "next_week": {
-     "projected": 137.09,
+     "projected": 137.23,
      "lineup": [
       {
        "name": "Patrick Mahomes",
@@ -9348,31 +9348,31 @@
       {
        "name": "D'Andre Swift",
        "pos": "RB",
-       "proj": 16.42,
+       "proj": 16.34,
        "slot": "RB"
       },
       {
        "name": "Jonathan Taylor",
        "pos": "RB",
-       "proj": 15.62,
+       "proj": 15.67,
        "slot": "RB"
       },
       {
        "name": "Ja'Marr Chase",
        "pos": "WR",
-       "proj": 17.31,
+       "proj": 17.33,
        "slot": "WR"
       },
       {
        "name": "Malik Nabers",
        "pos": "WR",
-       "proj": 13.11,
+       "proj": 13.25,
        "slot": "WR"
       },
       {
        "name": "T.J. Hockenson",
        "pos": "TE",
-       "proj": 11.2,
+       "proj": 11.21,
        "slot": "TE"
       },
       {
@@ -9424,18 +9424,18 @@
     "projected_final_wins": 3.5,
     "games_left": 1,
     "next_week": {
-     "projected": 150.25,
+     "projected": 150.61,
      "lineup": [
       {
        "name": "Joe Burrow",
        "pos": "QB",
-       "proj": 19.69,
+       "proj": 19.71,
        "slot": "QB"
       },
       {
        "name": "Bryce Young",
        "pos": "QB",
-       "proj": 18.69,
+       "proj": 18.9,
        "slot": "QB"
       },
       {
@@ -9453,37 +9453,37 @@
       {
        "name": "Rome Odunze",
        "pos": "WR",
-       "proj": 14.1,
+       "proj": 14.15,
        "slot": "WR"
       },
       {
        "name": "Garrett Wilson",
        "pos": "WR",
-       "proj": 13.65,
+       "proj": 13.66,
        "slot": "WR"
       },
       {
        "name": "Isaiah Likely",
        "pos": "TE",
-       "proj": 11.85,
+       "proj": 11.96,
        "slot": "TE"
       },
       {
        "name": "Jake Elliott",
        "pos": "K",
-       "proj": 5.77,
+       "proj": 5.85,
        "slot": "K"
       },
       {
        "name": "Houston Texans D/ST",
        "pos": "DEF",
-       "proj": 6.67,
+       "proj": 6.54,
        "slot": "DEF"
       },
       {
        "name": "Stefon Diggs",
        "pos": "WR",
-       "proj": 12.55,
+       "proj": 12.56,
        "slot": "FLEX"
       },
       {
@@ -9513,36 +9513,36 @@
     "projected_final_wins": 8.3,
     "games_left": 1,
     "next_week": {
-     "projected": 151.33,
+     "projected": 151.39,
      "lineup": [
       {
        "name": "Justin Herbert",
        "pos": "QB",
-       "proj": 16.86,
+       "proj": 16.91,
        "slot": "QB"
       },
       {
        "name": "Sam Darnold",
        "pos": "QB",
-       "proj": 16.43,
+       "proj": 16.32,
        "slot": "QB"
       },
       {
        "name": "Rhamondre Stevenson",
        "pos": "RB",
-       "proj": 14.59,
+       "proj": 14.58,
        "slot": "RB"
       },
       {
        "name": "Derrick Henry",
        "pos": "RB",
-       "proj": 14.28,
+       "proj": 14.27,
        "slot": "RB"
       },
       {
        "name": "Jaxon Smith-Njigba",
        "pos": "WR",
-       "proj": 23.58,
+       "proj": 23.54,
        "slot": "WR"
       },
       {
@@ -9560,7 +9560,7 @@
       {
        "name": "Cam Little",
        "pos": "K",
-       "proj": 6.75,
+       "proj": 6.83,
        "slot": "K"
       },
       {
@@ -9572,7 +9572,7 @@
       {
        "name": "DeVonta Smith",
        "pos": "WR",
-       "proj": 14.9,
+       "proj": 15.0,
        "slot": "FLEX"
       },
       {
@@ -9598,15 +9598,15 @@
      2
     ],
     "projected": [
-     154.14,
-     131.03
+     154.45,
+     131.06
     ],
     "win_prob": [
-     0.692,
-     0.308
+     0.694,
+     0.306
     ],
     "favorite": 1,
-    "spread": 23.11
+    "spread": 23.39
    },
    {
     "key": "w14-m4",
@@ -9616,15 +9616,15 @@
      6
     ],
     "projected": [
-     159.87,
-     137.09
+     160.74,
+     137.23
     ],
     "win_prob": [
-     0.69,
-     0.31
+     0.695,
+     0.305
     ],
     "favorite": 3,
-    "spread": 22.78
+    "spread": 23.51
    },
    {
     "key": "w14-m2",
@@ -9634,15 +9634,15 @@
      7
     ],
     "projected": [
-     135.43,
-     150.25
+     134.44,
+     150.61
     ],
     "win_prob": [
-     0.374,
-     0.626
+     0.363,
+     0.637
     ],
     "favorite": 7,
-    "spread": 14.82
+    "spread": 16.17
    },
    {
     "key": "w14-m3",
@@ -9652,15 +9652,15 @@
      8
     ],
     "projected": [
-     156.59,
-     151.33
+     156.51,
+     151.39
     ],
     "win_prob": [
-     0.546,
-     0.454
+     0.544,
+     0.456
     ],
     "favorite": 5,
-    "spread": 5.26
+    "spread": 5.12
    }
   ],
   "next_week_number": 14,
@@ -9720,7 +9720,7 @@
     "ppg": 14.4,
     "ppg_last2": 28.8,
     "td_share_of_points": 0.28,
-    "proj_next": 14.59
+    "proj_next": 14.58
    },
    {
     "player_id": "6794",
@@ -9739,7 +9739,7 @@
     "ppg": 16.51,
     "ppg_last2": 28.15,
     "td_share_of_points": 0.17,
-    "proj_next": 18.07
+    "proj_next": 18.08
    },
    {
     "player_id": "13345",
@@ -9777,7 +9777,7 @@
     "ppg": 10.32,
     "ppg_last2": 14.65,
     "td_share_of_points": 0.1,
-    "proj_next": 8.43
+    "proj_next": 8.4
    },
    {
     "player_id": "9487",
@@ -9796,7 +9796,7 @@
     "ppg": 15.61,
     "ppg_last2": 23.25,
     "td_share_of_points": 0.23,
-    "proj_next": 14.1
+    "proj_next": 14.0
    },
    {
     "player_id": "9753",
@@ -9815,7 +9815,7 @@
     "ppg": 12.28,
     "ppg_last2": 18.25,
     "td_share_of_points": 0.2,
-    "proj_next": 14.19
+    "proj_next": 14.16
    },
    {
     "player_id": "7543",
@@ -9834,7 +9834,7 @@
     "ppg": 10.03,
     "ppg_last2": 12.65,
     "td_share_of_points": 0.0,
-    "proj_next": 9.63
+    "proj_next": 9.55
    },
    {
     "player_id": "12507",
@@ -9853,7 +9853,7 @@
     "ppg": 10.07,
     "ppg_last2": 12.4,
     "td_share_of_points": 0.25,
-    "proj_next": 12.21
+    "proj_next": 12.22
    }
   ],
   "usage_falling": [
@@ -9874,7 +9874,7 @@
     "ppg": 13.62,
     "ppg_last2": 5.6,
     "td_share_of_points": 0.33,
-    "proj_next": 11.21
+    "proj_next": 11.2
    },
    {
     "player_id": "8150",
@@ -9931,7 +9931,7 @@
     "ppg": 12.72,
     "ppg_last2": 7.15,
     "td_share_of_points": 0.12,
-    "proj_next": 10.24
+    "proj_next": 10.23
    },
    {
     "player_id": "9488",
@@ -9950,7 +9950,7 @@
     "ppg": 24.6,
     "ppg_last2": 16.0,
     "td_share_of_points": 0.22,
-    "proj_next": 23.58
+    "proj_next": 23.54
    },
    {
     "player_id": "13346",
@@ -9969,7 +9969,7 @@
     "ppg": 9.84,
     "ppg_last2": 2.75,
     "td_share_of_points": 0.17,
-    "proj_next": 9.98
+    "proj_next": 10.38
    },
    {
     "player_id": "6790",
@@ -9988,7 +9988,7 @@
     "ppg": 16.53,
     "ppg_last2": 16.35,
     "td_share_of_points": 0.36,
-    "proj_next": 16.42
+    "proj_next": 16.34
    },
    {
     "player_id": "11604",
@@ -10077,20 +10077,9 @@
     "name": "Anthony Richardson Sr.",
     "pos": "QB",
     "nfl_team": "IND",
-    "proj_next": 14.6,
+    "proj_next": 14.66,
     "season_points": 19.34,
     "last_week": 0.0,
-    "opps_change": null,
-    "snap_last2": null
-   },
-   {
-    "player_id": "11562",
-    "name": "Spencer Rattler",
-    "pos": "QB",
-    "nfl_team": "NO",
-    "proj_next": 13.71,
-    "season_points": 14.06,
-    "last_week": 14.06,
     "opps_change": null,
     "snap_last2": null
    },
@@ -10099,9 +10088,20 @@
     "name": "Shedeur Sanders",
     "pos": "QB",
     "nfl_team": "CLE",
-    "proj_next": 13.47,
+    "proj_next": 13.83,
     "season_points": 44.62,
     "last_week": 21.86,
+    "opps_change": null,
+    "snap_last2": null
+   },
+   {
+    "player_id": "11562",
+    "name": "Spencer Rattler",
+    "pos": "QB",
+    "nfl_team": "NO",
+    "proj_next": 13.78,
+    "season_points": 14.06,
+    "last_week": 14.06,
     "opps_change": null,
     "snap_last2": null
    },
@@ -10110,20 +10110,9 @@
     "name": "Jacoby Brissett",
     "pos": "QB",
     "nfl_team": "BAL",
-    "proj_next": 12.5,
+    "proj_next": 12.51,
     "season_points": 160.14,
     "last_week": 0.0,
-    "opps_change": null,
-    "snap_last2": null
-   },
-   {
-    "player_id": "11292",
-    "name": "Tommy DeVito",
-    "pos": "QB",
-    "nfl_team": "NE",
-    "proj_next": 12.27,
-    "season_points": 47.8,
-    "last_week": 21.7,
     "opps_change": null,
     "snap_last2": null
    },
@@ -10132,9 +10121,20 @@
     "name": "J.J. McCarthy",
     "pos": "QB",
     "nfl_team": "NYG",
-    "proj_next": 12.25,
+    "proj_next": 12.48,
     "season_points": 96.96,
     "last_week": 16.02,
+    "opps_change": null,
+    "snap_last2": null
+   },
+   {
+    "player_id": "11292",
+    "name": "Tommy DeVito",
+    "pos": "QB",
+    "nfl_team": "NE",
+    "proj_next": 12.28,
+    "season_points": 47.8,
+    "last_week": 21.7,
     "opps_change": null,
     "snap_last2": null
    },
@@ -10143,7 +10143,7 @@
     "name": "Mason Rudolph",
     "pos": "QB",
     "nfl_team": "PIT",
-    "proj_next": 12.09,
+    "proj_next": 11.97,
     "season_points": 25.4,
     "last_week": 14.64,
     "opps_change": null,
@@ -10154,7 +10154,7 @@
     "name": "Andy Dalton",
     "pos": "QB",
     "nfl_team": "ATL",
-    "proj_next": 10.61,
+    "proj_next": 10.89,
     "season_points": 11.42,
     "last_week": 12.42,
     "opps_change": null,
@@ -10165,7 +10165,7 @@
     "name": "Kyle McCord",
     "pos": "QB",
     "nfl_team": "MIA",
-    "proj_next": 10.01,
+    "proj_next": 10.06,
     "season_points": 39.34,
     "last_week": 10.78,
     "opps_change": null,
@@ -10176,7 +10176,7 @@
     "name": "Ladd McConkey",
     "pos": "WR",
     "nfl_team": "LAC",
-    "proj_next": 12.1,
+    "proj_next": 12.17,
     "season_points": 95.3,
     "last_week": 17.2,
     "opps_change": 2.9,
