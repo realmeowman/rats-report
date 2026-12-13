@@ -1,10 +1,9 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-13",
  "since_ms": 1796549045646,
- "last_tx_ms": 1796549045646,
- "last_run": "2026-12-08T05:42-08:00",
+ "last_tx_ms": 1797177907100,
+ "last_run": "2026-12-13T08:48-08:00",
  "decisions_by_date": {
-  "2026-11-29": {},
   "2026-11-30": {},
   "2026-12-01": {
    "w13-r1-s1": {
@@ -1539,6 +1538,85 @@
      "pos": "WR",
      "proj": 0.0,
      "injury": null
+    }
+   }
+  },
+  "2026-12-13": {
+   "w14-r1-s8": {
+    "roster_id": 1,
+    "slot": "FLEX",
+    "reason": "injury",
+    "current": {
+     "name": "Josh Jacobs",
+     "pos": "RB",
+     "proj": 12.91,
+     "injury": "Questionable"
+    }
+   },
+   "w14-r4-s3": {
+    "roster_id": 4,
+    "slot": "RB",
+    "reason": "upgrade",
+    "current": {
+     "name": "Jaylen Warren",
+     "pos": "RB",
+     "proj": 10.85,
+     "injury": null
+    }
+   },
+   "w14-r4-s5": {
+    "roster_id": 4,
+    "slot": "WR",
+    "reason": "upgrade",
+    "current": {
+     "name": "Tre Tucker",
+     "pos": "WR",
+     "proj": 10.05,
+     "injury": null
+    }
+   },
+   "w14-r7-s8": {
+    "roster_id": 7,
+    "slot": "FLEX",
+    "reason": "injury",
+    "current": {
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "proj": 10.75,
+     "injury": "Questionable"
+    }
+   },
+   "w14-r8-s5": {
+    "roster_id": 8,
+    "slot": "WR",
+    "reason": "upgrade",
+    "current": {
+     "name": "Germie Bernard",
+     "pos": "WR",
+     "proj": 7.24,
+     "injury": null
+    }
+   },
+   "w14-r8-s6": {
+    "roster_id": 8,
+    "slot": "TE",
+    "reason": "upgrade",
+    "current": {
+     "name": "Mark Andrews",
+     "pos": "TE",
+     "proj": 7.3,
+     "injury": null
+    }
+   },
+   "w14-r8-s8": {
+    "roster_id": 8,
+    "slot": "FLEX",
+    "reason": "injury",
+    "current": {
+     "name": "Rico Dowdle",
+     "pos": "RB",
+     "proj": 7.69,
+     "injury": "Questionable"
     }
    }
   }
