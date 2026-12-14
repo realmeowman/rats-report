@@ -1,83 +1,97 @@
 {
   "lead": {
-    "kicker": "After the Late Games",
-    "headline": "Maye flips the coin-flip game, then waits on Watson",
-    "dek": "Maye I touch your TDs? came out of the afternoon ahead of deeboliciouskins, 157.82 to 153.48, and is now 72.4% to win. Each side has exactly one player left: Christian Watson for Maye, DJ Moore for deebo.",
+    "kicker": "After Sunday Night",
+    "headline": "Maye survives DJ Moore by 1.14",
+    "dek": "Christian Watson gave Maye I touch your TDs? 16.8. DJ Moore gave deeboliciouskins 20.0. It wasn’t quite enough: both lineups are finished, and Maye leads 174.62 to 173.48 with nobody left to play on either side.",
     "matchup_key": "w14-m4",
     "by_roster_id": 3,
-    "roster_ids": [3, 6],
-    "pull": "Maye 157.82, deeboliciouskins 153.48. One player each left. Win odds: 72.4% to 27.6%.",
+    "roster_ids": [
+      3,
+      6
+    ],
+    "pull": "Maye 174.62, deeboliciouskins 173.48. Zero players left on either side.",
     "body": [
-      "At lunch this franchise was chasing. deeboliciouskins had the lead, and Maye had the bullets. By 4:49 p.m. the bullets had been fired, and they hit. Maye I touch your TDs? leads 157.82 to 153.48, the only game in the league still worth chewing a fingernail over.",
-      "Here is how the afternoon went. Brock Purdy finished at 19.48, almost exactly his 19.49 projection. Omarion Hampton finished at 12.9. Cam Ward put up 21.54 in the other QB slot, Drake London 26.6, Amon-Ra St. Brown 25.2, Zay Flowers 18.8 and Harold Fannin Jr. 16.5 at tight end. That’s a lineup where the stars and the depth both showed up. The only real dud was the Denver Broncos D/ST at 1.0.",
-      "deeboliciouskins didn’t collapse. It just stopped. Tony Pollard (24.8) and Jonathan Taylor (23.5) are still the best backfield in this matchup, and Kyle Monangai, the 7:56 a.m. add, finished at 16.2 on a 16.01 projection. But Patrick Mahomes, Questionable with the hamstring and started anyway, gave 15.92 on a 20.87 projection, and Malik Nabers finished at 13.6 in the Pickens bye slot. Jayden Daniels managed 14.66.",
-      "Now it’s a one-on-one. Maye has Christian Watson, projected for 16.45. deebo has DJ Moore, projected for 12.59. Maye’s live projection is 174.27 and deebo’s is 166.07. That’s why the odds read 72.4% and not something safer. A big Moore night and a quiet Watson night flips it right back.",
-      "Why it matters: both of these teams are in the playoffs either way, so this is about seeding and pride, and I’ve covered this team long enough to know which one it cares about more. Maye is 5-8 with an all-play record of 47-44. deeboliciouskins is 6-7 at 46-45. On paper these are the two most even teams in the league, and on the field they are behaving like it.",
-      "This morning I took the upset. After the early games I switched to Maye. I’m staying switched. Watson has the bigger projection and Maye has the lead. That’s two edges, and you don’t give those back."
+      "The Sunday night game in Green Bay was the whole matchup, one receiver against another, and the receiver on the wrong side won the battle. DJ Moore finished at 20.0 on a 12.59 projection. Christian Watson finished at 16.8 on a 16.45 projection. Maye walked into the night with a lead and walked out with a smaller one: 174.62 to 173.48.",
+      "That is the closest game in the league this week, and it’s over. Both rosters have played every starter, so there is no Monday for either of them. Unless a stat correction moves a point and change, Maye I touch your TDs? wins.",
+      "Maye got here with a lineup that was good everywhere: Drake London 26.6, Amon-Ra St. Brown 25.2, Cam Ward 21.54, Brock Purdy 19.48, Zay Flowers 18.8 and Harold Fannin Jr. 16.5. The soft spots were Bucky Irving at 9.8 and the Denver Broncos D/ST at 1.0, which is the kind of thing you remember when you win by 1.14.",
+      "deeboliciouskins will remember the quarterbacks. Patrick Mahomes, started through a Questionable tag, gave 15.92 on a 20.87 projection, and Jayden Daniels gave 14.66 on 17.65. Tony Pollard (24.8), Jonathan Taylor (23.5) and Moore did everything else they could.",
+      "Why it matters: these are the two most even teams in the league, 47-44 and 46-45 in all-play, and both are in the playoffs regardless. This one was about seeding and bragging rights. I picked the upset this morning, switched to Maye after the early games, and stayed switched. Barely right is still right."
     ]
   },
   "quick_hits": [
     {
-      "kicker": "Clock’s Out",
-      "headline": "Poochinski is done at 180.32",
-      "roster_ids": [2, 1],
-      "body": "Every Poochinski player has played, and the afternoon added to the pile: Kaelon Black finished at 13.0 on a 4.15 projection, the Seattle Seahawks D/ST at 18.0 and Fernando Mendoza at 10.34. Big Stric Energy is at 66.2 with six players left (Josh Allen, Jordan Love, Tucker Kraft, Josh Jacobs, Tyler Bass and the Jacksonville Jaguars D/ST), and all six together project 77.53. Big Stric’s live projection is 143.73; Poochinski is 93.5% to win."
+      "kicker": "Night Shift",
+      "headline": "Allen and Love show up, maybe too late",
+      "roster_ids": [
+        1,
+        2
+      ],
+      "body": "Big Stric Energy went into the night at 66.2 and came out at 160.42. Josh Allen scored 36.14, Jordan Love 29.28 and Josh Jacobs 18.1. It still trails Poochinski, finished at 180.32, and has one player left: the Jacksonville Jaguars D/ST, projected for 8.05. Live projection 168.47 to 180.32. Poochinski is 93.6% to win."
     },
     {
-      "kicker": "The Comeback",
-      "headline": "Smith-Njigba’s 42.1 drags AB81 back in",
-      "roster_ids": [8, 5],
-      "body": "Jaxon Smith-Njigba finished at 42.1 and Justin Herbert at 33.58, and AB81 spent the afternoon roaring back to 120.22. It still trails Bad things man bad things 140.9 to 120.22, with 21.59 projected to come (Germie Bernard, Rico Dowdle and Cam Little) against 32.97 for Bad things (Matthew Golden and James Cook III). Win odds: 5.3%. Sam Darnold put up 29.36 on AB81’s bench."
-    },
-    {
-      "kicker": "Seed Watch",
-      "headline": "Bad things still needs Big Stric’s six",
-      "roster_ids": [5, 2, 1],
-      "body": "Bad things man bad things is 94.7% to beat AB81 and finish at 11 wins. The No. 1 seed is the other game: Poochinski is done at 180.32, so Bad things needs Big Stric Energy’s quarterbacks to find something its projection says isn’t there."
+      "kicker": "Top Score",
+      "headline": "Bad things hangs 193.0",
+      "roster_ids": [
+        5,
+        8
+      ],
+      "body": "Matthew Golden (25.4) and James Cook III (26.7) finished the job, and Bad things man bad things is done at 193.0, the top score in the league this week. Chuba Hubbard had 39.5. AB81 is at 120.22 with Germie Bernard, Rico Dowdle and Cam Little projected for 21.6 combined on Monday. Win odds: 100% for Bad things."
     },
     {
       "kicker": "Cherry Blossom",
-      "headline": "Cherry Blossom is 99.6% and waiting on two",
-      "roster_ids": [4, 7],
-      "body": "Cherry Blossom leads Santa Clara’s Finest 145.14 to 118.92. Tre Tucker, starting for Parker Washington, finished at 19.7 on a 10.05 projection. Trevor Lawrence and Jaylen Warren are still to come, projected 28.76 together. The Finest have one player left, Bhayshul Tuten, and a live projection of 129.67."
+      "headline": "Cherry Blossom 99.6% with two to go",
+      "roster_ids": [
+        4,
+        7
+      ],
+      "body": "Cherry Blossom leads Santa Clara’s Finest 145.14 to 118.92. Trevor Lawrence and Jaylen Warren play Monday, projected 28.76 together. The Finest’s only hope is Bhayshul Tuten, Questionable and projected for 10.75. Live projection: 173.9 to 129.67."
     },
     {
-      "kicker": "Night Shift",
-      "headline": "Who still has players left",
-      "roster_ids": [1, 5, 8, 4, 7, 3, 6, 2],
-      "body": "Big Stric Energy has six. AB81 has three: Germie Bernard, Rico Dowdle and Cam Little. Bad things man bad things and Cherry Blossom have two each. Maye I touch your TDs?, deeboliciouskins and Santa Clara’s Finest have one each. Poochinski has none, and the most points in the league."
+      "kicker": "Monday Night",
+      "headline": "Seven players left, all in one game",
+      "roster_ids": [
+        8,
+        4,
+        1,
+        7,
+        2,
+        3,
+        5,
+        6
+      ],
+      "body": "Everybody still playing plays in Steelers at Jaguars on Monday. AB81 has three (Bernard, Dowdle, Little). Cherry Blossom has two (Lawrence, Warren). Big Stric Energy has the Jaguars D/ST and Santa Clara’s Finest has Tuten. Poochinski, Bad things man bad things, Maye I touch your TDs? and deeboliciouskins are all finished."
     }
   ],
   "previews": {
     "w14-m1": {
-      "headline": "Poochinski 93.5%, finished at 180.32",
-      "blurb": "Poochinski 180.32, Big Stric Energy 66.2. Big Stric has six players left projecting 77.53 and a live projection of 143.73. It needs Allen and Love to play like two Herberts.",
+      "headline": "Poochinski 93.6%, waiting on a defense",
+      "blurb": "Poochinski 180.32, Big Stric Energy 160.42. Allen and Love made it a game; now Big Stric needs a monster Monday from the Jacksonville Jaguars D/ST, projected for 8.05.",
       "pick": 2
     },
     "w14-m2": {
       "headline": "Cherry Blossom 99.6%",
-      "blurb": "Cherry Blossom 145.14, Santa Clara’s Finest 118.92. Lawrence and Warren still to come; the Finest have only Tuten. Live projection: 173.9 to 129.67.",
+      "blurb": "Cherry Blossom 145.14, Santa Clara’s Finest 118.92. Lawrence and Warren against Tuten on Monday. Live projection: 173.9 to 129.67.",
       "pick": 4
     },
     "w14-m3": {
-      "headline": "AB81 rallies, Bad things still 94.7%",
-      "blurb": "Bad things man bad things 140.9, AB81 120.22. Smith-Njigba’s 42.1 closed most of the gap. Golden and Cook are still to come for Bad things; Bernard, Dowdle and Little for AB81. Live projection: 173.87 to 141.81.",
+      "headline": "Bad things finishes at 193.0",
+      "blurb": "Bad things man bad things 193.0, AB81 120.22. Golden and Cook closed it out. AB81’s three Monday players project 21.6; the live projection is 193.0 to 141.82.",
       "pick": 5
     },
     "w14-m4": {
-      "headline": "Maye leads, Watson vs. Moore decides it",
-      "blurb": "Maye I touch your TDs? 157.82, deeboliciouskins 153.48. Watson (16.45 projected) against DJ Moore (12.59). Live projection: 174.27 to 166.07. Still Maye.",
+      "headline": "Maye by 1.14, final",
+      "blurb": "Maye I touch your TDs? 174.62, deeboliciouskins 173.48. Moore’s 20.0 outscored Watson’s 16.8, but not by enough. No one left on either side.",
       "pick": 3
     }
   },
   "decision_notes": {
     "w14-r7-s8": {
       "headline": "The Finest at flex: Tuten or nothing",
-      "blurb": "Bhayshul Tuten is Questionable with an ankle, projected for 10.75. Every healthy back and receiver on the Finest bench has already played, so the only other answer is the wire. Down 145.14 to 118.92, Tuten is the call."
+      "blurb": "Bhayshul Tuten is still Questionable, projected for 10.75, and plays Monday. Every other healthy option on the bench has played. Down 145.14 to 118.92, Tuten is the only call left."
     },
     "w14-r8-s8": {
       "headline": "AB81 at flex: Dowdle still Questionable",
-      "blurb": "Rico Dowdle is Questionable with a concussion, projected for 7.69, and AB81’s healthy bench has already played. Trailing 140.9 to 120.22, AB81 needs him active."
+      "blurb": "Rico Dowdle is still Questionable, projected for 7.7, for Monday. AB81 trails 193.0 to 120.22, so the stakes here are pride."
     },
     "w14-r2-s1": {
       "headline": "Poochinski at QB: Mendoza finished at 10.34",
@@ -102,8 +116,8 @@
   },
   "alert_notes": {},
   "trending_notes": {
-    "12472": "Raheim Sanders: the most-added player on Sleeper this week (1,149,608). Poochinski got him at 7:59 a.m. and he scored 22.7 at flex.",
-    "13269": "Fernando Mendoza: added 131,176 times on Sleeper. Poochinski’s 7:59 a.m. quarterback finished at 10.34.",
+    "12472": "Raheim Sanders: the most-added player on Sleeper this week (1,169,376). Poochinski got him at 7:59 a.m. and he scored 22.7 at flex.",
+    "13269": "Fernando Mendoza: added 122,880 times on Sleeper. Poochinski’s 7:59 a.m. quarterback finished at 10.34.",
     "12534": "Kyle Monangai: added at 7:56 a.m. by deeboliciouskins, started at flex, scored 16.2 on a 16.01 projection."
   },
   "move_grades": {
@@ -125,7 +139,7 @@
     },
     "2026-12-13-m5": {
       "grade": "A",
-      "blurb": "Kyle Monangai for Rachaad White, straight into the flex: 16.2 in the only game still in doubt."
+      "blurb": "Kyle Monangai for Rachaad White, straight into the flex: 16.2 on a 16.01 projection, in a game deebo lost by 1.14."
     },
     "2026-12-13-m3": {
       "grade": "B",
