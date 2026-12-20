@@ -144,7 +144,8 @@ def main():
     ms = get(f"/league/{lid}/matchups/{week}")
     by = {}
     for m in ms:
-        by.setdefault(m["matchup_id"], []).append(m)
+        if m.get("matchup_id") is not None:  # playoff byes and eliminated teams have no matchup
+            by.setdefault(m["matchup_id"], []).append(m)
     weekly_scores = []
     for w in range(1, week):
         p_ = os.path.join(RAW, season, f"matchups_{w}.json")
@@ -230,11 +231,14 @@ def main():
             real = [r for r in rows if not r.get("empty")]
             for r in real:
                 r["game_state"] = game_state(r)
+            # what's still reachable: started players are locked in, and a bench player whose game
+            # has kicked off can't be swapped in any more
+            banked = sum(live_proj(r) for r in real if r["game_state"] != "not_started")
+            best_open = sum(x["proj"] for x in best_lineup([r for r in real + bench_rows if not locked(r)],
+                                                           [r["slot"] for r in rows if r.get("empty") or not locked(r)]))
             sides.append({"roster_id": rid, "live_points": r2(m.get("points")), "projected_set_lineup": proj_total,
                           "projected_best_lineup": best_total,
-                          "live_projection": r2(max(sum(live_proj(r) for r in real),
-                                                    best_total - sum(r.get("proj", 0) for r in real if r["game_state"] != "not_started")
-                                                    + sum(r.get("live", 0) for r in real if r["game_state"] != "not_started"))
+                          "live_projection": r2(max(sum(live_proj(r) for r in real), banked + best_open)
                                                 if not sunday_kicked else sum(live_proj(r) for r in real)),
                           "remaining_projection": r2(sum(live_proj(r) - r.get("live", 0) for r in real)),
                           "yet_to_play": [r["name"] for r in real if r["game_state"] == "not_started"],
@@ -369,6 +373,16 @@ def main():
             phase = "games_live"
     else:
         phase = "daily"
+    start_wk = int(lg["settings"].get("playoff_week_start") or 0)
+    if start_wk and week >= start_wk:
+        rnd = week - start_wk + 1
+        wb, lb = get(f"/league/{lid}/winners_bracket"), get(f"/league/{lid}/losers_bracket")
+        in_play = {m["roster_id"] for m in ms if m.get("matchup_id") is not None}
+        order = sorted(rosters, key=lambda r: (-r["settings"]["wins"], -(r["settings"]["fpts"] + r["settings"].get("fpts_decimal", 0) / 100)))
+        facts["playoffs"] = {"round": rnd, "playoff_teams": lg["settings"].get("playoff_teams"),
+                             "standings_order": {str(r["roster_id"]): i + 1 for i, r in enumerate(order)},
+                             "no_matchup_this_week": sorted(r["roster_id"] for r in rosters if r["roster_id"] not in in_play),
+                             "winners_bracket": wb, "losers_bracket": lb}
     facts["update"] = {"phase": phase, "label": {"last_call": "Last call before kickoff", "after_early": "After the early games",
                        "after_late": "After the late games", "after_night": "After Sunday night", "games_live": "Games in progress",
                        "daily": None}[phase], "time": now.strftime("%-I:%M %p"),
