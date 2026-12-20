@@ -1,121 +1,105 @@
 {
   "lead": {
-    "kicker": "Playoffs, Round 1",
-    "headline": "The champ’s title defense is a coin flip",
-    "dek": "Christian McCaffrey gave Cherry Blossom 28.2 on Thursday, and a matchup that looked lopsided on Monday night isn’t anymore. Maye I touch your TDs? leads 32.18 to 28.2 and is 53.5% to advance. The loser is out of the title hunt. The winner gets Poochinski.",
+    "kicker": "After the Early Games",
+    "headline": "Maye banks 128.64. Now it has to survive Detroit.",
+    "dek": "The champ did exactly what the schedule said it would: it piled up points by lunch. Maye I touch your TDs? leads Cherry Blossom 128.64 to 63.82 and is 66.3% to advance. But Maye has two players left and Cherry Blossom has seven, and four of them play for the Lions tonight.",
     "matchup_key": "w15-m1",
     "roster_ids": [3, 4],
-    "pull": "Maye 162.72, Cherry Blossom 159.16. Nineteen starters still to play.",
+    "pull": "Live projection: Maye 154.68, Cherry Blossom 143.74. Two players left against seven.",
     "body": [
-      "When the bracket locked on Monday night, Maye I touch your TDs? projected for 172.41 and Cherry Blossom for 154.19. The defending champion was the No. 5 seed nobody wanted to draw. Six days and one very large McCaffrey game later, the live projection is 162.72 to 159.16. That’s a coin flip with a trophy attached.",
-      "Thursday did it. McCaffrey put up 28.2 for Cherry Blossom on a 21.26 projection. Maye answered with Brock Purdy’s 23.58, which was fine, and Omarion Hampton’s 8.6, which wasn’t. The champ leads 32.18 to 28.2 and has nine starters left. Cherry Blossom has ten.",
-      "The quarterback room is where Cherry Blossom is living dangerously. Trevor Lawrence is Out with a concussion and Michael Penix Jr. is on IR, so at 10:16 p.m. Friday this front office went to the wire and came home with Shedeur Sanders, projected for 15.21. He’s in the lineup next to Jared Goff at 15.11. A 7-7 team is trying to knock out the champ with a Friday-night quarterback. I respect it enormously.",
-      "Maye did its shopping too. Bucky Irving is Out, so it claimed Sean Tucker on Wednesday and started him at 13.72. Saturday morning it swapped kickers for Spencer Shrader. Then come the big names: Amon-Ra St. Brown at 18.68, Christian Watson at 18.26 and Drake London at 18.04. This lineup has no holes in it.",
-      "Watch the clock, because these teams play on different schedules. Maye has seven starters in the early games and only St. Brown tonight. Cherry Blossom has three early, then Goff, Jameson Williams, Jake Bates and the Detroit Lions D/ST all tonight, then Travis Kelce on Monday. Maye should build a lead by lunch. Don’t believe it until the night game says so.",
-      "They split two meetings this season: Cherry Blossom won in Week 5, Maye in Week 12. This is the tiebreaker, and Poochinski is watching it from the bye. I’ll take Maye, on four straight wins and the better receivers. But Cherry Blossom gets the last word, and that’s a nasty thing to give a team with nothing to lose."
+      "This morning the champ’s title defense was a coin flip. After the early window, Maye I touch your TDs? is 66.3% to advance, and the scoreboard looks like a rout: 128.64 to 63.82. It isn’t one. Cherry Blossom still has seven players to go and 79.92 projected points among them. Maye has two and 26.04.",
+      "Maye got there with depth. Sean Tucker, the Wednesday waiver claim, put up 21.3 on a 13.67 projection. Harold Fannin Jr. added 18.4 from the tight end spot. Brock Purdy’s 23.58 from Thursday, Cam Ward’s 18.76 and Christian Watson’s 17.6 did the rest. The one hole: Drake London finished with 0.0 and is now listed Out with a concussion. That’s 18.04 projected points Maye never saw.",
+      "Cherry Blossom’s early window was rough. Shedeur Sanders, the Friday-night quarterback, managed 6.52. Jaylen Warren gave 4.9. Tee Higgins (21.6) and Christian McCaffrey’s 28.2 from Thursday kept this from getting ugly. Jonah Coleman (2.6) and Brock Bowers are on the field this afternoon, and they’re the first chance to start closing.",
+      "Then comes the night game, and it belongs to Cherry Blossom. Jared Goff, Jameson Williams, Jake Bates and the Detroit Lions D/ST all play tonight. Travis Kelce goes Monday. Maye’s only answer is Amon-Ra St. Brown, on the same Detroit offense, plus the Denver Broncos D/ST (8.0) this afternoon.",
+      "The live projection says Maye wins 154.68 to 143.74. That’s a 10.94-point cushion with a whole Lions game still to be played on both sides of it. Poochinski is waiting for the winner. I still like the champ, but Cherry Blossom gets the last word, just like we said this morning."
     ]
   },
   "quick_hits": [
     {
-      "kicker": "Upset Alert",
-      "headline": "AB81 leads. The math doesn’t care.",
-      "roster_ids": [8, 6],
-      "body": "AB81 is up 59.84 to 42.2 on deeboliciouskins after Justin Herbert’s 22.44, DeVonta Smith’s 19.9 and Jaxon Smith-Njigba’s 17.5. It’s still a 17% shot. The No. 3 seed has eight starters left and a live projection of 143.46. The No. 6 seed has nine left and sits at 180.62."
-    },
-    {
-      "kicker": "Late Bloomer",
-      "headline": "DJ Moore scores 29.3 and nobody can waste it",
-      "roster_ids": [6],
-      "body": "Last week DJ Moore scored 20.0 and deeboliciouskins lost by 1.14. He went and got 29.3 on Saturday, on a 14.01 projection, with Kyle Monangai adding 12.9. Now Ja’Marr Chase (19.6), Tony Pollard (19.3) and Jonathan Taylor (18.5) go this morning. That’s how a three-game losing streak ends."
-    },
-    {
-      "kicker": "Developing",
-      "headline": "What will Big Stric do with Josh Jacobs?",
+      "kicker": "Busted Lineup",
+      "headline": "Big Stric started Tucker Kraft. Tucker Kraft is on IR.",
       "roster_ids": [1],
-      "body": "Josh Jacobs is on the bench at 17.45 while Braelon Allen holds a running back spot at 10.95. The window closes at 10:00 a.m., when Jacobs kicks off. I’d make the swap and not look back. Tight end is trickier: Tucker Kraft is on IR and the next man up isn’t on this roster."
+      "body": "The Green Bay Packers played their game this morning without Tucker Kraft, who is on IR, and Big Stric Energy’s tight end spot finished with a 0.0. In a game this close, a dead slot is a big deal. Big Stric still leads Santa Clara’s Finest 106.04 to 86.06, and Josh Allen (33.54) and Jordan Love (27.3) are the reason it can afford one."
     },
     {
-      "kicker": "Consolation Game",
-      "headline": "Josh Allen’s 33.54 makes it interesting",
+      "kicker": "Cooked",
+      "headline": "deebo is 93.2% to move on",
+      "roster_ids": [6, 8],
+      "body": "The upset is fading. deeboliciouskins leads AB81 135.88 to 97.92 behind DJ Moore’s 29.3, Ja’Marr Chase’s 27.1 and Malik Nabers’ 21.4. The live projection is 172.24 to 137.88. Each team has three players left, and AB81 needs Matthew Stafford (1.68 so far) and Kyren Williams (1.9) to go off this afternoon, then Rhamondre Stevenson on Monday."
+    },
+    {
+      "kicker": "The 3-11 Bowl",
+      "headline": "Both benches are outscoring somebody",
       "roster_ids": [1, 7],
-      "body": "Big Stric Energy leads Santa Clara’s Finest 49.14 to 20.2 and is still the underdog at 41.2%. The Finest has nine starters left, including Joe Burrow (22.65), Kenneth Walker III (22.19) and Blake Corum (19.71). Big Stric won both meetings this season. Both teams are 3-11. Somebody’s winter gets better."
+      "body": "Santa Clara’s Finest had Bryce Young score 30.5 on the bench while Baker Mayfield started and scored 5.88. Cam Skattebo added 19.2 next to him. Big Stric left Josh Jacobs’ 17.5 on the bench with Braelon Allen at 3.1 and still playing. Big Stric is 62.3% to win, with a live projection of 143.85 to 136.15. Each side has three players left."
+    },
+    {
+      "kicker": "Monday Night",
+      "headline": "Kansas City decides more than one game",
+      "roster_ids": [4, 6, 1, 7, 8],
+      "body": "Patrick Mahomes (deeboliciouskins), Travis Kelce (Cherry Blossom), Rashee Rice (Big Stric Energy) and Kenneth Walker III (Santa Clara’s Finest) all play Monday night, with Rhamondre Stevenson (AB81) on the other side. Every matchup this week has somebody still waiting on that game."
     },
     {
       "kicker": "Bye Week",
-      "headline": "Two teams get to watch in slippers",
+      "headline": "Poochinski and Bad things are scouting",
       "roster_ids": [2, 5],
-      "body": "Poochinski (12-2) and Bad things man bad things (11-3) earned the week off. Poochinski gets the Maye–Cherry Blossom winner. Bad things gets whoever survives AB81 and deeboliciouskins. Bad things used the downtime to claim the Pittsburgh Steelers D/ST on Wednesday, because this front office doesn’t do idle: 40 moves this season."
+      "body": "Poochinski (12-2) gets the Maye–Cherry Blossom winner. Bad things man bad things (11-3) gets the AB81–deeboliciouskins winner, which right now looks a lot like deebo."
     }
   ],
   "previews": {
     "w15-m1": {
-      "headline": "The champ against the clock",
-      "blurb": "Maye I touch your TDs? 32.18, Cherry Blossom 28.2. Live projection 162.72 to 159.16, nine starters left against ten. Maye front-loads its day; Cherry Blossom has four starters tonight and Kelce on Monday. Winner plays Poochinski.",
+      "headline": "The champ’s lead vs. the Lions",
+      "blurb": "Maye I touch your TDs? 128.64, Cherry Blossom 63.82. Live projection 154.68 to 143.74, 66.3% for Maye. Maye has St. Brown and its defense left; Cherry Blossom has seven players, including Goff, Jameson Williams, Bates and the Lions D/ST tonight and Kelce on Monday.",
       "pick": 3
     },
     "w15-m2": {
-      "headline": "AB81 has the lead, deebo has the roster",
-      "blurb": "AB81 59.84, deeboliciouskins 42.2, but the live projection is 180.62 to 143.46 the other way. AB81 needs Matthew Stafford (17.01), Derrick Henry (13.27) and Kyren Williams (13.1) to all beat their numbers. They split the season series. Winner plays Bad things man bad things.",
+      "headline": "deebo pulls away",
+      "blurb": "deeboliciouskins 135.88, AB81 97.92. Live projection 172.24 to 137.88, 93.2% for deebo. Mahomes, Hockenson and the Vikings D/ST are still to come. AB81 needs a huge afternoon from Stafford and Kyren Williams.",
       "pick": 6
     },
     "w15-m4": {
-      "headline": "The 3-11 Bowl",
-      "blurb": "Big Stric Energy 49.14, Santa Clara’s Finest 20.2. Live projection 165.66 to 156.64 for the Finest, and Big Stric’s number assumes its best bench options go in. Jordan Love (22.73) and Justin Jefferson (19.01) are the path. Third time’s the charm for the Finest.",
-      "pick": 7
+      "headline": "Big Stric leads despite a dead slot",
+      "blurb": "Big Stric Energy 106.04, Santa Clara’s Finest 86.06, with Tucker Kraft’s 0.0 at tight end. Live projection 143.85 to 136.15, 62.3% for Big Stric. Justin Jefferson tonight and Rice on Monday against Aaron Jones Sr. tonight and Kenneth Walker III on Monday.",
+      "pick": 1
     }
   },
   "decision_notes": {
     "w15-r6-s6": {
-      "headline": "Will deebo wait on Hockenson?",
-      "blurb": "T.J. Hockenson is Questionable with an illness, projects for 11.69 and doesn’t play until tonight. Tyler Warren is healthy, projects for 11.31 and kicks off at 10:00 a.m. A sliver of upside against a sure thing, with a playoff game riding on it. I’d take the sure thing."
-    },
-    "w15-r1-s3": {
-      "headline": "Big Stric at RB: Jacobs is waiting",
-      "blurb": "Josh Jacobs (17.45) and Ashton Jeanty (13.58) both project past Braelon Allen (10.95). Jacobs is the pick, and he’s the one on the clock: 10:00 a.m."
-    },
-    "w15-r1-s6": {
-      "headline": "Big Stric at TE: to the wire we go",
-      "blurb": "Tucker Kraft is on IR and there’s no healthy tight end left to slide in. Tommy Tremble is unowned and projects for 10.56. Cade Otton is out there too, at 8.78. Either one could swing a game this close."
-    },
-    "w15-r1-s8": {
-      "headline": "Big Stric at flex: Rice or Jeanty?",
-      "blurb": "Rashee Rice projects for 10.29 and doesn’t play until Monday. Ashton Jeanty projects for 13.58 and goes this afternoon. If Jacobs takes the running back spot, Jeanty fits right here."
+      "headline": "deebo rides with Hockenson",
+      "blurb": "The call is made: T.J. Hockenson stays at tight end and plays tonight, still Questionable, projected for 11.69. Tyler Warren already played and scored 12.5 on the bench. With a 93.2% win probability, deebo can afford to wait and see."
     }
   },
-  "alert_notes": {},
+  "alert_notes": {
+    "1": "Tucker Kraft (IR) started at tight end and the Packers played without him: 0.0 from the slot. Big Stric still leads, 106.04 to 86.06."
+  },
   "trending_notes": {
-    "7694": "Tommy Tremble: unowned in R.A.T.S. and projected for 10.56. Big Stric Energy, with Tucker Kraft on IR, is the obvious home.",
-    "9506": "Sean Tucker: Maye I touch your TDs? claimed him Wednesday and has him starting at 13.72.",
-    "12472": "Raheim Sanders: the most-added player on Sleeper again. Poochinski already has him, and a week off to admire him.",
-    "12524": "Shedeur Sanders: Cherry Blossom’s Friday-night quarterback. Projected for 15.21 in a game it can’t lose.",
-    "5119": "Jason Sanders: unowned and projected for 7.36, if anybody wants a kicker before the early games."
+    "7694": "Tommy Tremble: still unowned in R.A.T.S. after Big Stric Energy’s tight end spot came up empty.",
+    "9506": "Sean Tucker: Maye I touch your TDs? claimed him Wednesday, and he paid off with 21.3 in a playoff game.",
+    "12524": "Shedeur Sanders: Cherry Blossom’s Friday-night quarterback scored 6.52. Not the day it needed.",
+    "12472": "Raheim Sanders: the most-added player on Sleeper. Poochinski has him, and a week off."
   },
   "move_grades": {
     "2026-12-20-m1": {
       "grade": "B-",
-      "blurb": "Bad things man bad things adds the Pittsburgh Steelers D/ST (7.94) and drops Mike Gesicki. No points on the line during a bye, just a front office that can’t sit still."
+      "blurb": "Bad things man bad things adds the Pittsburgh Steelers D/ST and drops Mike Gesicki during a bye. A front office that can’t sit still."
     },
     "2026-12-20-m2": {
       "grade": "A",
-      "blurb": "Sean Tucker (13.72) for Sione Vaki, who is Out. Bucky Irving’s replacement, straight into a playoff lineup. That’s how the champ shops."
+      "blurb": "Sean Tucker for Sione Vaki, who is Out. Tucker scored 21.3 on a 13.67 projection. That’s how the champ shops."
     },
     "2026-12-20-m3": {
-      "grade": "A-",
-      "blurb": "Shedeur Sanders (15.21) for Michael Penix Jr., who is on IR. With Trevor Lawrence Out in a two-quarterback league, this was the move of the week. Now he has to deliver."
+      "grade": "C",
+      "blurb": "Shedeur Sanders for Michael Penix Jr., who is on IR. The move had to happen with Trevor Lawrence Out. The 6.52 he delivered didn’t help."
     },
     "2026-12-20-m4": {
-      "grade": "B",
-      "blurb": "Spencer Shrader (7.78) for Will Reichard (7.21). A kicker swap for a fraction of a point. Maye won last week by 1.14, so it knows what fractions are worth."
+      "grade": "C-",
+      "blurb": "Spencer Shrader for Will Reichard. Shrader scored 2.0. Reichard plays for Minnesota tonight, so we’ll find out whether this one stings."
     }
   },
   "external_facts": [
     {
-      "claim": "Week 15 NFL schedule (early games 10:00 AM Pacific; Detroit at Minnesota is Sunday night; New England at Kansas City is Monday night; Las Vegas hosts Denver Sunday afternoon; Chicago at Buffalo was Saturday).",
+      "claim": "Week 15 NFL schedule: Detroit at Minnesota is Sunday night; New England at Kansas City is Monday night; Denver at Las Vegas, the Rams and the Jets play Sunday afternoon; Green Bay played Sunday morning.",
       "source": "nflverse games.csv"
-    },
-    {
-      "claim": "Season series: Cherry Blossom beat Maye in Week 5 and Maye won in Week 12. AB81 beat deeboliciouskins in Week 4 and lost in Week 11. Big Stric Energy beat Santa Clara’s Finest in Week 1 and Week 8.",
-      "source": "Sleeper matchup results"
     }
   ]
 }
