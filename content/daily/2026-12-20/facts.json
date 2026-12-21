@@ -3,7 +3,7 @@
  "weekday": "Sunday",
  "edition_type": "gameday",
  "lineups_matter": true,
- "generated_at": "2026-12-20T13:49-08:00",
+ "generated_at": "2026-12-20T16:49-08:00",
  "season": "2026",
  "week": 15,
  "teams": {
@@ -107,13 +107,13 @@
     4
    ],
    "projected": [
-    154.68,
-    143.74
+    145.52,
+    151.27
    ],
    "projection_basis": "live score plus what's left",
    "live_projection": [
-    154.68,
-    143.74
+    145.52,
+    151.27
    ],
    "yet_to_play": [
     [
@@ -128,44 +128,37 @@
     ]
    ],
    "playing_now": [
-    [
-     "Denver Broncos D/ST"
-    ],
-    [
-     "Jonah Coleman",
-     "Brock Bowers"
-    ]
+    [],
+    []
    ],
    "projected_as_set": [
-    165.67,
-    151.47
+    165.87,
+    152.08
    ],
    "projected_best": [
-    159.55,
-    153.35
+    159.75,
+    153.85
    ],
    "live": [
-    128.64,
-    63.82
+    126.64,
+    99.42
    ],
    "win_prob": [
-    0.663,
-    0.337
+    0.393,
+    0.607
    ],
    "sides": [
     {
      "roster_id": 3,
-     "live_points": 128.64,
-     "projected_set_lineup": 165.67,
-     "projected_best_lineup": 159.55,
-     "live_projection": 154.68,
-     "remaining_projection": 26.04,
+     "live_points": 126.64,
+     "projected_set_lineup": 165.87,
+     "projected_best_lineup": 159.75,
+     "live_projection": 145.52,
+     "remaining_projection": 18.88,
      "yet_to_play": [
       "Amon-Ra St. Brown"
      ],
-     "playing_now": [
-      "Denver Broncos D/ST"
-     ],
+     "playing_now": [],
      "starters": [
       {
        "id": "8183",
@@ -188,7 +181,7 @@
        "nfl_team": "TEN",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797623429735,
+       "news_updated": 1797812151771,
        "slot": "QB",
        "proj": 18.58,
        "live": 18.76,
@@ -216,7 +209,7 @@
        "nfl_team": "TB",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797777345915,
+       "news_updated": 1797812150554,
        "slot": "RB",
        "proj": 13.67,
        "live": 21.3,
@@ -244,7 +237,7 @@
        "nfl_team": "GB",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797802249397,
+       "news_updated": 1797809151396,
        "slot": "WR",
        "proj": 18.26,
        "live": 17.6,
@@ -258,7 +251,7 @@
        "nfl_team": "CLE",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797698136958,
+       "news_updated": 1797809150103,
        "slot": "TE",
        "proj": 10.69,
        "live": 18.4,
@@ -274,7 +267,7 @@
        "injury_body": null,
        "news_updated": 1797696936814,
        "slot": "FLEX",
-       "proj": 18.68,
+       "proj": 18.88,
        "live": 0.0,
        "on_bye": false,
        "game_state": "not_started"
@@ -286,7 +279,7 @@
        "nfl_team": "BAL",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797654332571,
+       "news_updated": 1797809750237,
        "slot": "FLEX",
        "proj": 16.56,
        "live": 10.4,
@@ -300,7 +293,7 @@
        "nfl_team": "IND",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797709238152,
+       "news_updated": 1797811851386,
        "slot": "K",
        "proj": 7.84,
        "live": 2.0,
@@ -317,9 +310,9 @@
        "news_updated": null,
        "slot": "DEF",
        "proj": 8.39,
-       "live": 8.0,
+       "live": 6.0,
        "on_bye": false,
-       "game_state": "in_progress"
+       "game_state": "final"
       }
      ],
      "bench": [
@@ -332,7 +325,7 @@
        "injury_body": null,
        "news_updated": 1797693936580,
        "proj": 11.92,
-       "live": 3.9,
+       "live": 5.9,
        "on_bye": false
       },
       {
@@ -344,7 +337,7 @@
        "injury_body": null,
        "news_updated": 1797693036443,
        "proj": 11.22,
-       "live": 0.0,
+       "live": 10.4,
        "on_bye": false
       },
       {
@@ -387,11 +380,11 @@
     },
     {
      "roster_id": 4,
-     "live_points": 63.82,
-     "projected_set_lineup": 151.47,
-     "projected_best_lineup": 153.35,
-     "live_projection": 143.74,
-     "remaining_projection": 79.92,
+     "live_points": 99.42,
+     "projected_set_lineup": 152.08,
+     "projected_best_lineup": 153.85,
+     "live_projection": 151.27,
+     "remaining_projection": 51.85,
      "yet_to_play": [
       "Jared Goff",
       "Jameson Williams",
@@ -399,10 +392,7 @@
       "Jake Bates",
       "Detroit Lions D/ST"
      ],
-     "playing_now": [
-      "Jonah Coleman",
-      "Brock Bowers"
-     ],
+     "playing_now": [],
      "starters": [
       {
        "id": "3163",
@@ -413,7 +403,7 @@
        "injury_body": null,
        "news_updated": 1797696036788,
        "slot": "QB",
-       "proj": 15.11,
+       "proj": 15.4,
        "live": 0.0,
        "on_bye": false,
        "game_state": "not_started"
@@ -453,7 +443,7 @@
        "nfl_team": "PIT",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797665133549,
+       "news_updated": 1797812750552,
        "slot": "RB",
        "proj": 13.6,
        "live": 4.9,
@@ -469,7 +459,7 @@
        "injury_body": null,
        "news_updated": 1797711638385,
        "slot": "WR",
-       "proj": 12.43,
+       "proj": 12.59,
        "live": 0.0,
        "on_bye": false,
        "game_state": "not_started"
@@ -481,7 +471,7 @@
        "nfl_team": "CIN",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797628530127,
+       "news_updated": 1797811250445,
        "slot": "WR",
        "proj": 17.48,
        "live": 21.6,
@@ -512,9 +502,9 @@
        "news_updated": 1797693036473,
        "slot": "FLEX",
        "proj": 15.95,
-       "live": 2.6,
+       "live": 18.2,
        "on_bye": false,
-       "game_state": "in_progress"
+       "game_state": "final"
       },
       {
        "id": "11604",
@@ -526,9 +516,9 @@
        "news_updated": 1797640831200,
        "slot": "FLEX",
        "proj": 16.74,
-       "live": 0.0,
+       "live": 20.0,
        "on_bye": false,
-       "game_state": "in_progress"
+       "game_state": "final"
       },
       {
        "id": "11539",
@@ -539,7 +529,7 @@
        "injury_body": null,
        "news_updated": 1797698737053,
        "slot": "K",
-       "proj": 6.22,
+       "proj": 6.27,
        "live": 0.0,
        "on_bye": false,
        "game_state": "not_started"
@@ -553,7 +543,7 @@
        "injury_body": null,
        "news_updated": null,
        "slot": "DEF",
-       "proj": 5.73,
+       "proj": 5.84,
        "live": 0.0,
        "on_bye": false,
        "game_state": "not_started"
@@ -567,7 +557,7 @@
        "nfl_team": "JAX",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797698437038,
+       "news_updated": 1797811249935,
        "proj": 12.72,
        "live": 8.3,
        "on_bye": false
@@ -581,7 +571,7 @@
        "injury_body": null,
        "news_updated": 1797707437918,
        "proj": 9.29,
-       "live": 0.0,
+       "live": 9.5,
        "on_bye": false
       },
       {
@@ -633,13 +623,13 @@
     8
    ],
    "projected": [
-    172.24,
-    137.88
+    172.38,
+    136.57
    ],
    "projection_basis": "live score plus what's left",
    "live_projection": [
-    172.24,
-    137.88
+    172.38,
+    136.57
    ],
    "yet_to_play": [
     [
@@ -653,35 +643,32 @@
    ],
    "playing_now": [
     [],
-    [
-     "Matthew Stafford",
-     "Kyren Williams"
-    ]
+    []
    ],
    "projected_as_set": [
-    156.47,
+    156.61,
     136.42
    ],
    "projected_best": [
-    167.04,
+    167.14,
     146.25
    ],
    "live": [
     135.88,
-    97.92
+    123.24
    ],
    "win_prob": [
-    0.932,
-    0.068
+    0.973,
+    0.027
    ],
    "sides": [
     {
      "roster_id": 6,
      "live_points": 135.88,
-     "projected_set_lineup": 156.47,
-     "projected_best_lineup": 167.04,
-     "live_projection": 172.24,
-     "remaining_projection": 36.36,
+     "projected_set_lineup": 156.61,
+     "projected_best_lineup": 167.14,
+     "live_projection": 172.38,
+     "remaining_projection": 36.5,
      "yet_to_play": [
       "Patrick Mahomes",
       "T.J. Hockenson",
@@ -710,7 +697,7 @@
        "nfl_team": "WAS",
        "injury": "Questionable",
        "injury_body": "Arm",
-       "news_updated": 1797796548275,
+       "news_updated": 1797809450119,
        "slot": "QB",
        "proj": 18.41,
        "live": 15.78,
@@ -724,7 +711,7 @@
        "nfl_team": "TEN",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797625231406,
+       "news_updated": 1797812151756,
        "slot": "RB",
        "proj": 19.39,
        "live": 17.8,
@@ -738,7 +725,7 @@
        "nfl_team": "IND",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797707738035,
+       "news_updated": 1797811550374,
        "slot": "RB",
        "proj": 18.66,
        "live": 9.6,
@@ -752,7 +739,7 @@
        "nfl_team": "NYG",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797802248928,
+       "news_updated": 1797809450105,
        "slot": "WR",
        "proj": 13.87,
        "live": 21.4,
@@ -766,7 +753,7 @@
        "nfl_team": "CIN",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797628230174,
+       "news_updated": 1797810950521,
        "slot": "WR",
        "proj": 20.09,
        "live": 27.1,
@@ -778,11 +765,11 @@
        "name": "T.J. Hockenson",
        "pos": "TE",
        "nfl_team": "MIN",
-       "injury": "Questionable",
-       "injury_body": "Illness",
-       "news_updated": 1797772847028,
+       "injury": null,
+       "injury_body": null,
+       "news_updated": 1797813352172,
        "slot": "TE",
-       "proj": 11.69,
+       "proj": 11.79,
        "live": 0.0,
        "on_bye": false,
        "game_state": "not_started"
@@ -838,7 +825,7 @@
        "injury_body": null,
        "news_updated": null,
        "slot": "DEF",
-       "proj": 6.95,
+       "proj": 6.99,
        "live": 0.0,
        "on_bye": false,
        "game_state": "not_started"
@@ -852,9 +839,9 @@
        "nfl_team": "DAL",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797711938403,
+       "news_updated": 1797804949089,
        "proj": 13.94,
-       "live": 0.0,
+       "live": 14.0,
        "on_bye": false
       },
       {
@@ -888,7 +875,7 @@
        "nfl_team": "IND",
        "injury": "Questionable",
        "injury_body": "Concussion",
-       "news_updated": 1797800448560,
+       "news_updated": 1797811850538,
        "proj": 11.43,
        "live": 12.5,
        "on_bye": false
@@ -909,18 +896,15 @@
     },
     {
      "roster_id": 8,
-     "live_points": 97.92,
+     "live_points": 123.24,
      "projected_set_lineup": 136.42,
      "projected_best_lineup": 146.25,
-     "live_projection": 137.88,
-     "remaining_projection": 39.96,
+     "live_projection": 136.57,
+     "remaining_projection": 13.33,
      "yet_to_play": [
       "Rhamondre Stevenson"
      ],
-     "playing_now": [
-      "Matthew Stafford",
-      "Kyren Williams"
-     ],
+     "playing_now": [],
      "starters": [
       {
        "id": "6797",
@@ -946,9 +930,9 @@
        "news_updated": 1797626429921,
        "slot": "QB",
        "proj": 17.19,
-       "live": 1.68,
+       "live": 15.0,
        "on_bye": false,
-       "game_state": "in_progress"
+       "game_state": "final"
       },
       {
        "id": "3198",
@@ -957,7 +941,7 @@
        "nfl_team": "BAL",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797654032497,
+       "news_updated": 1797807049728,
        "slot": "RB",
        "proj": 13.21,
        "live": 13.4,
@@ -974,9 +958,9 @@
        "news_updated": 1797627329961,
        "slot": "RB",
        "proj": 13.17,
-       "live": 1.9,
+       "live": 13.9,
        "on_bye": false,
-       "game_state": "in_progress"
+       "game_state": "final"
       },
       {
        "id": "9488",
@@ -1041,7 +1025,7 @@
        "nfl_team": "PIT",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797697836956,
+       "news_updated": 1797812450691,
        "slot": "FLEX",
        "proj": 8.97,
        "live": 6.8,
@@ -1151,13 +1135,13 @@
     7
    ],
    "projected": [
-    143.85,
-    136.15
+    153.03,
+    134.93
    ],
    "projection_basis": "live score plus what's left",
    "live_projection": [
-    143.85,
-    136.15
+    153.03,
+    134.93
    ],
    "yet_to_play": [
     [
@@ -1170,44 +1154,38 @@
     ]
    ],
    "playing_now": [
-    [
-     "Braelon Allen"
-    ],
-    [
-     "Blake Corum"
-    ]
+    [],
+    []
    ],
    "projected_as_set": [
-    138.42,
-    159.67
+    138.61,
+    159.79
    ],
    "projected_best": [
-    158.49,
+    158.68,
     164.64
    ],
    "live": [
-    106.04,
-    86.06
+    123.54,
+    102.06
    ],
    "win_prob": [
-    0.623,
-    0.377
+    0.81,
+    0.19
    ],
    "sides": [
     {
      "roster_id": 1,
-     "live_points": 106.04,
-     "projected_set_lineup": 138.42,
-     "projected_best_lineup": 158.49,
-     "live_projection": 143.85,
-     "remaining_projection": 37.81,
+     "live_points": 123.54,
+     "projected_set_lineup": 138.61,
+     "projected_best_lineup": 158.68,
+     "live_projection": 153.03,
+     "remaining_projection": 29.49,
      "yet_to_play": [
       "Justin Jefferson",
       "Rashee Rice"
      ],
-     "playing_now": [
-      "Braelon Allen"
-     ],
+     "playing_now": [],
      "starters": [
       {
        "id": "4984",
@@ -1230,7 +1208,7 @@
        "nfl_team": "GB",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797794747975,
+       "news_updated": 1797809751491,
        "slot": "QB",
        "proj": 22.81,
        "live": 27.3,
@@ -1261,9 +1239,9 @@
        "news_updated": 1797694236521,
        "slot": "RB",
        "proj": 10.95,
-       "live": 3.1,
+       "live": 20.6,
        "on_bye": false,
-       "game_state": "in_progress"
+       "game_state": "final"
       },
       {
        "id": "7569",
@@ -1272,7 +1250,7 @@
        "nfl_team": "HOU",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797688536065,
+       "news_updated": 1797810049847,
        "slot": "WR",
        "proj": 14.73,
        "live": 8.7,
@@ -1288,7 +1266,7 @@
        "injury_body": null,
        "news_updated": 1797631230370,
        "slot": "WR",
-       "proj": 19.01,
+       "proj": 19.2,
        "live": 0.0,
        "on_bye": false,
        "game_state": "not_started"
@@ -1314,7 +1292,7 @@
        "nfl_team": "CAR",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797631530454,
+       "news_updated": 1797807049375,
        "slot": "FLEX",
        "proj": 14.14,
        "live": 4.8,
@@ -1372,9 +1350,9 @@
        "nfl_team": "NYJ",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797693936581,
+       "news_updated": 1797810349833,
        "proj": 18.04,
-       "live": 4.64,
+       "live": 13.34,
        "on_bye": false
       },
       {
@@ -1382,9 +1360,9 @@
        "name": "Josh Jacobs",
        "pos": "RB",
        "nfl_team": "GB",
-       "injury": null,
-       "injury_body": null,
-       "news_updated": 1797632130441,
+       "injury": "Questionable",
+       "injury_body": "Illness",
+       "news_updated": 1797809751509,
        "proj": 17.57,
        "live": 17.5,
        "on_bye": false
@@ -1398,7 +1376,7 @@
        "injury_body": null,
        "news_updated": 1797640831238,
        "proj": 13.64,
-       "live": 1.0,
+       "live": 22.5,
        "on_bye": false
       },
       {
@@ -1441,18 +1419,16 @@
     },
     {
      "roster_id": 7,
-     "live_points": 86.06,
-     "projected_set_lineup": 159.67,
+     "live_points": 102.06,
+     "projected_set_lineup": 159.79,
      "projected_best_lineup": 164.64,
-     "live_projection": 136.15,
-     "remaining_projection": 50.09,
+     "live_projection": 134.93,
+     "remaining_projection": 32.87,
      "yet_to_play": [
       "Kenneth Walker III",
       "Aaron Jones Sr."
      ],
-     "playing_now": [
-      "Blake Corum"
-     ],
+     "playing_now": [],
      "starters": [
       {
        "id": "6770",
@@ -1506,9 +1482,9 @@
        "news_updated": 1797626729932,
        "slot": "RB",
        "proj": 19.77,
-       "live": 6.5,
+       "live": 23.5,
        "on_bye": false,
-       "game_state": "in_progress"
+       "game_state": "final"
       },
       {
        "id": "11620",
@@ -1531,7 +1507,7 @@
        "nfl_team": "WAS",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797612328647,
+       "news_updated": 1797810950506,
        "slot": "WR",
        "proj": 11.95,
        "live": 12.4,
@@ -1545,7 +1521,7 @@
        "nfl_team": "NYG",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797699036978,
+       "news_updated": 1797805849282,
        "slot": "TE",
        "proj": 13.06,
        "live": 4.0,
@@ -1561,7 +1537,7 @@
        "injury_body": null,
        "news_updated": 1797630930277,
        "slot": "FLEX",
-       "proj": 10.56,
+       "proj": 10.68,
        "live": 0.0,
        "on_bye": false,
        "game_state": "not_started"
@@ -1604,7 +1580,7 @@
        "news_updated": null,
        "slot": "DEF",
        "proj": 7.98,
-       "live": 6.0,
+       "live": 5.0,
        "on_bye": false,
        "game_state": "final"
       }
@@ -1617,7 +1593,7 @@
        "nfl_team": "CAR",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797630630256,
+       "news_updated": 1797810650249,
        "proj": 19.06,
        "live": 30.5,
        "on_bye": false
@@ -1631,7 +1607,7 @@
        "injury_body": null,
        "news_updated": 1797694236493,
        "proj": 14.71,
-       "live": 0.0,
+       "live": 17.7,
        "on_bye": false
       },
       {
@@ -1641,7 +1617,7 @@
        "nfl_team": "NYG",
        "injury": null,
        "injury_body": null,
-       "news_updated": 1797697536952,
+       "news_updated": 1797810950010,
        "proj": 11.99,
        "live": 19.2,
        "on_bye": false
@@ -1749,7 +1725,7 @@
      "nfl_team": "TB",
      "injury": null,
      "injury_body": null,
-     "news_updated": 1797777345915,
+     "news_updated": 1797812150554,
      "to": 3,
      "proj_this_week": 13.67
     }
@@ -1821,7 +1797,7 @@
      "nfl_team": "IND",
      "injury": null,
      "injury_body": null,
-     "news_updated": 1797709238152,
+     "news_updated": 1797811851386,
      "to": 3,
      "proj_this_week": 7.84
     }
@@ -1836,7 +1812,7 @@
      "injury_body": null,
      "news_updated": 1797629430366,
      "from": 3,
-     "proj_this_week": 7.21
+     "proj_this_week": 7.23
     }
    ],
    "waiver_bid": null,
@@ -1852,7 +1828,7 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797777645976,
-   "count": 309256,
+   "count": 262464,
    "rats_owner": 2,
    "proj_this_week": 10.49,
    "on_bye": false
@@ -1865,7 +1841,7 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797631830546,
-   "count": 235844,
+   "count": 221272,
    "rats_owner": null,
    "proj_this_week": 10.5,
    "on_bye": false
@@ -1878,7 +1854,7 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797782148016,
-   "count": 174078,
+   "count": 196560,
    "rats_owner": null,
    "proj_this_week": 5.97,
    "on_bye": false
@@ -1891,7 +1867,7 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797694536564,
-   "count": 118260,
+   "count": 109550,
    "rats_owner": null,
    "proj_this_week": 7.36,
    "on_bye": false
@@ -1904,7 +1880,7 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797629130131,
-   "count": 100824,
+   "count": 94992,
    "rats_owner": null,
    "proj_this_week": 6.93,
    "on_bye": false
@@ -1917,9 +1893,22 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797781846511,
-   "count": 85329,
+   "count": 70533,
    "rats_owner": null,
    "proj_this_week": 8.94,
+   "on_bye": false
+  },
+  {
+   "id": "9506",
+   "name": "Sean Tucker",
+   "pos": "RB",
+   "nfl_team": "TB",
+   "injury": null,
+   "injury_body": null,
+   "news_updated": 1797812150554,
+   "count": 63900,
+   "rats_owner": 3,
+   "proj_this_week": 13.67,
    "on_bye": false
   },
   {
@@ -1930,35 +1919,9 @@
    "injury": null,
    "injury_body": null,
    "news_updated": null,
-   "count": 79170,
+   "count": 60655,
    "rats_owner": null,
    "proj_this_week": 8.35,
-   "on_bye": false
-  },
-  {
-   "id": "9506",
-   "name": "Sean Tucker",
-   "pos": "RB",
-   "nfl_team": "TB",
-   "injury": null,
-   "injury_body": null,
-   "news_updated": 1797777345915,
-   "count": 67599,
-   "rats_owner": 3,
-   "proj_this_week": 13.67,
-   "on_bye": false
-  },
-  {
-   "id": "12524",
-   "name": "Shedeur Sanders",
-   "pos": "QB",
-   "nfl_team": "CLE",
-   "injury": null,
-   "injury_body": null,
-   "news_updated": 1797700837240,
-   "count": 58880,
-   "rats_owner": 4,
-   "proj_this_week": 15.2,
    "on_bye": false
   },
   {
@@ -1969,9 +1932,22 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797691236367,
-   "count": 56100,
+   "count": 48408,
    "rats_owner": null,
    "proj_this_week": 9.13,
+   "on_bye": false
+  },
+  {
+   "id": "12524",
+   "name": "Shedeur Sanders",
+   "pos": "QB",
+   "nfl_team": "CLE",
+   "injury": null,
+   "injury_body": null,
+   "news_updated": 1797700837240,
+   "count": 47856,
+   "rats_owner": 4,
+   "proj_this_week": 15.2,
    "on_bye": false
   },
   {
@@ -1982,22 +1958,9 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797696336810,
-   "count": 55782,
+   "count": 44946,
    "rats_owner": null,
    "proj_this_week": 12.07,
-   "on_bye": false
-  },
-  {
-   "id": "8111",
-   "name": "Cade Otton",
-   "pos": "TE",
-   "nfl_team": "TB",
-   "injury": null,
-   "injury_body": null,
-   "news_updated": 1797708938054,
-   "count": 49740,
-   "rats_owner": null,
-   "proj_this_week": 8.76,
    "on_bye": false
   },
   {
@@ -2008,9 +1971,35 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797628530094,
-   "count": 48357,
+   "count": 43938,
    "rats_owner": null,
    "proj_this_week": 8.0,
+   "on_bye": false
+  },
+  {
+   "id": "8111",
+   "name": "Cade Otton",
+   "pos": "TE",
+   "nfl_team": "TB",
+   "injury": null,
+   "injury_body": null,
+   "news_updated": 1797708938054,
+   "count": 41808,
+   "rats_owner": null,
+   "proj_this_week": 8.76,
+   "on_bye": false
+  },
+  {
+   "id": "8154",
+   "name": "Brian Robinson Jr.",
+   "pos": "RB",
+   "nfl_team": "ATL",
+   "injury": null,
+   "injury_body": null,
+   "news_updated": 1797807949832,
+   "count": 39024,
+   "rats_owner": null,
+   "proj_this_week": 4.07,
    "on_bye": false
   },
   {
@@ -2020,40 +2009,14 @@
    "nfl_team": "GB",
    "injury": null,
    "injury_body": null,
-   "news_updated": 1797299751746,
-   "count": 41548,
+   "news_updated": 1797806751497,
+   "count": 38784,
    "rats_owner": null,
    "proj_this_week": 7.45,
-   "on_bye": false
-  },
-  {
-   "id": "13424",
-   "name": "Seth McGowan",
-   "pos": "RB",
-   "nfl_team": "IND",
-   "injury": null,
-   "injury_body": null,
-   "news_updated": 1797710138338,
-   "count": 37568,
-   "rats_owner": null,
-   "proj_this_week": 5.87,
    "on_bye": false
   }
  ],
  "trending_drops": [
-  {
-   "id": "8205",
-   "name": "Isiah Pacheco",
-   "pos": "RB",
-   "nfl_team": "DET",
-   "injury": "Out",
-   "injury_body": "Ankle",
-   "news_updated": 1797631830567,
-   "count": 119832,
-   "rats_owner": null,
-   "proj_this_week": 0.0,
-   "on_bye": false
-  },
   {
    "id": "1945",
    "name": "Chris Boswell",
@@ -2062,7 +2025,20 @@
    "injury": "Out",
    "injury_body": "Back",
    "news_updated": 1797785448090,
-   "count": 119004,
+   "count": 115968,
+   "rats_owner": null,
+   "proj_this_week": 0.0,
+   "on_bye": false
+  },
+  {
+   "id": "8205",
+   "name": "Isiah Pacheco",
+   "pos": "RB",
+   "nfl_team": "DET",
+   "injury": "Out",
+   "injury_body": "Ankle",
+   "news_updated": 1797631830567,
+   "count": 109992,
    "rats_owner": null,
    "proj_this_week": 0.0,
    "on_bye": false
@@ -2075,33 +2051,7 @@
    "injury": "Out",
    "injury_body": "Concussion",
    "news_updated": 1797630930245,
-   "count": 115388,
-   "rats_owner": null,
-   "proj_this_week": 0.0,
-   "on_bye": false
-  },
-  {
-   "id": "2505",
-   "name": "Darren Waller",
-   "pos": "TE",
-   "nfl_team": "CAR",
-   "injury": "Out",
-   "injury_body": "Knee",
-   "news_updated": 1797786046969,
-   "count": 84267,
-   "rats_owner": null,
-   "proj_this_week": 0.0,
-   "on_bye": false
-  },
-  {
-   "id": "10219",
-   "name": "Chris Rodriguez Jr.",
-   "pos": "RB",
-   "nfl_team": "JAX",
-   "injury": null,
-   "injury_body": null,
-   "news_updated": 1797540322401,
-   "count": 78822,
+   "count": 106400,
    "rats_owner": null,
    "proj_this_week": 0.0,
    "on_bye": false
@@ -2114,9 +2064,35 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797781846511,
-   "count": 76059,
+   "count": 84798,
    "rats_owner": null,
    "proj_this_week": 8.94,
+   "on_bye": false
+  },
+  {
+   "id": "2505",
+   "name": "Darren Waller",
+   "pos": "TE",
+   "nfl_team": "CAR",
+   "injury": "Out",
+   "injury_body": "Knee",
+   "news_updated": 1797786046969,
+   "count": 74754,
+   "rats_owner": null,
+   "proj_this_week": 0.0,
+   "on_bye": false
+  },
+  {
+   "id": "10219",
+   "name": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "nfl_team": "JAX",
+   "injury": null,
+   "injury_body": null,
+   "news_updated": 1797540322401,
+   "count": 69381,
+   "rats_owner": null,
+   "proj_this_week": 0.0,
    "on_bye": false
   },
   {
@@ -2127,7 +2103,7 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797705937850,
-   "count": 54468,
+   "count": 49527,
    "rats_owner": null,
    "proj_this_week": 8.26,
    "on_bye": false
@@ -2140,9 +2116,22 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797269148353,
-   "count": 51399,
+   "count": 45990,
    "rats_owner": null,
    "proj_this_week": 1.28,
+   "on_bye": false
+  },
+  {
+   "id": "8111",
+   "name": "Cade Otton",
+   "pos": "TE",
+   "nfl_team": "TB",
+   "injury": null,
+   "injury_body": null,
+   "news_updated": 1797708938054,
+   "count": 45054,
+   "rats_owner": null,
+   "proj_this_week": 8.76,
    "on_bye": false
   },
   {
@@ -2153,7 +2142,7 @@
    "injury": "IR",
    "injury_body": "Knee - MCL",
    "news_updated": 1797529522533,
-   "count": 48292,
+   "count": 42932,
    "rats_owner": 1,
    "proj_this_week": 0.0,
    "on_bye": false
@@ -2166,35 +2155,9 @@
    "injury": null,
    "injury_body": null,
    "news_updated": null,
-   "count": 43050,
+   "count": 39746,
    "rats_owner": null,
    "proj_this_week": 6.73,
-   "on_bye": false
-  },
-  {
-   "id": "JAX",
-   "name": "Jacksonville Jaguars D/ST",
-   "pos": "DEF",
-   "nfl_team": "JAX",
-   "injury": null,
-   "injury_body": null,
-   "news_updated": null,
-   "count": 42786,
-   "rats_owner": 1,
-   "proj_this_week": 5.97,
-   "on_bye": false
-  },
-  {
-   "id": "DET",
-   "name": "Detroit Lions D/ST",
-   "pos": "DEF",
-   "nfl_team": "DET",
-   "injury": null,
-   "injury_body": null,
-   "news_updated": null,
-   "count": 38322,
-   "rats_owner": 4,
-   "proj_this_week": 5.73,
    "on_bye": false
   },
   {
@@ -2205,35 +2168,48 @@
    "injury": null,
    "injury_body": null,
    "news_updated": 1797711338280,
-   "count": 37719,
+   "count": 37935,
    "rats_owner": 3,
    "proj_this_week": 6.89,
    "on_bye": false
   },
   {
-   "id": "8154",
-   "name": "Brian Robinson Jr.",
-   "pos": "RB",
-   "nfl_team": "ATL",
-   "injury": null,
-   "injury_body": null,
-   "news_updated": 1797785148891,
-   "count": 37602,
-   "rats_owner": null,
-   "proj_this_week": 4.07,
-   "on_bye": false
-  },
-  {
-   "id": "8111",
-   "name": "Cade Otton",
-   "pos": "TE",
+   "id": "13317",
+   "name": "Ted Hurst III",
+   "pos": "WR",
    "nfl_team": "TB",
    "injury": null,
    "injury_body": null,
-   "news_updated": 1797708938054,
-   "count": 36246,
+   "news_updated": 1797691236367,
+   "count": 37356,
    "rats_owner": null,
-   "proj_this_week": 8.76,
+   "proj_this_week": 9.13,
+   "on_bye": false
+  },
+  {
+   "id": "12524",
+   "name": "Shedeur Sanders",
+   "pos": "QB",
+   "nfl_team": "CLE",
+   "injury": null,
+   "injury_body": null,
+   "news_updated": 1797700837240,
+   "count": 35240,
+   "rats_owner": 4,
+   "proj_this_week": 15.2,
+   "on_bye": false
+  },
+  {
+   "id": "JAX",
+   "name": "Jacksonville Jaguars D/ST",
+   "pos": "DEF",
+   "nfl_team": "JAX",
+   "injury": null,
+   "injury_body": null,
+   "news_updated": null,
+   "count": 35124,
+   "rats_owner": 1,
+   "proj_this_week": 5.97,
    "on_bye": false
   }
  ],
@@ -2245,7 +2221,7 @@
    "nfl_team": "WAS",
    "injury": "Questionable",
    "injury_body": "Arm",
-   "news_updated": 1797796548275,
+   "news_updated": 1797809450119,
    "roster_id": 6,
    "proj_this_week": 18.41
   },
@@ -2267,9 +2243,20 @@
    "nfl_team": "ATL",
    "injury": "Questionable",
    "injury_body": "Knee",
-   "news_updated": 1797800748580,
+   "news_updated": 1797806149244,
    "roster_id": 5,
    "proj_this_week": 17.94
+  },
+  {
+   "id": "5850",
+   "name": "Josh Jacobs",
+   "pos": "RB",
+   "nfl_team": "GB",
+   "injury": "Questionable",
+   "injury_body": "Illness",
+   "news_updated": 1797809751509,
+   "roster_id": 1,
+   "proj_this_week": 17.57
   },
   {
    "id": "9224",
@@ -2289,7 +2276,7 @@
    "nfl_team": "TEN",
    "injury": "Out",
    "injury_body": "Ankle",
-   "news_updated": 1797802849352,
+   "news_updated": 1797812752179,
    "roster_id": 5,
    "proj_this_week": 16.26
   },
@@ -2327,24 +2314,13 @@
    "proj_this_week": 12.7
   },
   {
-   "id": "5844",
-   "name": "T.J. Hockenson",
-   "pos": "TE",
-   "nfl_team": "MIN",
-   "injury": "Questionable",
-   "injury_body": "Illness",
-   "news_updated": 1797772847028,
-   "roster_id": 6,
-   "proj_this_week": 11.69
-  },
-  {
    "id": "12518",
    "name": "Tyler Warren",
    "pos": "TE",
    "nfl_team": "IND",
    "injury": "Questionable",
    "injury_body": "Concussion",
-   "news_updated": 1797800448560,
+   "news_updated": 1797811850538,
    "roster_id": 6,
    "proj_this_week": 11.43
   },
@@ -2576,30 +2552,13 @@
   ]
  },
  "update": {
-  "phase": "after_early",
-  "label": "After the early games",
-  "time": "1:49 PM",
-  "nfl_games_final": 11,
-  "nfl_games_live": 3,
+  "phase": "after_late",
+  "label": "After the late games",
+  "time": "4:49 PM",
+  "nfl_games_final": 14,
+  "nfl_games_live": 0,
   "nfl_games_left": 2
  },
- "open_decisions": [
-  {
-   "id": "w15-r6-s6",
-   "roster_id": 6,
-   "slot": "TE",
-   "reason": "injury",
-   "current": {
-    "name": "T.J. Hockenson",
-    "pos": "TE",
-    "proj": 11.69,
-    "injury": "Questionable"
-   },
-   "options": [],
-   "via_flex_shuffle": false,
-   "needs_waiver_add": true,
-   "deadline": null
-  }
- ],
+ "open_decisions": [],
  "resolved_decisions": []
 }
