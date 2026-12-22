@@ -141,10 +141,12 @@ class Edition:
         return next(m for m in self.f["matchups"] if m["matchup_id"] == mid)
 
     def team_matchup(self, rid):
-        return next(m for m in self.f["matchups"] if rid in (m["winner"], m["loser"]))
+        return next((m for m in self.f["matchups"] if rid in (m["winner"], m["loser"])), None)
 
     def result(self, rid):
         m = self.team_matchup(rid)
+        if m is None:  # playoff bye
+            return None
         me = next(x for x in m["sides"] if x["roster_id"] == rid)
         op = next(x for x in m["sides"] if x["roster_id"] != rid)
         return {"wl": "W" if m["winner"] == rid else "L", "pts": me["points"], "opp_pts": op["points"], "opp": op["roster_id"]}

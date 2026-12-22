@@ -160,7 +160,7 @@
   <div class="beats">
     {% for b in s.beats %}{% set t = T(b.roster_id) %}{% set res = result(b.roster_id) %}
     <a class="beat" href="{{ story_path(b) }}">
-      <div class="banner" style="--tc:{{ t.color }}">{{ av(t, 64, "ring") }}<div class="bt"><span class="pos num">{{ ordinal(t.standing) }} · {{ dash(t.record) }}</span><span class="tn">{{ t.name }}</span><span class="res num"><b class="{{ res.wl }}">{{ res.wl }}</b> {{ "%.2f"|format(res.pts) }}–{{ "%.2f"|format(res.opp_pts) }} vs {{ T(res.opp).name }}</span></div></div>
+      <div class="banner" style="--tc:{{ t.color }}">{{ av(t, 64, "ring") }}<div class="bt"><span class="pos num">{{ ordinal(t.standing) }} · {{ dash(t.record) }}</span><span class="tn">{{ t.name }}</span><span class="res num">{% if res %}<b class="{{ res.wl }}">{{ res.wl }}</b> {{ "%.2f"|format(res.pts) }}–{{ "%.2f"|format(res.opp_pts) }} vs {{ T(res.opp).name }}{% else %}Bye{% endif %}</span></div></div>
       <div class="body"><h3>{{ b.headline }}</h3><div class="by">{{ t.reporter }}</div><p>{{ b.body[0] }}</p>
         {% if b.insight %}<div class="read"><span>The Insider’s read</span>{{ b.insight }}</div>{% endif %}
         {{ chips(b.roster_id, A, pct) }}

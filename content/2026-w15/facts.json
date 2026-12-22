@@ -1,0 +1,8741 @@
+{
+ "publication": "The R.A.T.S. Report",
+ "season": "2026",
+ "week": 15,
+ "generated_at": "2026-12-21T21:42-08:00",
+ "league": {
+  "num_teams": 8,
+  "format": "2-QB PPR",
+  "playoff_teams": 6,
+  "playoff_week_start": 15,
+  "trade_deadline_week": 11
+ },
+ "teams": {
+  "1": {
+   "roster_id": 1,
+   "name": "Big Stric Energy",
+   "owner": "mikestric",
+   "slug": "big-stric-energy",
+   "color": "#7DBE1E",
+   "reporter": "Big Stric Energy Insider",
+   "avatar_url": "https://sleepercdn.com/uploads/73d1fcac564bbe6a0888a9f5aa2d75b1",
+   "record_before": "3-11",
+   "record": "4-11",
+   "pf": 2124.4,
+   "pa": 2319.18,
+   "pf_rank": 6,
+   "standing": 7,
+   "streak": "W1"
+  },
+  "2": {
+   "roster_id": 2,
+   "name": "Poochinski",
+   "owner": "Poochinskii",
+   "slug": "poochinski",
+   "color": "#1F6FEB",
+   "reporter": "Poochinski Insider",
+   "avatar_url": "https://sleepercdn.com/uploads/ade85c7223c5ee9594ac9f2ac515b047.jpg",
+   "record_before": "12-2",
+   "record": "12-2",
+   "pf": 2417.4,
+   "pa": 2124.2,
+   "pf_rank": 2,
+   "standing": 1,
+   "streak": "W6"
+  },
+  "3": {
+   "roster_id": 3,
+   "name": "Maye I touch your TDs?",
+   "owner": "csalguero",
+   "slug": "maye-i-touch-your-tds",
+   "color": "#0E9F8E",
+   "reporter": "Maye I touch your TDs? Insider",
+   "avatar_url": "https://sleepercdn.com/avatars/82aec8e811b839b8ec25d7b458afd57b",
+   "record_before": "6-8",
+   "record": "6-9",
+   "pf": 2424.28,
+   "pa": 2400.96,
+   "pf_rank": 1,
+   "standing": 6,
+   "streak": "L1"
+  },
+  "4": {
+   "roster_id": 4,
+   "name": "Cherry Blossom",
+   "owner": "benshapiro12",
+   "slug": "cherry-blossom",
+   "color": "#D9468F",
+   "reporter": "Cherry Blossom Insider",
+   "avatar_url": "https://sleepercdn.com/uploads/3e766fe9de11adae1e7cfc6b1b81f18f.jpg",
+   "record_before": "7-7",
+   "record": "8-7",
+   "pf": 2403.02,
+   "pa": 2391.16,
+   "pf_rank": 4,
+   "standing": 3,
+   "streak": "W2"
+  },
+  "5": {
+   "roster_id": 5,
+   "name": "Bad things man bad things",
+   "owner": "originallobcity",
+   "slug": "bad-things-man-bad-things",
+   "color": "#D7263D",
+   "reporter": "Bad things man bad things Insider",
+   "avatar_url": "https://sleepercdn.com/avatars/7572250c2fb084c434fed0e82229e183",
+   "record_before": "11-3",
+   "record": "11-3",
+   "pf": 2409.36,
+   "pa": 2034.52,
+   "pf_rank": 3,
+   "standing": 2,
+   "streak": "W3"
+  },
+  "6": {
+   "roster_id": 6,
+   "name": "deeboliciouskins",
+   "owner": "deeboliciouskins",
+   "slug": "deeboliciouskins",
+   "color": "#E8660C",
+   "reporter": "deeboliciouskins Insider",
+   "avatar_url": "https://sleepercdn.com/avatars/d22e52781a5d7a94bcbf2aa70e748382",
+   "record_before": "6-8",
+   "record": "7-8",
+   "pf": 2365.84,
+   "pa": 2260.04,
+   "pf_rank": 5,
+   "standing": 5,
+   "streak": "W1"
+  },
+  "7": {
+   "roster_id": 7,
+   "name": "Santa Clara\u2019s Finest",
+   "owner": "PurdyAvg",
+   "slug": "santa-clara-s-finest",
+   "color": "#B8870B",
+   "reporter": "Santa Clara\u2019s Finest Insider",
+   "avatar_url": "https://sleepercdn.com/uploads/3ed4f2330b5ecd0dceca1007e36d51ea.jpg",
+   "record_before": "3-11",
+   "record": "3-12",
+   "pf": 2088.12,
+   "pa": 2559.4,
+   "pf_rank": 7,
+   "standing": 8,
+   "streak": "L5"
+  },
+  "8": {
+   "roster_id": 8,
+   "name": "AB81",
+   "owner": "AB81",
+   "slug": "ab81",
+   "color": "#7C4DFF",
+   "reporter": "AB81 Insider",
+   "avatar_url": "https://sleepercdn.com/avatars/578c6b253dd7b4bab45382e1af102204",
+   "record_before": "8-6",
+   "record": "8-7",
+   "pf": 2039.1,
+   "pa": 2182.06,
+   "pf_rank": 8,
+   "standing": 4,
+   "streak": "L3"
+  }
+ },
+ "standings": [
+  2,
+  5,
+  4,
+  8,
+  6,
+  3,
+  1,
+  7
+ ],
+ "matchups": [
+  {
+   "matchup_id": 4,
+   "winner": 1,
+   "loser": 7,
+   "margin": 9.58,
+   "sides": [
+    {
+     "roster_id": 1,
+     "points": 145.64,
+     "starters": [
+      {
+       "id": "4984",
+       "name": "Josh Allen",
+       "pos": "QB",
+       "nfl_team": "BUF",
+       "pts": 33.54,
+       "game_day": "Sat"
+      },
+      {
+       "id": "6804",
+       "name": "Jordan Love",
+       "pos": "QB",
+       "nfl_team": "GB",
+       "pts": 27.3,
+       "game_day": "Sun"
+      },
+      {
+       "id": "4866",
+       "name": "Saquon Barkley",
+       "pos": "RB",
+       "nfl_team": "PHI",
+       "pts": 7.6,
+       "game_day": "Sat"
+      },
+      {
+       "id": "11576",
+       "name": "Braelon Allen",
+       "pos": "RB",
+       "nfl_team": "NYJ",
+       "pts": 20.6,
+       "game_day": "Sun"
+      },
+      {
+       "id": "7569",
+       "name": "Nico Collins",
+       "pos": "WR",
+       "nfl_team": "HOU",
+       "pts": 8.7,
+       "game_day": "Sun"
+      },
+      {
+       "id": "6794",
+       "name": "Justin Jefferson",
+       "pos": "WR",
+       "nfl_team": "MIN",
+       "pts": 19.4,
+       "game_day": "Sun"
+      },
+      {
+       "id": "9484",
+       "name": "Tucker Kraft",
+       "pos": "TE",
+       "nfl_team": "GB",
+       "pts": 0.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "11646",
+       "name": "Jalen Coker",
+       "pos": "WR",
+       "nfl_team": "CAR",
+       "pts": 4.8,
+       "game_day": "Sun"
+      },
+      {
+       "id": "10229",
+       "name": "Rashee Rice",
+       "pos": "WR",
+       "nfl_team": "KC",
+       "pts": 2.7,
+       "game_day": "Mon"
+      },
+      {
+       "id": "7042",
+       "name": "Tyler Bass",
+       "pos": "K",
+       "nfl_team": "BUF",
+       "pts": 8.0,
+       "game_day": "Sat"
+      },
+      {
+       "id": "JAX",
+       "name": "Jacksonville Jaguars D/ST",
+       "pos": "DEF",
+       "nfl_team": "JAX",
+       "pts": 13.0,
+       "game_day": "Sun"
+      }
+     ],
+     "bench": [
+      {
+       "id": "12527",
+       "name": "Ashton Jeanty",
+       "pos": "RB",
+       "nfl_team": "LV",
+       "pts": 22.5,
+       "game_day": "Sun"
+      },
+      {
+       "id": "5850",
+       "name": "Josh Jacobs",
+       "pos": "RB",
+       "nfl_team": "GB",
+       "pts": 17.5,
+       "game_day": "Sun"
+      },
+      {
+       "id": "1373",
+       "name": "Geno Smith",
+       "pos": "QB",
+       "nfl_team": "NYJ",
+       "pts": 13.34,
+       "game_day": "Sun"
+      },
+      {
+       "id": "5846",
+       "name": "DK Metcalf",
+       "pos": "WR",
+       "nfl_team": "PIT",
+       "pts": 12.7,
+       "game_day": "Sun"
+      },
+      {
+       "id": "10236",
+       "name": "Dalton Kincaid",
+       "pos": "TE",
+       "nfl_team": "BUF",
+       "pts": 1.6,
+       "game_day": "Sat"
+      },
+      {
+       "id": "2133",
+       "name": "Davante Adams",
+       "pos": "WR",
+       "nfl_team": "LAR",
+       "pts": 0.0,
+       "game_day": "Sun"
+      }
+     ],
+     "optimal_points": 184.84,
+     "points_left_on_bench": 39.2,
+     "should_have_started": [
+      {
+       "name": "Ashton Jeanty",
+       "pos": "RB",
+       "pts": 22.5
+      },
+      {
+       "name": "Josh Jacobs",
+       "pos": "RB",
+       "pts": 17.5
+      },
+      {
+       "name": "DK Metcalf",
+       "pos": "WR",
+       "pts": 12.7
+      },
+      {
+       "name": "Dalton Kincaid",
+       "pos": "TE",
+       "pts": 1.6
+      }
+     ],
+     "should_have_sat": [
+      {
+       "name": "Saquon Barkley",
+       "pos": "RB",
+       "pts": 7.6
+      },
+      {
+       "name": "Tucker Kraft",
+       "pos": "TE",
+       "pts": 0.0
+      },
+      {
+       "name": "Jalen Coker",
+       "pos": "WR",
+       "pts": 4.8
+      },
+      {
+       "name": "Rashee Rice",
+       "pos": "WR",
+       "pts": 2.7
+      }
+     ],
+     "bench_swaps": [
+      {
+       "start": {
+        "name": "Ashton Jeanty",
+        "pos": "RB",
+        "pts": 22.5
+       },
+       "instead_of": {
+        "name": "Saquon Barkley",
+        "pos": "RB",
+        "pts": 7.6
+       },
+       "gain": 14.9
+      },
+      {
+       "start": {
+        "name": "Josh Jacobs",
+        "pos": "RB",
+        "pts": 17.5
+       },
+       "instead_of": {
+        "name": "Jalen Coker",
+        "pos": "WR",
+        "pts": 4.8
+       },
+       "gain": 12.7
+      },
+      {
+       "start": {
+        "name": "DK Metcalf",
+        "pos": "WR",
+        "pts": 12.7
+       },
+       "instead_of": {
+        "name": "Rashee Rice",
+        "pos": "WR",
+        "pts": 2.7
+       },
+       "gain": 10.0
+      },
+      {
+       "start": {
+        "name": "Dalton Kincaid",
+        "pos": "TE",
+        "pts": 1.6
+       },
+       "instead_of": {
+        "name": "Tucker Kraft",
+        "pos": "TE",
+        "pts": 0.0
+       },
+       "gain": 1.6
+      }
+     ],
+     "max_lead_before_final_day": {
+      "margin": 34.58,
+      "time": "Sun 8:00 PM"
+     },
+     "starter_stacks": {
+      "BUF": {
+       "players": [
+        "Josh Allen",
+        "Tyler Bass"
+       ],
+       "pts": 41.54
+      },
+      "GB": {
+       "players": [
+        "Jordan Love",
+        "Tucker Kraft"
+       ],
+       "pts": 27.3
+      }
+     },
+     "zero_starters": [
+      "Tucker Kraft"
+     ],
+     "busted_starters": [
+      {
+       "name": "Tucker Kraft",
+       "pos": "TE",
+       "reason": "did not play",
+       "injury_status_now": "IR",
+       "best_replacement": {
+        "name": "Dalton Kincaid",
+        "pos": "TE",
+        "pts": 1.6
+       },
+       "points_lost": 1.6
+      }
+     ],
+     "bye_starters": [],
+     "best_bench": {
+      "id": "12527",
+      "name": "Ashton Jeanty",
+      "pos": "RB",
+      "nfl_team": "LV",
+      "pts": 22.5,
+      "game_day": "Sun"
+     },
+     "max_lead": {
+      "margin": 34.58,
+      "time": "Sun 8:00 PM"
+     },
+     "optimal_would_have_won": null
+    },
+    {
+     "roster_id": 7,
+     "points": 136.06,
+     "starters": [
+      {
+       "id": "6770",
+       "name": "Joe Burrow",
+       "pos": "QB",
+       "nfl_team": "CIN",
+       "pts": 17.18,
+       "game_day": "Sun"
+      },
+      {
+       "id": "4892",
+       "name": "Baker Mayfield",
+       "pos": "QB",
+       "nfl_team": "TB",
+       "pts": 5.88,
+       "game_day": "Sun"
+      },
+      {
+       "id": "8151",
+       "name": "Kenneth Walker III",
+       "pos": "RB",
+       "nfl_team": "KC",
+       "pts": 24.8,
+       "game_day": "Mon"
+      },
+      {
+       "id": "11586",
+       "name": "Blake Corum",
+       "pos": "RB",
+       "nfl_team": "LAR",
+       "pts": 23.4,
+       "game_day": "Sun"
+      },
+      {
+       "id": "11620",
+       "name": "Rome Odunze",
+       "pos": "WR",
+       "nfl_team": "CHI",
+       "pts": 15.2,
+       "game_day": "Sat"
+      },
+      {
+       "id": "2449",
+       "name": "Stefon Diggs",
+       "pos": "WR",
+       "nfl_team": "WAS",
+       "pts": 12.4,
+       "game_day": "Sun"
+      },
+      {
+       "id": "8131",
+       "name": "Isaiah Likely",
+       "pos": "TE",
+       "nfl_team": "NYG",
+       "pts": 4.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "4199",
+       "name": "Aaron Jones Sr.",
+       "pos": "RB",
+       "nfl_team": "MIN",
+       "pts": 9.3,
+       "game_day": "Sun"
+      },
+      {
+       "id": "12490",
+       "name": "Bhayshul Tuten",
+       "pos": "RB",
+       "nfl_team": "JAX",
+       "pts": 13.9,
+       "game_day": "Sun"
+      },
+      {
+       "id": "4195",
+       "name": "Jake Elliott",
+       "pos": "K",
+       "nfl_team": "PHI",
+       "pts": 5.0,
+       "game_day": "Sat"
+      },
+      {
+       "id": "HOU",
+       "name": "Houston Texans D/ST",
+       "pos": "DEF",
+       "nfl_team": "HOU",
+       "pts": 5.0,
+       "game_day": "Sun"
+      }
+     ],
+     "bench": [
+      {
+       "id": "9228",
+       "name": "Bryce Young",
+       "pos": "QB",
+       "nfl_team": "CAR",
+       "pts": 30.5,
+       "game_day": "Sun"
+      },
+      {
+       "id": "12481",
+       "name": "Cam Skattebo",
+       "pos": "RB",
+       "nfl_team": "NYG",
+       "pts": 19.2,
+       "game_day": "Sun"
+      },
+      {
+       "id": "8146",
+       "name": "Garrett Wilson",
+       "pos": "WR",
+       "nfl_team": "NYJ",
+       "pts": 17.7,
+       "game_day": "Sun"
+      },
+      {
+       "id": "13346",
+       "name": "Denzel Boston",
+       "pos": "WR",
+       "nfl_team": "CLE",
+       "pts": 2.6,
+       "game_day": "Sun"
+      },
+      {
+       "id": "12517",
+       "name": "Colston Loveland",
+       "pos": "TE",
+       "nfl_team": "CHI",
+       "pts": 0.0,
+       "game_day": "Sat"
+      },
+      {
+       "id": "4881",
+       "name": "Lamar Jackson",
+       "pos": "QB",
+       "nfl_team": "BAL",
+       "pts": 0.0,
+       "game_day": "Sun"
+      }
+     ],
+     "optimal_points": 175.88,
+     "points_left_on_bench": 39.82,
+     "should_have_started": [
+      {
+       "name": "Bryce Young",
+       "pos": "QB",
+       "pts": 30.5
+      },
+      {
+       "name": "Cam Skattebo",
+       "pos": "RB",
+       "pts": 19.2
+      },
+      {
+       "name": "Garrett Wilson",
+       "pos": "WR",
+       "pts": 17.7
+      }
+     ],
+     "should_have_sat": [
+      {
+       "name": "Baker Mayfield",
+       "pos": "QB",
+       "pts": 5.88
+      },
+      {
+       "name": "Stefon Diggs",
+       "pos": "WR",
+       "pts": 12.4
+      },
+      {
+       "name": "Aaron Jones Sr.",
+       "pos": "RB",
+       "pts": 9.3
+      }
+     ],
+     "bench_swaps": [
+      {
+       "start": {
+        "name": "Bryce Young",
+        "pos": "QB",
+        "pts": 30.5
+       },
+       "instead_of": {
+        "name": "Baker Mayfield",
+        "pos": "QB",
+        "pts": 5.88
+       },
+       "gain": 24.62
+      },
+      {
+       "start": {
+        "name": "Cam Skattebo",
+        "pos": "RB",
+        "pts": 19.2
+       },
+       "instead_of": {
+        "name": "Aaron Jones Sr.",
+        "pos": "RB",
+        "pts": 9.3
+       },
+       "gain": 9.9
+      },
+      {
+       "start": {
+        "name": "Garrett Wilson",
+        "pos": "WR",
+        "pts": 17.7
+       },
+       "instead_of": {
+        "name": "Stefon Diggs",
+        "pos": "WR",
+        "pts": 12.4
+       },
+       "gain": 5.3
+      }
+     ],
+     "max_lead_before_final_day": {
+      "margin": 0.86,
+      "time": "Sat 5:40 PM"
+     },
+     "starter_stacks": {},
+     "zero_starters": [],
+     "busted_starters": [],
+     "bye_starters": [],
+     "best_bench": {
+      "id": "9228",
+      "name": "Bryce Young",
+      "pos": "QB",
+      "nfl_team": "CAR",
+      "pts": 30.5,
+      "game_day": "Sun"
+     },
+     "max_lead": {
+      "margin": 0.86,
+      "time": "Sat 5:40 PM"
+     },
+     "optimal_would_have_won": true
+    }
+   ],
+   "lead_changes": [
+    {
+     "time": "Sat 2:10 PM",
+     "new_leader": 7,
+     "score": [
+      2.6,
+      3.0
+     ],
+     "player": "Jake Elliott",
+     "play": "(8:53) 4-J.Elliott 29 yard field goal is GOOD, Center-41-R.Underwood, Holder-10-B.Mann.",
+     "time_estimated": false
+    },
+    {
+     "time": "Sat 2:29 PM",
+     "new_leader": 1,
+     "score": [
+      3.1,
+      3.0
+     ],
+     "player": "Saquon Barkley",
+     "play": "(15:00) (Shotgun) 26-S.Barkley left guard to SEA 34 for 4 yards (91-B.Murphy).",
+     "time_estimated": false
+    },
+    {
+     "time": "Sat 5:40 PM",
+     "new_leader": 7,
+     "score": [
+      7.84,
+      8.7
+     ],
+     "player": "Rome Odunze",
+     "play": "(8:01) (Shotgun) 18-C.Williams pass deep right to 15-R.Odunze to BUF 48 for 27 yards (47-C.Benford). Penalty on BUF-47-C.Benford, Illegal Contact, declined.",
+     "time_estimated": false
+    },
+    {
+     "time": "Sat 5:49 PM",
+     "new_leader": 1,
+     "score": [
+      9.08,
+      8.7
+     ],
+     "player": "Josh Allen",
+     "play": "(4:07) (Shotgun) 17-J.Allen pass deep middle to 2-D.Moore to CHI 34 for 17 yards (22-E.Hicks).",
+     "time_estimated": false
+    }
+   ],
+   "big_plays": [
+    {
+     "time": "Sat 2:03 PM",
+     "game": "SEA @ PHI",
+     "quarter": 1,
+     "desc": "(14:53) S.Barkley left tackle to PHI 30 for 5 yards (N.Emmanwori; L.Williams).",
+     "net_for_winner": 0.5,
+     "players": {
+      "1": [
+       {
+        "name": "Saquon Barkley",
+        "pts": 0.5
+       }
+      ],
+      "7": []
+     },
+     "score_before": [
+      0.0,
+      0.0
+     ],
+     "score_after": [
+      0.5,
+      0.0
+     ],
+     "changed_lead": true,
+     "id": "m4-p1"
+    },
+    {
+     "time": "Sat 2:10 PM",
+     "game": "SEA @ PHI",
+     "quarter": 1,
+     "desc": "(8:53) J.Elliott 29 yard field goal is GOOD, Center-R.Underwood, Holder-B.Mann.",
+     "net_for_winner": -3.0,
+     "players": {
+      "1": [],
+      "7": [
+       {
+        "name": "Jake Elliott",
+        "pts": 3.0
+       }
+      ]
+     },
+     "score_before": [
+      2.6,
+      0.0
+     ],
+     "score_after": [
+      2.6,
+      3.0
+     ],
+     "changed_lead": true,
+     "id": "m4-p2"
+    },
+    {
+     "time": "Sat 2:29 PM",
+     "game": "SEA @ PHI",
+     "quarter": 2,
+     "desc": "(15:00) S.Barkley left guard to SEA 34 for 4 yards (B.Murphy).",
+     "net_for_winner": 0.4,
+     "players": {
+      "1": [
+       {
+        "name": "Saquon Barkley",
+        "pts": 0.4
+       }
+      ],
+      "7": []
+     },
+     "score_before": [
+      2.7,
+      3.0
+     ],
+     "score_after": [
+      3.1,
+      3.0
+     ],
+     "changed_lead": true,
+     "id": "m4-p3"
+    },
+    {
+     "time": "Sat 5:40 PM",
+     "game": "CHI @ BUF",
+     "quarter": 1,
+     "desc": "(8:01) C.Williams pass deep right to R.Odunze to BUF 48 for 27 yards (C.Benford). Penalty on BUF-C.Benford, Illegal Contact, declined.",
+     "net_for_winner": -3.7,
+     "players": {
+      "1": [],
+      "7": [
+       {
+        "name": "Rome Odunze",
+        "pts": 3.7
+       }
+      ]
+     },
+     "score_before": [
+      7.84,
+      5.0
+     ],
+     "score_after": [
+      7.84,
+      8.7
+     ],
+     "changed_lead": true,
+     "id": "m4-p4"
+    },
+    {
+     "time": "Sat 5:49 PM",
+     "game": "CHI @ BUF",
+     "quarter": 1,
+     "desc": "(4:07) J.Allen pass deep middle to D.Moore to CHI 34 for 17 yards (E.Hicks).",
+     "net_for_winner": 0.68,
+     "players": {
+      "1": [
+       {
+        "name": "Josh Allen",
+        "pts": 0.68
+       }
+      ],
+      "7": []
+     },
+     "score_before": [
+      8.4,
+      8.7
+     ],
+     "score_after": [
+      9.08,
+      8.7
+     ],
+     "changed_lead": true,
+     "id": "m4-p5"
+    },
+    {
+     "time": "Sun 10:43 AM",
+     "game": "MIA @ GB",
+     "quarter": 2,
+     "desc": "(11:35) J.Love scrambles right end for 12 yards, TOUCHDOWN. Penalty on MIA-J.Marshall, Defensive Holding, declined.",
+     "net_for_winner": 7.2,
+     "players": {
+      "1": [
+       {
+        "name": "Jordan Love",
+        "pts": 1.2
+       },
+       {
+        "name": "Jordan Love",
+        "pts": 6.0
+       }
+      ],
+      "7": []
+     },
+     "score_before": [
+      55.2,
+      30.36
+     ],
+     "score_after": [
+      62.4,
+      30.36
+     ],
+     "changed_lead": false,
+     "id": "m4-p6"
+    },
+    {
+     "time": "Sun 11:30 AM",
+     "game": "JAX @ HOU",
+     "quarter": 2,
+     "desc": "(2:00) B.Tuten left end for 4 yards, TOUCHDOWN.",
+     "net_for_winner": -6.4,
+     "players": {
+      "1": [],
+      "7": [
+       {
+        "name": "Bhayshul Tuten",
+        "pts": 0.4
+       },
+       {
+        "name": "Bhayshul Tuten",
+        "pts": 6.0
+       }
+      ]
+     },
+     "score_before": [
+      70.26,
+      49.96
+     ],
+     "score_after": [
+      70.26,
+      56.36
+     ],
+     "changed_lead": false,
+     "id": "m4-p7"
+    },
+    {
+     "time": "Sun 2:16 PM",
+     "game": "DAL @ LA",
+     "quarter": 2,
+     "desc": "(5:07) B.Corum up the middle for 1 yard, TOUCHDOWN. DAL-O.Ogbonnia was injured during the play.",
+     "net_for_winner": -6.1,
+     "players": {
+      "1": [],
+      "7": [
+       {
+        "name": "Blake Corum",
+        "pts": 0.1
+       },
+       {
+        "name": "Blake Corum",
+        "pts": 6.0
+       }
+      ]
+     },
+     "score_before": [
+      107.64,
+      86.46
+     ],
+     "score_after": [
+      107.64,
+      92.56
+     ],
+     "changed_lead": false,
+     "id": "m4-p8"
+    },
+    {
+     "time": "Sun 7:26 PM",
+     "game": "DET @ MIN",
+     "quarter": 3,
+     "desc": "(2:21) K.Cousins pass short left to J.Jefferson for 7 yards, TOUCHDOWN.",
+     "net_for_winner": 7.7,
+     "players": {
+      "1": [
+       {
+        "name": "Justin Jefferson",
+        "pts": 1.7
+       },
+       {
+        "name": "Justin Jefferson",
+        "pts": 6.0
+       }
+      ],
+      "7": []
+     },
+     "score_before": [
+      132.94,
+      106.66
+     ],
+     "score_after": [
+      140.64,
+      106.66
+     ],
+     "changed_lead": false,
+     "id": "m4-p9"
+    },
+    {
+     "time": "Mon 5:39 PM",
+     "game": "NE @ KC",
+     "quarter": 1,
+     "desc": "(4:12) K.Walker right end for 2 yards, TOUCHDOWN.",
+     "net_for_winner": -6.2,
+     "players": {
+      "1": [],
+      "7": [
+       {
+        "name": "Kenneth Walker III",
+        "pts": 0.2
+       },
+       {
+        "name": "Kenneth Walker III",
+        "pts": 6.0
+       }
+      ]
+     },
+     "score_before": [
+      142.94,
+      112.86
+     ],
+     "score_after": [
+      142.94,
+      119.06
+     ],
+     "changed_lead": false,
+     "id": "m4-p10"
+    },
+    {
+     "time": "Mon 6:03 PM",
+     "game": "NE @ KC",
+     "quarter": 2,
+     "desc": "(8:55) K.Walker up the middle for 10 yards, TOUCHDOWN.",
+     "net_for_winner": -7.0,
+     "players": {
+      "1": [],
+      "7": [
+       {
+        "name": "Kenneth Walker III",
+        "pts": 1.0
+       },
+       {
+        "name": "Kenneth Walker III",
+        "pts": 6.0
+       }
+      ]
+     },
+     "score_before": [
+      144.24,
+      122.46
+     ],
+     "score_after": [
+      144.24,
+      129.46
+     ],
+     "changed_lead": false,
+     "id": "m4-p11"
+    }
+   ],
+   "entering_final_day": {
+    "day": "Monday",
+    "score": [
+     142.94,
+     111.26
+    ],
+    "remaining": {
+     "1": [
+      "Rashee Rice"
+     ],
+     "7": [
+      "Kenneth Walker III"
+     ]
+    }
+   },
+   "race": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     44.787,
+     0.5,
+     0.0
+    ],
+    [
+     44.809,
+     1.6,
+     0.0
+    ],
+    [
+     44.838,
+     2.6,
+     0.0
+    ],
+    [
+     44.905,
+     2.6,
+     3.0
+    ],
+    [
+     45.136,
+     2.7,
+     3.0
+    ],
+    [
+     45.224,
+     3.1,
+     3.0
+    ],
+    [
+     45.247,
+     3.8,
+     3.0
+    ],
+    [
+     45.258,
+     4.3,
+     3.0
+    ],
+    [
+     45.519,
+     4.8,
+     3.0
+    ],
+    [
+     45.529,
+     7.7,
+     3.0
+    ],
+    [
+     45.563,
+     7.4,
+     3.0
+    ],
+    [
+     47.59,
+     7.6,
+     5.0
+    ],
+    [
+     48.249,
+     7.84,
+     5.0
+    ],
+    [
+     48.409,
+     7.84,
+     8.7
+    ],
+    [
+     48.543,
+     8.4,
+     8.7
+    ],
+    [
+     48.555,
+     9.08,
+     8.7
+    ],
+    [
+     48.597,
+     13.96,
+     8.7
+    ],
+    [
+     48.685,
+     13.96,
+     11.7
+    ],
+    [
+     48.852,
+     14.52,
+     11.7
+    ],
+    [
+     48.862,
+     16.2,
+     11.7
+    ],
+    [
+     48.92,
+     19.2,
+     11.7
+    ],
+    [
+     49.149,
+     21.3,
+     11.7
+    ],
+    [
+     49.185,
+     21.7,
+     11.7
+    ],
+    [
+     49.42,
+     21.9,
+     11.7
+    ],
+    [
+     49.434,
+     20.9,
+     11.7
+    ],
+    [
+     49.492,
+     20.9,
+     14.9
+    ],
+    [
+     49.827,
+     21.02,
+     14.9
+    ],
+    [
+     49.911,
+     21.02,
+     17.1
+    ],
+    [
+     50.069,
+     21.62,
+     17.1
+    ],
+    [
+     50.115,
+     22.02,
+     17.1
+    ],
+    [
+     50.138,
+     23.34,
+     17.1
+    ],
+    [
+     50.168,
+     23.58,
+     17.1
+    ],
+    [
+     50.18,
+     27.74,
+     17.1
+    ],
+    [
+     50.433,
+     29.74,
+     17.1
+    ],
+    [
+     50.478,
+     30.74,
+     17.1
+    ],
+    [
+     50.695,
+     30.74,
+     20.2
+    ],
+    [
+     50.825,
+     31.64,
+     20.2
+    ],
+    [
+     50.849,
+     36.04,
+     20.2
+    ],
+    [
+     51.086,
+     36.4,
+     20.2
+    ],
+    [
+     51.19,
+     36.7,
+     20.2
+    ],
+    [
+     51.22,
+     40.7,
+     20.2
+    ],
+    [
+     51.289,
+     49.14,
+     20.2
+    ],
+    [
+     64.796,
+     49.34,
+     20.2
+    ],
+    [
+     64.802,
+     49.34,
+     20.4
+    ],
+    [
+     64.806,
+     49.62,
+     20.4
+    ],
+    [
+     64.822,
+     49.62,
+     20.64
+    ],
+    [
+     64.828,
+     50.06,
+     20.64
+    ],
+    [
+     64.85,
+     50.06,
+     20.92
+    ],
+    [
+     64.917,
+     50.06,
+     20.52
+    ],
+    [
+     64.929,
+     51.46,
+     20.52
+    ],
+    [
+     64.962,
+     51.46,
+     21.32
+    ],
+    [
+     64.971,
+     51.46,
+     22.22
+    ],
+    [
+     64.983,
+     51.46,
+     22.12
+    ],
+    [
+     65.041,
+     51.46,
+     22.4
+    ],
+    [
+     65.057,
+     51.46,
+     23.0
+    ],
+    [
+     65.074,
+     51.46,
+     28.68
+    ],
+    [
+     65.282,
+     51.46,
+     29.4
+    ],
+    [
+     65.286,
+     52.38,
+     29.4
+    ],
+    [
+     65.309,
+     52.9,
+     29.4
+    ],
+    [
+     65.321,
+     55.0,
+     29.4
+    ],
+    [
+     65.338,
+     55.0,
+     29.56
+    ],
+    [
+     65.349,
+     55.0,
+     29.76
+    ],
+    [
+     65.361,
+     55.0,
+     29.8
+    ],
+    [
+     65.362,
+     55.0,
+     30.28
+    ],
+    [
+     65.438,
+     55.2,
+     30.28
+    ],
+    [
+     65.447,
+     55.2,
+     30.36
+    ],
+    [
+     65.451,
+     62.4,
+     30.36
+    ],
+    [
+     65.458,
+     62.4,
+     30.84
+    ],
+    [
+     65.505,
+     62.4,
+     31.44
+    ],
+    [
+     65.522,
+     62.4,
+     34.94
+    ],
+    [
+     65.57,
+     62.4,
+     36.64
+    ],
+    [
+     65.585,
+     62.4,
+     38.52
+    ],
+    [
+     65.607,
+     62.4,
+     39.72
+    ],
+    [
+     65.61,
+     62.4,
+     39.68
+    ],
+    [
+     65.697,
+     62.4,
+     40.48
+    ],
+    [
+     65.719,
+     62.4,
+     41.18
+    ],
+    [
+     65.765,
+     62.4,
+     41.34
+    ],
+    [
+     65.787,
+     62.4,
+     42.44
+    ],
+    [
+     65.8,
+     62.4,
+     42.64
+    ],
+    [
+     65.836,
+     62.4,
+     43.24
+    ],
+    [
+     65.868,
+     62.4,
+     45.94
+    ],
+    [
+     65.869,
+     62.92,
+     45.94
+    ],
+    [
+     65.87,
+     62.92,
+     46.34
+    ],
+    [
+     65.902,
+     63.2,
+     46.34
+    ],
+    [
+     65.916,
+     64.4,
+     46.34
+    ],
+    [
+     65.924,
+     65.6,
+     46.34
+    ],
+    [
+     65.988,
+     65.92,
+     46.34
+    ],
+    [
+     66.039,
+     70.36,
+     46.34
+    ],
+    [
+     66.073,
+     70.36,
+     48.14
+    ],
+    [
+     66.144,
+     70.36,
+     48.24
+    ],
+    [
+     66.15,
+     70.26,
+     48.24
+    ],
+    [
+     66.151,
+     70.26,
+     48.6
+    ],
+    [
+     66.17,
+     70.26,
+     49.12
+    ],
+    [
+     66.181,
+     70.26,
+     49.64
+    ],
+    [
+     66.204,
+     70.26,
+     49.96
+    ],
+    [
+     66.241,
+     70.26,
+     56.36
+    ],
+    [
+     66.283,
+     70.26,
+     59.66
+    ],
+    [
+     66.287,
+     72.36,
+     59.66
+    ],
+    [
+     66.303,
+     74.76,
+     59.66
+    ],
+    [
+     66.31,
+     76.06,
+     59.66
+    ],
+    [
+     66.403,
+     76.06,
+     58.66
+    ],
+    [
+     66.463,
+     76.06,
+     58.56
+    ],
+    [
+     66.525,
+     76.5,
+     58.56
+    ],
+    [
+     66.536,
+     76.82,
+     58.56
+    ],
+    [
+     66.574,
+     76.82,
+     58.76
+    ],
+    [
+     66.586,
+     76.82,
+     59.44
+    ],
+    [
+     66.598,
+     76.82,
+     60.12
+    ],
+    [
+     66.613,
+     76.82,
+     62.32
+    ],
+    [
+     66.621,
+     76.82,
+     62.64
+    ],
+    [
+     66.69,
+     76.82,
+     62.74
+    ],
+    [
+     66.713,
+     76.82,
+     62.84
+    ],
+    [
+     66.724,
+     79.02,
+     62.84
+    ],
+    [
+     66.785,
+     79.22,
+     62.84
+    ],
+    [
+     66.86,
+     79.52,
+     62.84
+    ],
+    [
+     66.871,
+     80.48,
+     62.84
+    ],
+    [
+     66.919,
+     80.84,
+     62.84
+    ],
+    [
+     66.931,
+     81.4,
+     62.84
+    ],
+    [
+     66.936,
+     81.4,
+     63.4
+    ],
+    [
+     66.955,
+     81.88,
+     63.4
+    ],
+    [
+     66.965,
+     81.88,
+     63.88
+    ],
+    [
+     66.993,
+     81.88,
+     64.28
+    ],
+    [
+     67.024,
+     81.88,
+     64.44
+    ],
+    [
+     67.048,
+     81.88,
+     63.44
+    ],
+    [
+     67.11,
+     81.88,
+     62.44
+    ],
+    [
+     67.185,
+     83.48,
+     62.44
+    ],
+    [
+     67.244,
+     83.84,
+     62.44
+    ],
+    [
+     67.269,
+     84.16,
+     62.44
+    ],
+    [
+     67.285,
+     84.16,
+     62.84
+    ],
+    [
+     67.292,
+     84.48,
+     62.84
+    ],
+    [
+     67.304,
+     88.64,
+     62.84
+    ],
+    [
+     67.387,
+     88.64,
+     63.0
+    ],
+    [
+     67.394,
+     88.64,
+     63.6
+    ],
+    [
+     67.418,
+     88.64,
+     63.4
+    ],
+    [
+     67.42,
+     88.64,
+     63.84
+    ],
+    [
+     67.428,
+     88.64,
+     64.74
+    ],
+    [
+     67.451,
+     88.64,
+     65.18
+    ],
+    [
+     67.462,
+     88.64,
+     65.34
+    ],
+    [
+     67.498,
+     88.64,
+     70.46
+    ],
+    [
+     67.534,
+     89.94,
+     70.46
+    ],
+    [
+     67.538,
+     89.94,
+     68.46
+    ],
+    [
+     67.633,
+     89.94,
+     68.38
+    ],
+    [
+     67.808,
+     89.94,
+     68.58
+    ],
+    [
+     67.826,
+     89.94,
+     69.08
+    ],
+    [
+     67.843,
+     89.94,
+     69.68
+    ],
+    [
+     67.895,
+     89.94,
+     69.88
+    ],
+    [
+     67.911,
+     89.94,
+     70.08
+    ],
+    [
+     67.939,
+     89.94,
+     70.58
+    ],
+    [
+     67.964,
+     89.94,
+     70.9
+    ],
+    [
+     67.97,
+     89.94,
+     71.3
+    ],
+    [
+     67.985,
+     89.94,
+     72.06
+    ],
+    [
+     67.99,
+     102.94,
+     77.06
+    ],
+    [
+     68.039,
+     102.94,
+     78.56
+    ],
+    [
+     68.159,
+     102.64,
+     78.56
+    ],
+    [
+     68.169,
+     103.84,
+     78.56
+    ],
+    [
+     68.193,
+     104.04,
+     78.56
+    ],
+    [
+     68.214,
+     104.04,
+     78.76
+    ],
+    [
+     68.268,
+     104.04,
+     79.96
+    ],
+    [
+     68.278,
+     104.04,
+     81.16
+    ],
+    [
+     68.307,
+     104.44,
+     81.16
+    ],
+    [
+     68.318,
+     104.74,
+     81.16
+    ],
+    [
+     68.34,
+     105.24,
+     81.16
+    ],
+    [
+     68.373,
+     105.24,
+     82.46
+    ],
+    [
+     68.383,
+     105.74,
+     82.46
+    ],
+    [
+     68.385,
+     105.74,
+     84.66
+    ],
+    [
+     68.448,
+     105.94,
+     84.66
+    ],
+    [
+     68.476,
+     105.94,
+     85.16
+    ],
+    [
+     68.487,
+     105.94,
+     85.06
+    ],
+    [
+     68.529,
+     105.94,
+     85.16
+    ],
+    [
+     68.966,
+     105.94,
+     86.46
+    ],
+    [
+     68.971,
+     107.64,
+     86.46
+    ],
+    [
+     69.002,
+     107.64,
+     92.56
+    ],
+    [
+     69.672,
+     107.64,
+     93.26
+    ],
+    [
+     69.682,
+     107.64,
+     93.66
+    ],
+    [
+     69.713,
+     107.64,
+     94.06
+    ],
+    [
+     69.723,
+     107.64,
+     95.46
+    ],
+    [
+     69.732,
+     108.74,
+     95.46
+    ],
+    [
+     69.734,
+     108.74,
+     95.66
+    ],
+    [
+     69.989,
+     109.14,
+     95.66
+    ],
+    [
+     70.012,
+     109.44,
+     95.66
+    ],
+    [
+     70.018,
+     109.64,
+     95.66
+    ],
+    [
+     70.181,
+     112.44,
+     95.66
+    ],
+    [
+     70.194,
+     112.94,
+     95.66
+    ],
+    [
+     70.226,
+     112.94,
+     96.76
+    ],
+    [
+     70.247,
+     112.84,
+     96.76
+    ],
+    [
+     70.281,
+     113.04,
+     96.76
+    ],
+    [
+     70.311,
+     119.14,
+     96.76
+    ],
+    [
+     70.554,
+     119.54,
+     96.76
+    ],
+    [
+     70.566,
+     119.84,
+     97.16
+    ],
+    [
+     70.578,
+     120.04,
+     97.16
+    ],
+    [
+     70.59,
+     120.04,
+     98.06
+    ],
+    [
+     70.602,
+     120.04,
+     98.36
+    ],
+    [
+     70.614,
+     120.44,
+     98.36
+    ],
+    [
+     70.628,
+     120.44,
+     98.96
+    ],
+    [
+     70.638,
+     120.34,
+     98.96
+    ],
+    [
+     70.65,
+     120.64,
+     98.96
+    ],
+    [
+     70.651,
+     120.64,
+     99.36
+    ],
+    [
+     70.821,
+     120.84,
+     99.36
+    ],
+    [
+     70.874,
+     120.84,
+     99.96
+    ],
+    [
+     70.886,
+     120.84,
+     100.46
+    ],
+    [
+     70.905,
+     120.84,
+     100.76
+    ],
+    [
+     70.906,
+     123.54,
+     100.76
+    ],
+    [
+     70.923,
+     123.54,
+     100.96
+    ],
+    [
+     70.956,
+     123.54,
+     101.36
+    ],
+    [
+     71.007,
+     123.54,
+     101.86
+    ],
+    [
+     71.034,
+     123.54,
+     101.96
+    ],
+    [
+     72.316,
+     123.54,
+     102.46
+    ],
+    [
+     72.349,
+     123.54,
+     102.86
+    ],
+    [
+     72.355,
+     125.04,
+     102.86
+    ],
+    [
+     72.412,
+     126.64,
+     102.86
+    ],
+    [
+     72.714,
+     126.64,
+     103.56
+    ],
+    [
+     72.72,
+     127.64,
+     103.56
+    ],
+    [
+     73.201,
+     127.64,
+     103.76
+    ],
+    [
+     73.213,
+     129.94,
+     103.76
+    ],
+    [
+     73.232,
+     129.94,
+     103.86
+    ],
+    [
+     73.29,
+     131.44,
+     103.86
+    ],
+    [
+     73.313,
+     132.94,
+     103.86
+    ],
+    [
+     73.698,
+     132.94,
+     103.96
+    ],
+    [
+     74.1,
+     132.94,
+     104.56
+    ],
+    [
+     74.123,
+     132.94,
+     105.16
+    ],
+    [
+     74.134,
+     132.94,
+     106.66
+    ],
+    [
+     74.17,
+     140.64,
+     106.66
+    ],
+    [
+     74.679,
+     140.64,
+     108.36
+    ],
+    [
+     74.742,
+     142.94,
+     108.36
+    ],
+    [
+     74.75,
+     142.94,
+     109.66
+    ],
+    [
+     74.944,
+     142.94,
+     111.26
+    ],
+    [
+     96.012,
+     142.94,
+     110.96
+    ],
+    [
+     96.21,
+     142.94,
+     111.46
+    ],
+    [
+     96.24,
+     142.94,
+     111.86
+    ],
+    [
+     96.251,
+     142.94,
+     111.96
+    ],
+    [
+     96.36,
+     142.94,
+     112.56
+    ],
+    [
+     96.372,
+     142.94,
+     112.86
+    ],
+    [
+     96.385,
+     142.94,
+     119.06
+    ],
+    [
+     96.688,
+     142.94,
+     119.96
+    ],
+    [
+     96.698,
+     142.94,
+     120.26
+    ],
+    [
+     96.718,
+     142.94,
+     121.16
+    ],
+    [
+     96.728,
+     142.94,
+     121.46
+    ],
+    [
+     96.761,
+     144.24,
+     121.46
+    ],
+    [
+     96.77,
+     144.24,
+     122.46
+    ],
+    [
+     96.781,
+     144.24,
+     129.46
+    ],
+    [
+     97.003,
+     144.24,
+     130.66
+    ],
+    [
+     97.744,
+     144.24,
+     131.06
+    ],
+    [
+     97.752,
+     144.24,
+     131.66
+    ],
+    [
+     97.761,
+     144.24,
+     132.26
+    ],
+    [
+     97.832,
+     144.24,
+     133.36
+    ],
+    [
+     97.863,
+     144.24,
+     133.66
+    ],
+    [
+     97.883,
+     144.24,
+     133.96
+    ],
+    [
+     97.905,
+     145.64,
+     133.96
+    ],
+    [
+     98.082,
+     145.64,
+     133.86
+    ],
+    [
+     98.37,
+     145.64,
+     134.36
+    ],
+    [
+     98.769,
+     145.64,
+     135.86
+    ],
+    [
+     99.072,
+     145.64,
+     136.06
+    ]
+   ],
+   "rebuilt_matches_official": true
+  },
+  {
+   "matchup_id": 1,
+   "winner": 4,
+   "loser": 3,
+   "margin": 25.96,
+   "sides": [
+    {
+     "roster_id": 4,
+     "points": 159.0,
+     "starters": [
+      {
+       "id": "3163",
+       "name": "Jared Goff",
+       "pos": "QB",
+       "nfl_team": "DET",
+       "pts": 6.58,
+       "game_day": "Sun"
+      },
+      {
+       "id": "12524",
+       "name": "Shedeur Sanders",
+       "pos": "QB",
+       "nfl_team": "CLE",
+       "pts": 6.52,
+       "game_day": "Sun"
+      },
+      {
+       "id": "4034",
+       "name": "Christian McCaffrey",
+       "pos": "RB",
+       "nfl_team": "SF",
+       "pts": 28.2,
+       "game_day": "Thu"
+      },
+      {
+       "id": "8228",
+       "name": "Jaylen Warren",
+       "pos": "RB",
+       "nfl_team": "PIT",
+       "pts": 4.9,
+       "game_day": "Sun"
+      },
+      {
+       "id": "8148",
+       "name": "Jameson Williams",
+       "pos": "WR",
+       "nfl_team": "DET",
+       "pts": 13.8,
+       "game_day": "Sun"
+      },
+      {
+       "id": "6801",
+       "name": "Tee Higgins",
+       "pos": "WR",
+       "nfl_team": "CIN",
+       "pts": 21.6,
+       "game_day": "Sun"
+      },
+      {
+       "id": "1466",
+       "name": "Travis Kelce",
+       "pos": "TE",
+       "nfl_team": "KC",
+       "pts": 11.2,
+       "game_day": "Mon"
+      },
+      {
+       "id": "13345",
+       "name": "Jonah Coleman",
+       "pos": "RB",
+       "nfl_team": "DEN",
+       "pts": 18.2,
+       "game_day": "Sun"
+      },
+      {
+       "id": "11604",
+       "name": "Brock Bowers",
+       "pos": "TE",
+       "nfl_team": "LV",
+       "pts": 20.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "11539",
+       "name": "Jake Bates",
+       "pos": "K",
+       "nfl_team": "DET",
+       "pts": 11.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "DET",
+       "name": "Detroit Lions D/ST",
+       "pos": "DEF",
+       "nfl_team": "DET",
+       "pts": 17.0,
+       "game_day": "Sun"
+      }
+     ],
+     "bench": [
+      {
+       "id": "BAL",
+       "name": "Baltimore Ravens D/ST",
+       "pos": "DEF",
+       "nfl_team": "BAL",
+       "pts": 10.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "10213",
+       "name": "Tre Tucker",
+       "pos": "WR",
+       "nfl_team": "LV",
+       "pts": 9.5,
+       "game_day": "Sun"
+      },
+      {
+       "id": "9487",
+       "name": "Parker Washington",
+       "pos": "WR",
+       "nfl_team": "JAX",
+       "pts": 8.3,
+       "game_day": "Sun"
+      },
+      {
+       "id": "7523",
+       "name": "Trevor Lawrence",
+       "pos": "QB",
+       "nfl_team": "JAX",
+       "pts": 0.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "9493",
+       "name": "Puka Nacua",
+       "pos": "WR",
+       "nfl_team": "LAR",
+       "pts": 0.0,
+       "game_day": "Sun"
+      }
+     ],
+     "optimal_points": 163.6,
+     "points_left_on_bench": 4.6,
+     "should_have_started": [
+      {
+       "name": "Tre Tucker",
+       "pos": "WR",
+       "pts": 9.5
+      }
+     ],
+     "should_have_sat": [
+      {
+       "name": "Jaylen Warren",
+       "pos": "RB",
+       "pts": 4.9
+      }
+     ],
+     "bench_swaps": [
+      {
+       "start": {
+        "name": "Tre Tucker",
+        "pos": "WR",
+        "pts": 9.5
+       },
+       "instead_of": {
+        "name": "Jaylen Warren",
+        "pos": "RB",
+        "pts": 4.9
+       },
+       "gain": 4.6
+      }
+     ],
+     "max_lead_before_final_day": {
+      "margin": 14.76,
+      "time": "Sun 8:13 PM"
+     },
+     "starter_stacks": {
+      "DET": {
+       "players": [
+        "Jared Goff",
+        "Jameson Williams",
+        "Jake Bates"
+       ],
+       "pts": 31.38
+      }
+     },
+     "zero_starters": [],
+     "busted_starters": [],
+     "bye_starters": [],
+     "best_bench": {
+      "id": "BAL",
+      "name": "Baltimore Ravens D/ST",
+      "pos": "DEF",
+      "nfl_team": "BAL",
+      "pts": 10.0,
+      "game_day": "Sun"
+     },
+     "max_lead": {
+      "margin": 25.96,
+      "time": "Mon 7:40 PM"
+     },
+     "optimal_would_have_won": null
+    },
+    {
+     "roster_id": 3,
+     "points": 133.04,
+     "starters": [
+      {
+       "id": "8183",
+       "name": "Brock Purdy",
+       "pos": "QB",
+       "nfl_team": "SF",
+       "pts": 23.58,
+       "game_day": "Thu"
+      },
+      {
+       "id": "12522",
+       "name": "Cam Ward",
+       "pos": "QB",
+       "nfl_team": "TEN",
+       "pts": 18.76,
+       "game_day": "Sun"
+      },
+      {
+       "id": "12507",
+       "name": "Omarion Hampton",
+       "pos": "RB",
+       "nfl_team": "LAC",
+       "pts": 8.6,
+       "game_day": "Thu"
+      },
+      {
+       "id": "9506",
+       "name": "Sean Tucker",
+       "pos": "RB",
+       "nfl_team": "TB",
+       "pts": 21.3,
+       "game_day": "Sun"
+      },
+      {
+       "id": "8112",
+       "name": "Drake London",
+       "pos": "WR",
+       "nfl_team": "ATL",
+       "pts": 0.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "8167",
+       "name": "Christian Watson",
+       "pos": "WR",
+       "nfl_team": "GB",
+       "pts": 17.6,
+       "game_day": "Sun"
+      },
+      {
+       "id": "12506",
+       "name": "Harold Fannin Jr.",
+       "pos": "TE",
+       "nfl_team": "CLE",
+       "pts": 18.4,
+       "game_day": "Sun"
+      },
+      {
+       "id": "7547",
+       "name": "Amon-Ra St. Brown",
+       "pos": "WR",
+       "nfl_team": "DET",
+       "pts": 6.4,
+       "game_day": "Sun"
+      },
+      {
+       "id": "9997",
+       "name": "Zay Flowers",
+       "pos": "WR",
+       "nfl_team": "BAL",
+       "pts": 10.4,
+       "game_day": "Sun"
+      },
+      {
+       "id": "12185",
+       "name": "Spencer Shrader",
+       "pos": "K",
+       "nfl_team": "IND",
+       "pts": 2.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "DEN",
+       "name": "Denver Broncos D/ST",
+       "pos": "DEF",
+       "nfl_team": "DEN",
+       "pts": 6.0,
+       "game_day": "Sun"
+      }
+     ],
+     "bench": [
+      {
+       "id": "7526",
+       "name": "Jaylen Waddle",
+       "pos": "WR",
+       "nfl_team": "DEN",
+       "pts": 10.4,
+       "game_day": "Sun"
+      },
+      {
+       "id": "8155",
+       "name": "Breece Hall",
+       "pos": "RB",
+       "nfl_team": "NYJ",
+       "pts": 5.9,
+       "game_day": "Sun"
+      },
+      {
+       "id": "13337",
+       "name": "Emmett Johnson",
+       "pos": "RB",
+       "nfl_team": "KC",
+       "pts": 1.9,
+       "game_day": "Mon"
+      },
+      {
+       "id": "13285",
+       "name": "Malachi Fields",
+       "pos": "WR",
+       "nfl_team": "NYG",
+       "pts": 1.5,
+       "game_day": "Sun"
+      },
+      {
+       "id": "11584",
+       "name": "Bucky Irving",
+       "pos": "RB",
+       "nfl_team": "TB",
+       "pts": 0.0,
+       "game_day": "Sun"
+      }
+     ],
+     "optimal_points": 143.44,
+     "points_left_on_bench": 10.4,
+     "should_have_started": [
+      {
+       "name": "Jaylen Waddle",
+       "pos": "WR",
+       "pts": 10.4
+      }
+     ],
+     "should_have_sat": [
+      {
+       "name": "Drake London",
+       "pos": "WR",
+       "pts": 0.0
+      }
+     ],
+     "bench_swaps": [
+      {
+       "start": {
+        "name": "Jaylen Waddle",
+        "pos": "WR",
+        "pts": 10.4
+       },
+       "instead_of": {
+        "name": "Drake London",
+        "pos": "WR",
+        "pts": 0.0
+       },
+       "gain": 10.4
+      }
+     ],
+     "max_lead_before_final_day": {
+      "margin": 59.42,
+      "time": "Sun 1:19 PM"
+     },
+     "starter_stacks": {},
+     "zero_starters": [
+      "Drake London"
+     ],
+     "busted_starters": [],
+     "bye_starters": [],
+     "best_bench": {
+      "id": "7526",
+      "name": "Jaylen Waddle",
+      "pos": "WR",
+      "nfl_team": "DEN",
+      "pts": 10.4,
+      "game_day": "Sun"
+     },
+     "max_lead": {
+      "margin": 59.42,
+      "time": "Sun 1:19 PM"
+     },
+     "optimal_would_have_won": false
+    }
+   ],
+   "lead_changes": [
+    {
+     "time": "Thu 5:27 PM",
+     "new_leader": 4,
+     "score": [
+      6.4,
+      0.86
+     ],
+     "player": "Christian McCaffrey",
+     "play": "(10:46) (Shotgun) 13-B.Purdy pass short right to 23-C.McCaffrey for 50 yards, TOUCHDOWN.",
+     "time_estimated": false
+    },
+    {
+     "time": "Thu 7:03 PM",
+     "new_leader": 3,
+     "score": [
+      24.2,
+      25.94
+     ],
+     "player": "Brock Purdy",
+     "play": "(11:38) 13-B.Purdy pass short middle to 44-K.Juszczyk for 6 yards, TOUCHDOWN.",
+     "time_estimated": false
+    },
+    {
+     "time": "Sun 8:13 PM",
+     "new_leader": 4,
+     "score": [
+      147.8,
+      133.04
+     ],
+     "player": "Detroit Lions D/ST",
+     "play": "end-of-game scoring (defense, kicker or other)",
+     "time_estimated": false
+    }
+   ],
+   "big_plays": [
+    {
+     "time": "Thu 5:17 PM",
+     "game": "SF @ LAC",
+     "quarter": 1,
+     "desc": "(14:54) O.Hampton left end to LAC 22 for 4 yards (J.Dugger).",
+     "net_for_winner": -0.4,
+     "players": {
+      "4": [],
+      "3": [
+       {
+        "name": "Omarion Hampton",
+        "pts": 0.4
+       }
+      ]
+     },
+     "score_before": [
+      0.0,
+      0.0
+     ],
+     "score_after": [
+      0.0,
+      0.4
+     ],
+     "changed_lead": true,
+     "id": "m1-p1"
+    },
+    {
+     "time": "Thu 5:27 PM",
+     "game": "SF @ LAC",
+     "quarter": 1,
+     "desc": "(10:46) B.Purdy pass short right to C.McCaffrey for 50 yards, TOUCHDOWN.",
+     "net_for_winner": 6.0,
+     "players": {
+      "4": [
+       {
+        "name": "Christian McCaffrey",
+        "pts": 6.0
+       },
+       {
+        "name": "Christian McCaffrey",
+        "pts": 6.0
+       }
+      ],
+      "3": [
+       {
+        "name": "Brock Purdy",
+        "pts": 2.0
+       },
+       {
+        "name": "Brock Purdy",
+        "pts": 4.0
+       }
+      ]
+     },
+     "score_before": [
+      0.4,
+      0.86
+     ],
+     "score_after": [
+      12.4,
+      6.86
+     ],
+     "changed_lead": true,
+     "id": "m1-p2"
+    },
+    {
+     "time": "Thu 7:03 PM",
+     "game": "SF @ LAC",
+     "quarter": 3,
+     "desc": "(11:38) B.Purdy pass short middle to K.Juszczyk for 6 yards, TOUCHDOWN.",
+     "net_for_winner": -4.24,
+     "players": {
+      "4": [],
+      "3": [
+       {
+        "name": "Brock Purdy",
+        "pts": 0.24
+       },
+       {
+        "name": "Brock Purdy",
+        "pts": 4.0
+       }
+      ]
+     },
+     "score_before": [
+      24.2,
+      21.7
+     ],
+     "score_after": [
+      24.2,
+      25.94
+     ],
+     "changed_lead": true,
+     "id": "m1-p3"
+    },
+    {
+     "time": "Sun 10:20 AM",
+     "game": "CIN @ CAR",
+     "quarter": 1,
+     "desc": "(7:54) J.Burrow pass deep left to T.Higgins for 42 yards, TOUCHDOWN.",
+     "net_for_winner": 11.2,
+     "players": {
+      "4": [
+       {
+        "name": "Tee Higgins",
+        "pts": 5.2
+       },
+       {
+        "name": "Tee Higgins",
+        "pts": 6.0
+       }
+      ],
+      "3": []
+     },
+     "score_before": [
+      32.7,
+      53.72
+     ],
+     "score_after": [
+      43.9,
+      53.72
+     ],
+     "changed_lead": false,
+     "id": "m1-p4"
+    },
+    {
+     "time": "Sun 11:56 AM",
+     "game": "NO @ TB",
+     "quarter": 3,
+     "desc": "(7:02) D.Feeney reported in as eligible. S.Tucker up the middle for 1 yard, TOUCHDOWN. The Replay Official reviewed the runner broke the plane ruling, and",
+     "net_for_winner": -6.1,
+     "players": {
+      "4": [],
+      "3": [
+       {
+        "name": "Sean Tucker",
+        "pts": 0.1
+       },
+       {
+        "name": "Sean Tucker",
+        "pts": 6.0
+       }
+      ]
+     },
+     "score_before": [
+      53.6,
+      79.1
+     ],
+     "score_after": [
+      53.6,
+      85.2
+     ],
+     "changed_lead": false,
+     "id": "m1-p5"
+    },
+    {
+     "time": "Sun 12:34 PM",
+     "game": "MIA @ GB",
+     "quarter": 4,
+     "desc": "(6:13) J.Love pass short middle to C.Watson for 4 yards, TOUCHDOWN.",
+     "net_for_winner": -7.4,
+     "players": {
+      "4": [],
+      "3": [
+       {
+        "name": "Christian Watson",
+        "pts": 1.4
+       },
+       {
+        "name": "Christian Watson",
+        "pts": 6.0
+       }
+      ]
+     },
+     "score_before": [
+      60.0,
+      98.66
+     ],
+     "score_after": [
+      60.0,
+      106.06
+     ],
+     "changed_lead": false,
+     "id": "m1-p6"
+    },
+    {
+     "time": "Sun 2:03 PM",
+     "game": "DEN @ LV",
+     "quarter": 2,
+     "desc": "(13:55) F.Mendoza pass deep right to B.Bowers to DEN 8 for 51 yards (T.Hufanga). PENALTY on DEN-T.Hufanga, Face Mask, 4 yards, enforced at DEN 8.",
+     "net_for_winner": 6.1,
+     "players": {
+      "4": [
+       {
+        "name": "Brock Bowers",
+        "pts": 6.1
+       }
+      ],
+      "3": []
+     },
+     "score_before": [
+      69.52,
+      120.64
+     ],
+     "score_after": [
+      75.62,
+      120.64
+     ],
+     "changed_lead": false,
+     "id": "m1-p7"
+    },
+    {
+     "time": "Sun 7:49 PM",
+     "game": "DET @ MIN",
+     "quarter": 4,
+     "desc": "(9:57) J.Goff pass short middle to J.Williams to MIN 35 for 42 yards (H.Smith) [D.Turner].",
+     "net_for_winner": 6.88,
+     "players": {
+      "4": [
+       {
+        "name": "Jared Goff",
+        "pts": 1.68
+       },
+       {
+        "name": "Jameson Williams",
+        "pts": 5.2
+       }
+      ],
+      "3": []
+     },
+     "score_before": [
+      113.02,
+      133.04
+     ],
+     "score_after": [
+      119.9,
+      133.04
+     ],
+     "changed_lead": false,
+     "id": "m1-p8"
+    }
+   ],
+   "entering_final_day": {
+    "day": "Monday",
+    "score": [
+     147.8,
+     133.04
+    ],
+    "remaining": {
+     "4": [
+      "Travis Kelce"
+     ],
+     "3": []
+    }
+   },
+   "race": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.019,
+     0.0,
+     0.4
+    ],
+    [
+     0.039,
+     0.0,
+     1.7
+    ],
+    [
+     0.049,
+     0.0,
+     1.8
+    ],
+    [
+     0.092,
+     0.0,
+     0.1
+    ],
+    [
+     0.157,
+     0.0,
+     0.86
+    ],
+    [
+     0.165,
+     0.4,
+     0.86
+    ],
+    [
+     0.189,
+     12.4,
+     6.86
+    ],
+    [
+     0.293,
+     12.4,
+     7.26
+    ],
+    [
+     0.333,
+     12.4,
+     7.96
+    ],
+    [
+     0.344,
+     12.4,
+     8.16
+    ],
+    [
+     0.369,
+     12.4,
+     8.46
+    ],
+    [
+     0.456,
+     12.4,
+     9.22
+    ],
+    [
+     0.464,
+     12.7,
+     9.22
+    ],
+    [
+     0.475,
+     12.7,
+     9.94
+    ],
+    [
+     0.482,
+     12.7,
+     10.1
+    ],
+    [
+     0.49,
+     13.1,
+     10.1
+    ],
+    [
+     0.501,
+     15.5,
+     10.66
+    ],
+    [
+     0.7,
+     15.5,
+     10.86
+    ],
+    [
+     0.711,
+     15.5,
+     11.46
+    ],
+    [
+     0.724,
+     16.0,
+     11.46
+    ],
+    [
+     0.733,
+     16.1,
+     11.46
+    ],
+    [
+     0.743,
+     16.1,
+     12.62
+    ],
+    [
+     0.755,
+     18.9,
+     13.34
+    ],
+    [
+     0.776,
+     18.9,
+     17.58
+    ],
+    [
+     0.872,
+     18.9,
+     17.78
+    ],
+    [
+     0.944,
+     20.8,
+     18.14
+    ],
+    [
+     0.956,
+     21.0,
+     18.14
+    ],
+    [
+     1.005,
+     21.1,
+     18.14
+    ],
+    [
+     1.076,
+     21.1,
+     18.34
+    ],
+    [
+     1.367,
+     21.4,
+     18.34
+    ],
+    [
+     1.379,
+     22.9,
+     18.54
+    ],
+    [
+     1.393,
+     24.0,
+     18.58
+    ],
+    [
+     1.727,
+     24.0,
+     19.02
+    ],
+    [
+     1.747,
+     24.0,
+     20.02
+    ],
+    [
+     1.758,
+     24.2,
+     20.02
+    ],
+    [
+     1.769,
+     24.2,
+     21.7
+    ],
+    [
+     1.783,
+     24.2,
+     25.94
+    ],
+    [
+     1.892,
+     24.2,
+     26.26
+    ],
+    [
+     1.931,
+     24.2,
+     24.26
+    ],
+    [
+     2.023,
+     24.2,
+     25.66
+    ],
+    [
+     2.131,
+     23.9,
+     25.66
+    ],
+    [
+     2.153,
+     23.9,
+     26.14
+    ],
+    [
+     2.3,
+     23.9,
+     26.44
+    ],
+    [
+     2.336,
+     23.9,
+     28.54
+    ],
+    [
+     2.38,
+     24.1,
+     28.54
+    ],
+    [
+     2.392,
+     24.1,
+     28.62
+    ],
+    [
+     2.487,
+     24.1,
+     29.62
+    ],
+    [
+     2.549,
+     24.1,
+     31.32
+    ],
+    [
+     2.603,
+     24.1,
+     31.56
+    ],
+    [
+     2.629,
+     24.1,
+     32.04
+    ],
+    [
+     2.648,
+     25.4,
+     32.04
+    ],
+    [
+     2.672,
+     25.6,
+     32.04
+    ],
+    [
+     2.695,
+     28.2,
+     32.68
+    ],
+    [
+     2.719,
+     28.2,
+     33.18
+    ],
+    [
+     3.135,
+     28.2,
+     32.18
+    ],
+    [
+     64.792,
+     28.56,
+     32.18
+    ],
+    [
+     64.804,
+     28.06,
+     32.18
+    ],
+    [
+     64.809,
+     28.06,
+     32.7
+    ],
+    [
+     64.817,
+     30.34,
+     39.4
+    ],
+    [
+     64.822,
+     31.94,
+     39.8
+    ],
+    [
+     64.828,
+     31.94,
+     41.9
+    ],
+    [
+     64.84,
+     31.94,
+     42.5
+    ],
+    [
+     64.841,
+     31.94,
+     42.7
+    ],
+    [
+     64.849,
+     31.94,
+     42.9
+    ],
+    [
+     64.872,
+     31.94,
+     43.5
+    ],
+    [
+     64.889,
+     31.94,
+     47.9
+    ],
+    [
+     64.985,
+     31.94,
+     48.06
+    ],
+    [
+     64.996,
+     31.94,
+     49.06
+    ],
+    [
+     65.005,
+     31.94,
+     49.16
+    ],
+    [
+     65.028,
+     31.94,
+     53.52
+    ],
+    [
+     65.03,
+     32.3,
+     53.52
+    ],
+    [
+     65.041,
+     32.7,
+     53.52
+    ],
+    [
+     65.046,
+     32.7,
+     53.72
+    ],
+    [
+     65.074,
+     43.9,
+     53.72
+    ],
+    [
+     65.101,
+     44.3,
+     53.72
+    ],
+    [
+     65.11,
+     44.1,
+     53.72
+    ],
+    [
+     65.157,
+     44.3,
+     53.72
+    ],
+    [
+     65.197,
+     44.3,
+     54.16
+    ],
+    [
+     65.258,
+     44.3,
+     54.52
+    ],
+    [
+     65.293,
+     44.3,
+     56.32
+    ],
+    [
+     65.304,
+     44.3,
+     56.92
+    ],
+    [
+     65.315,
+     44.3,
+     57.48
+    ],
+    [
+     65.316,
+     44.3,
+     58.08
+    ],
+    [
+     65.351,
+     44.3,
+     58.18
+    ],
+    [
+     65.371,
+     44.7,
+     58.18
+    ],
+    [
+     65.392,
+     44.7,
+     59.48
+    ],
+    [
+     65.435,
+     44.78,
+     60.68
+    ],
+    [
+     65.462,
+     45.48,
+     60.68
+    ],
+    [
+     65.466,
+     45.48,
+     61.2
+    ],
+    [
+     65.474,
+     45.88,
+     61.88
+    ],
+    [
+     65.483,
+     45.98,
+     61.88
+    ],
+    [
+     65.492,
+     45.98,
+     62.16
+    ],
+    [
+     65.526,
+     46.62,
+     62.16
+    ],
+    [
+     65.538,
+     46.82,
+     62.16
+    ],
+    [
+     65.551,
+     47.52,
+     62.16
+    ],
+    [
+     65.71,
+     47.92,
+     62.16
+    ],
+    [
+     65.759,
+     47.92,
+     62.36
+    ],
+    [
+     65.812,
+     47.92,
+     62.76
+    ],
+    [
+     65.824,
+     47.92,
+     64.26
+    ],
+    [
+     65.863,
+     48.4,
+     66.46
+    ],
+    [
+     65.867,
+     48.4,
+     66.78
+    ],
+    [
+     65.887,
+     49.2,
+     66.78
+    ],
+    [
+     65.888,
+     49.2,
+     67.22
+    ],
+    [
+     65.895,
+     49.2,
+     67.7
+    ],
+    [
+     65.928,
+     49.2,
+     68.5
+    ],
+    [
+     65.931,
+     49.2,
+     69.1
+    ],
+    [
+     65.938,
+     49.2,
+     69.5
+    ],
+    [
+     65.944,
+     49.2,
+     69.8
+    ],
+    [
+     65.988,
+     49.2,
+     71.6
+    ],
+    [
+     66.023,
+     47.8,
+     71.6
+    ],
+    [
+     66.17,
+     50.1,
+     71.6
+    ],
+    [
+     66.181,
+     52.4,
+     71.6
+    ],
+    [
+     66.204,
+     54.2,
+     71.6
+    ],
+    [
+     66.38,
+     54.2,
+     71.7
+    ],
+    [
+     66.49,
+     53.6,
+     71.7
+    ],
+    [
+     66.525,
+     53.6,
+     73.8
+    ],
+    [
+     66.563,
+     53.6,
+     74.1
+    ],
+    [
+     66.574,
+     53.6,
+     76.1
+    ],
+    [
+     66.584,
+     53.6,
+     78.6
+    ],
+    [
+     66.609,
+     53.6,
+     79.0
+    ],
+    [
+     66.655,
+     53.6,
+     79.1
+    ],
+    [
+     66.666,
+     53.6,
+     85.2
+    ],
+    [
+     66.698,
+     55.9,
+     85.2
+    ],
+    [
+     66.744,
+     56.4,
+     85.2
+    ],
+    [
+     66.784,
+     56.56,
+     86.6
+    ],
+    [
+     66.792,
+     57.36,
+     86.6
+    ],
+    [
+     66.897,
+     57.36,
+     87.08
+    ],
+    [
+     66.918,
+     57.36,
+     87.52
+    ],
+    [
+     66.931,
+     57.36,
+     89.92
+    ],
+    [
+     66.936,
+     59.76,
+     89.92
+    ],
+    [
+     67.088,
+     59.76,
+     90.16
+    ],
+    [
+     67.123,
+     60.0,
+     91.76
+    ],
+    [
+     67.135,
+     60.64,
+     91.76
+    ],
+    [
+     67.148,
+     61.0,
+     93.66
+    ],
+    [
+     67.173,
+     60.0,
+     93.66
+    ],
+    [
+     67.215,
+     60.0,
+     94.86
+    ],
+    [
+     67.253,
+     60.0,
+     96.56
+    ],
+    [
+     67.277,
+     60.0,
+     96.86
+    ],
+    [
+     67.292,
+     60.0,
+     98.66
+    ],
+    [
+     67.304,
+     60.0,
+     106.06
+    ],
+    [
+     67.314,
+     60.0,
+     106.14
+    ],
+    [
+     67.333,
+     60.0,
+     106.38
+    ],
+    [
+     67.369,
+     60.0,
+     106.54
+    ],
+    [
+     67.394,
+     60.4,
+     106.54
+    ],
+    [
+     67.404,
+     60.0,
+     106.54
+    ],
+    [
+     67.474,
+     60.96,
+     109.94
+    ],
+    [
+     67.482,
+     61.52,
+     109.94
+    ],
+    [
+     67.508,
+     61.52,
+     110.84
+    ],
+    [
+     67.536,
+     61.62,
+     110.84
+    ],
+    [
+     67.622,
+     61.62,
+     111.24
+    ],
+    [
+     67.712,
+     60.62,
+     111.24
+    ],
+    [
+     67.871,
+     60.62,
+     113.14
+    ],
+    [
+     67.969,
+     61.32,
+     113.14
+    ],
+    [
+     67.978,
+     61.22,
+     113.14
+    ],
+    [
+     68.039,
+     61.22,
+     119.24
+    ],
+    [
+     68.059,
+     61.22,
+     120.64
+    ],
+    [
+     68.177,
+     63.52,
+     120.64
+    ],
+    [
+     68.335,
+     63.82,
+     120.64
+    ],
+    [
+     68.588,
+     64.12,
+     120.64
+    ],
+    [
+     68.601,
+     65.72,
+     120.64
+    ],
+    [
+     68.623,
+     68.02,
+     120.64
+    ],
+    [
+     68.756,
+     69.52,
+     120.64
+    ],
+    [
+     68.78,
+     75.62,
+     120.64
+    ],
+    [
+     69.013,
+     77.02,
+     120.64
+    ],
+    [
+     69.046,
+     79.02,
+     120.64
+    ],
+    [
+     69.471,
+     81.02,
+     120.64
+    ],
+    [
+     69.912,
+     81.12,
+     120.64
+    ],
+    [
+     69.945,
+     82.22,
+     120.64
+    ],
+    [
+     70.509,
+     84.22,
+     120.64
+    ],
+    [
+     70.518,
+     86.02,
+     120.64
+    ],
+    [
+     70.67,
+     86.22,
+     120.64
+    ],
+    [
+     70.682,
+     87.92,
+     120.64
+    ],
+    [
+     70.935,
+     89.42,
+     120.64
+    ],
+    [
+     70.973,
+     89.52,
+     120.64
+    ],
+    [
+     70.983,
+     91.32,
+     120.64
+    ],
+    [
+     70.995,
+     91.52,
+     120.64
+    ],
+    [
+     71.127,
+     93.22,
+     120.64
+    ],
+    [
+     71.15,
+     99.42,
+     126.64
+    ],
+    [
+     72.147,
+     100.1,
+     129.34
+    ],
+    [
+     72.157,
+     100.22,
+     129.34
+    ],
+    [
+     72.169,
+     100.66,
+     129.34
+    ],
+    [
+     72.19,
+     100.82,
+     129.34
+    ],
+    [
+     72.222,
+     101.82,
+     129.34
+    ],
+    [
+     72.502,
+     103.8,
+     129.34
+    ],
+    [
+     72.513,
+     104.4,
+     129.34
+    ],
+    [
+     72.546,
+     104.72,
+     129.34
+    ],
+    [
+     72.616,
+     107.12,
+     129.34
+    ],
+    [
+     72.626,
+     107.44,
+     131.14
+    ],
+    [
+     72.818,
+     107.8,
+     133.04
+    ],
+    [
+     73.003,
+     110.34,
+     133.04
+    ],
+    [
+     73.032,
+     110.46,
+     133.04
+    ],
+    [
+     73.168,
+     112.58,
+     133.04
+    ],
+    [
+     73.743,
+     112.82,
+     133.04
+    ],
+    [
+     74.259,
+     113.02,
+     133.04
+    ],
+    [
+     74.548,
+     119.9,
+     133.04
+    ],
+    [
+     74.598,
+     124.9,
+     133.04
+    ],
+    [
+     74.962,
+     147.8,
+     133.04
+    ],
+    [
+     96.031,
+     149.4,
+     133.04
+    ],
+    [
+     96.23,
+     151.7,
+     133.04
+    ],
+    [
+     96.75,
+     154.6,
+     133.04
+    ],
+    [
+     98.103,
+     156.2,
+     133.04
+    ],
+    [
+     98.401,
+     159.0,
+     133.04
+    ]
+   ],
+   "rebuilt_matches_official": true
+  },
+  {
+   "matchup_id": 2,
+   "winner": 6,
+   "loser": 8,
+   "margin": 18.9,
+   "sides": [
+    {
+     "roster_id": 6,
+     "points": 158.54,
+     "starters": [
+      {
+       "id": "4046",
+       "name": "Patrick Mahomes",
+       "pos": "QB",
+       "nfl_team": "KC",
+       "pts": 6.46,
+       "game_day": "Mon"
+      },
+      {
+       "id": "11566",
+       "name": "Jayden Daniels",
+       "pos": "QB",
+       "nfl_team": "WAS",
+       "pts": 15.78,
+       "game_day": "Sun"
+      },
+      {
+       "id": "5967",
+       "name": "Tony Pollard",
+       "pos": "RB",
+       "nfl_team": "TEN",
+       "pts": 17.8,
+       "game_day": "Sun"
+      },
+      {
+       "id": "6813",
+       "name": "Jonathan Taylor",
+       "pos": "RB",
+       "nfl_team": "IND",
+       "pts": 9.6,
+       "game_day": "Sun"
+      },
+      {
+       "id": "11632",
+       "name": "Malik Nabers",
+       "pos": "WR",
+       "nfl_team": "NYG",
+       "pts": 21.4,
+       "game_day": "Sun"
+      },
+      {
+       "id": "7564",
+       "name": "Ja'Marr Chase",
+       "pos": "WR",
+       "nfl_team": "CIN",
+       "pts": 27.1,
+       "game_day": "Sun"
+      },
+      {
+       "id": "5844",
+       "name": "T.J. Hockenson",
+       "pos": "TE",
+       "nfl_team": "MIN",
+       "pts": 15.2,
+       "game_day": "Sun"
+      },
+      {
+       "id": "4983",
+       "name": "DJ Moore",
+       "pos": "WR",
+       "nfl_team": "BUF",
+       "pts": 29.3,
+       "game_day": "Sat"
+      },
+      {
+       "id": "12534",
+       "name": "Kyle Monangai",
+       "pos": "RB",
+       "nfl_team": "CHI",
+       "pts": 12.9,
+       "game_day": "Sat"
+      },
+      {
+       "id": "13968",
+       "name": "Drew Stevens",
+       "pos": "K",
+       "nfl_team": "WAS",
+       "pts": 2.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "MIN",
+       "name": "Minnesota Vikings D/ST",
+       "pos": "DEF",
+       "nfl_team": "MIN",
+       "pts": 1.0,
+       "game_day": "Sun"
+      }
+     ],
+     "bench": [
+      {
+       "id": "6790",
+       "name": "D'Andre Swift",
+       "pos": "RB",
+       "nfl_team": "CHI",
+       "pts": 16.5,
+       "game_day": "Sat"
+      },
+      {
+       "id": "2747",
+       "name": "Jason Myers",
+       "pos": "K",
+       "nfl_team": "SEA",
+       "pts": 15.0,
+       "game_day": "Sat"
+      },
+      {
+       "id": "8137",
+       "name": "George Pickens",
+       "pos": "WR",
+       "nfl_team": "DAL",
+       "pts": 14.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "12518",
+       "name": "Tyler Warren",
+       "pos": "TE",
+       "nfl_team": "IND",
+       "pts": 12.5,
+       "game_day": "Sun"
+      },
+      {
+       "id": "KC",
+       "name": "Kansas City Chiefs D/ST",
+       "pos": "DEF",
+       "nfl_team": "KC",
+       "pts": 6.0,
+       "game_day": "Mon"
+      }
+     ],
+     "optimal_points": 184.54,
+     "points_left_on_bench": 26.0,
+     "should_have_started": [
+      {
+       "name": "D'Andre Swift",
+       "pos": "RB",
+       "pts": 16.5
+      },
+      {
+       "name": "Jason Myers",
+       "pos": "K",
+       "pts": 15.0
+      },
+      {
+       "name": "George Pickens",
+       "pos": "WR",
+       "pts": 14.0
+      },
+      {
+       "name": "Kansas City Chiefs D/ST",
+       "pos": "DEF",
+       "pts": 6.0
+      }
+     ],
+     "should_have_sat": [
+      {
+       "name": "Jonathan Taylor",
+       "pos": "RB",
+       "pts": 9.6
+      },
+      {
+       "name": "Kyle Monangai",
+       "pos": "RB",
+       "pts": 12.9
+      },
+      {
+       "name": "Drew Stevens",
+       "pos": "K",
+       "pts": 2.0
+      },
+      {
+       "name": "Minnesota Vikings D/ST",
+       "pos": "DEF",
+       "pts": 1.0
+      }
+     ],
+     "bench_swaps": [
+      {
+       "start": {
+        "name": "Jason Myers",
+        "pos": "K",
+        "pts": 15.0
+       },
+       "instead_of": {
+        "name": "Drew Stevens",
+        "pos": "K",
+        "pts": 2.0
+       },
+       "gain": 13.0
+      },
+      {
+       "start": {
+        "name": "D'Andre Swift",
+        "pos": "RB",
+        "pts": 16.5
+       },
+       "instead_of": {
+        "name": "Jonathan Taylor",
+        "pos": "RB",
+        "pts": 9.6
+       },
+       "gain": 6.9
+      },
+      {
+       "start": {
+        "name": "Kansas City Chiefs D/ST",
+        "pos": "DEF",
+        "pts": 6.0
+       },
+       "instead_of": {
+        "name": "Minnesota Vikings D/ST",
+        "pos": "DEF",
+        "pts": 1.0
+       },
+       "gain": 5.0
+      },
+      {
+       "start": {
+        "name": "George Pickens",
+        "pos": "WR",
+        "pts": 14.0
+       },
+       "instead_of": {
+        "name": "Kyle Monangai",
+        "pos": "RB",
+        "pts": 12.9
+       },
+       "gain": 1.1
+      }
+     ],
+     "max_lead_before_final_day": {
+      "margin": 44.14,
+      "time": "Sun 1:08 PM"
+     },
+     "starter_stacks": {
+      "WAS": {
+       "players": [
+        "Jayden Daniels",
+        "Drew Stevens"
+       ],
+       "pts": 17.78
+      }
+     },
+     "zero_starters": [],
+     "busted_starters": [],
+     "bye_starters": [],
+     "best_bench": {
+      "id": "6790",
+      "name": "D'Andre Swift",
+      "pos": "RB",
+      "nfl_team": "CHI",
+      "pts": 16.5,
+      "game_day": "Sat"
+     },
+     "max_lead": {
+      "margin": 44.14,
+      "time": "Sun 1:08 PM"
+     },
+     "optimal_would_have_won": null
+    },
+    {
+     "roster_id": 8,
+     "points": 139.64,
+     "starters": [
+      {
+       "id": "6797",
+       "name": "Justin Herbert",
+       "pos": "QB",
+       "nfl_team": "LAC",
+       "pts": 22.44,
+       "game_day": "Thu"
+      },
+      {
+       "id": "421",
+       "name": "Matthew Stafford",
+       "pos": "QB",
+       "nfl_team": "LAR",
+       "pts": 15.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "3198",
+       "name": "Derrick Henry",
+       "pos": "RB",
+       "nfl_team": "BAL",
+       "pts": 13.4,
+       "game_day": "Sun"
+      },
+      {
+       "id": "8150",
+       "name": "Kyren Williams",
+       "pos": "RB",
+       "nfl_team": "LAR",
+       "pts": 13.9,
+       "game_day": "Sun"
+      },
+      {
+       "id": "9488",
+       "name": "Jaxon Smith-Njigba",
+       "pos": "WR",
+       "nfl_team": "SEA",
+       "pts": 17.5,
+       "game_day": "Sat"
+      },
+      {
+       "id": "7525",
+       "name": "DeVonta Smith",
+       "pos": "WR",
+       "nfl_team": "PHI",
+       "pts": 19.9,
+       "game_day": "Sat"
+      },
+      {
+       "id": "5012",
+       "name": "Mark Andrews",
+       "pos": "TE",
+       "nfl_team": "BAL",
+       "pts": 5.3,
+       "game_day": "Sun"
+      },
+      {
+       "id": "7611",
+       "name": "Rhamondre Stevenson",
+       "pos": "RB",
+       "nfl_team": "NE",
+       "pts": 16.4,
+       "game_day": "Mon"
+      },
+      {
+       "id": "7021",
+       "name": "Rico Dowdle",
+       "pos": "RB",
+       "nfl_team": "PIT",
+       "pts": 6.8,
+       "game_day": "Sun"
+      },
+      {
+       "id": "11786",
+       "name": "Cam Little",
+       "pos": "K",
+       "nfl_team": "JAX",
+       "pts": 12.0,
+       "game_day": "Sun"
+      },
+      {
+       "id": "CIN",
+       "name": "Cincinnati Bengals D/ST",
+       "pos": "DEF",
+       "nfl_team": "CIN",
+       "pts": -3.0,
+       "game_day": "Sun"
+      }
+     ],
+     "bench": [
+      {
+       "id": "4943",
+       "name": "Sam Darnold",
+       "pos": "QB",
+       "nfl_team": "SEA",
+       "pts": 16.74,
+       "game_day": "Sat"
+      },
+      {
+       "id": "2216",
+       "name": "Mike Evans",
+       "pos": "WR",
+       "nfl_team": "SF",
+       "pts": 15.6,
+       "game_day": "Thu"
+      },
+      {
+       "id": "4217",
+       "name": "George Kittle",
+       "pos": "TE",
+       "nfl_team": "SF",
+       "pts": 13.8,
+       "game_day": "Thu"
+      },
+      {
+       "id": "13274",
+       "name": "Germie Bernard",
+       "pos": "WR",
+       "nfl_team": "PIT",
+       "pts": 10.6,
+       "game_day": "Sun"
+      },
+      {
+       "id": "6904",
+       "name": "Jalen Hurts",
+       "pos": "QB",
+       "nfl_team": "PHI",
+       "pts": 0.0,
+       "game_day": "Sat"
+      }
+     ],
+     "optimal_points": 158.68,
+     "points_left_on_bench": 19.04,
+     "should_have_started": [
+      {
+       "name": "Sam Darnold",
+       "pos": "QB",
+       "pts": 16.74
+      },
+      {
+       "name": "Mike Evans",
+       "pos": "WR",
+       "pts": 15.6
+      },
+      {
+       "name": "George Kittle",
+       "pos": "TE",
+       "pts": 13.8
+      }
+     ],
+     "should_have_sat": [
+      {
+       "name": "Matthew Stafford",
+       "pos": "QB",
+       "pts": 15.0
+      },
+      {
+       "name": "Mark Andrews",
+       "pos": "TE",
+       "pts": 5.3
+      },
+      {
+       "name": "Rico Dowdle",
+       "pos": "RB",
+       "pts": 6.8
+      }
+     ],
+     "bench_swaps": [
+      {
+       "start": {
+        "name": "Mike Evans",
+        "pos": "WR",
+        "pts": 15.6
+       },
+       "instead_of": {
+        "name": "Rico Dowdle",
+        "pos": "RB",
+        "pts": 6.8
+       },
+       "gain": 8.8
+      },
+      {
+       "start": {
+        "name": "George Kittle",
+        "pos": "TE",
+        "pts": 13.8
+       },
+       "instead_of": {
+        "name": "Mark Andrews",
+        "pos": "TE",
+        "pts": 5.3
+       },
+       "gain": 8.5
+      },
+      {
+       "start": {
+        "name": "Sam Darnold",
+        "pos": "QB",
+        "pts": 16.74
+       },
+       "instead_of": {
+        "name": "Matthew Stafford",
+        "pos": "QB",
+        "pts": 15.0
+       },
+       "gain": 1.74
+      }
+     ],
+     "max_lead_before_final_day": {
+      "margin": 59.84,
+      "time": "Sat 4:50 PM"
+     },
+     "starter_stacks": {
+      "LAR": {
+       "players": [
+        "Matthew Stafford",
+        "Kyren Williams"
+       ],
+       "pts": 28.9
+      },
+      "BAL": {
+       "players": [
+        "Derrick Henry",
+        "Mark Andrews"
+       ],
+       "pts": 18.7
+      }
+     },
+     "zero_starters": [],
+     "busted_starters": [],
+     "bye_starters": [],
+     "best_bench": {
+      "id": "4943",
+      "name": "Sam Darnold",
+      "pos": "QB",
+      "nfl_team": "SEA",
+      "pts": 16.74,
+      "game_day": "Sat"
+     },
+     "max_lead": {
+      "margin": 59.84,
+      "time": "Sat 4:50 PM"
+     },
+     "optimal_would_have_won": true
+    }
+   ],
+   "lead_changes": [
+    {
+     "time": "Sun 12:09 PM",
+     "new_leader": 6,
+     "score": [
+      87.92,
+      86.34
+     ],
+     "player": "Malik Nabers",
+     "play": "(2:20) (Shotgun) 18-J.McCarthy pass short middle to 1-M.Nabers to NYG 42 for 10 yards (21-D.Ward).",
+     "time_estimated": false
+    }
+   ],
+   "big_plays": [
+    {
+     "time": "Thu 5:18 PM",
+     "game": "SF @ LAC",
+     "quarter": 1,
+     "desc": "(14:17) J.Herbert pass deep left to D.Njoku to LAC 41 for 19 yards (J.Brown).",
+     "net_for_winner": -0.76,
+     "players": {
+      "6": [],
+      "8": [
+       {
+        "name": "Justin Herbert",
+        "pts": 0.76
+       }
+      ]
+     },
+     "score_before": [
+      0.0,
+      0.0
+     ],
+     "score_after": [
+      0.0,
+      0.76
+     ],
+     "changed_lead": true,
+     "id": "m2-p1"
+    },
+    {
+     "time": "Sat 3:41 PM",
+     "game": "SEA @ PHI",
+     "quarter": 3,
+     "desc": "(7:25) J.Milton pass short middle to D.Smith for 73 yards, TOUCHDOWN.",
+     "net_for_winner": -14.3,
+     "players": {
+      "6": [],
+      "8": [
+       {
+        "name": "DeVonta Smith",
+        "pts": 8.3
+       },
+       {
+        "name": "DeVonta Smith",
+        "pts": 6.0
+       }
+      ]
+     },
+     "score_before": [
+      0.0,
+      31.34
+     ],
+     "score_after": [
+      0.0,
+      45.64
+     ],
+     "changed_lead": false,
+     "id": "m2-p2"
+    },
+    {
+     "time": "Sat 3:55 PM",
+     "game": "SEA @ PHI",
+     "quarter": 3,
+     "desc": "(1:33) S.Darnold pass short right to J.Smith-Njigba for 15 yards, TOUCHDOWN.",
+     "net_for_winner": -8.5,
+     "players": {
+      "6": [],
+      "8": [
+       {
+        "name": "Jaxon Smith-Njigba",
+        "pts": 2.5
+       },
+       {
+        "name": "Jaxon Smith-Njigba",
+        "pts": 6.0
+       }
+      ]
+     },
+     "score_before": [
+      0.0,
+      47.74
+     ],
+     "score_after": [
+      0.0,
+      56.24
+     ],
+     "changed_lead": false,
+     "id": "m2-p3"
+    },
+    {
+     "time": "Sat 5:52 PM",
+     "game": "CHI @ BUF",
+     "quarter": 1,
+     "desc": "(2:15) J.Allen pass deep middle to D.Moore for 22 yards, TOUCHDOWN.",
+     "net_for_winner": 9.2,
+     "players": {
+      "6": [
+       {
+        "name": "DJ Moore",
+        "pts": 3.2
+       },
+       {
+        "name": "DJ Moore",
+        "pts": 6.0
+       }
+      ],
+      "8": []
+     },
+     "score_before": [
+      16.0,
+      59.84
+     ],
+     "score_after": [
+      25.2,
+      59.84
+     ],
+     "changed_lead": false,
+     "id": "m2-p4"
+    },
+    {
+     "time": "Sun 12:09 PM",
+     "game": "CLE @ NYG",
+     "quarter": 3,
+     "desc": "(2:20) J.McCarthy pass short middle to M.Nabers to NYG 42 for 10 yards (D.Ward).",
+     "net_for_winner": 2.0,
+     "players": {
+      "6": [
+       {
+        "name": "Malik Nabers",
+        "pts": 2.0
+       }
+      ],
+      "8": []
+     },
+     "score_before": [
+      85.92,
+      86.34
+     ],
+     "score_after": [
+      87.92,
+      86.34
+     ],
+     "changed_lead": true,
+     "id": "m2-p5"
+    },
+    {
+     "time": "Sun 12:40 PM",
+     "game": "CLE @ NYG",
+     "quarter": 4,
+     "desc": "(3:40) J.McCarthy pass deep right to M.Nabers for 18 yards, TOUCHDOWN.",
+     "net_for_winner": 8.8,
+     "players": {
+      "6": [
+       {
+        "name": "Malik Nabers",
+        "pts": 2.8
+       },
+       {
+        "name": "Malik Nabers",
+        "pts": 6.0
+       }
+      ],
+      "8": []
+     },
+     "score_before": [
+      114.18,
+      92.24
+     ],
+     "score_after": [
+      122.98,
+      92.24
+     ],
+     "changed_lead": false,
+     "id": "m2-p6"
+    },
+    {
+     "time": "Sun 12:46 PM",
+     "game": "CIN @ CAR",
+     "quarter": 4,
+     "desc": "(8:05) J.Burrow pass deep left to J.Chase for 28 yards, TOUCHDOWN.",
+     "net_for_winner": 9.8,
+     "players": {
+      "6": [
+       {
+        "name": "Ja'Marr Chase",
+        "pts": 3.8
+       },
+       {
+        "name": "Ja'Marr Chase",
+        "pts": 6.0
+       }
+      ],
+      "8": []
+     },
+     "score_before": [
+      122.98,
+      92.24
+     ],
+     "score_after": [
+      132.78,
+      92.24
+     ],
+     "changed_lead": false,
+     "id": "m2-p7"
+    },
+    {
+     "time": "Sun 3:33 PM",
+     "game": "DAL @ LA",
+     "quarter": 3,
+     "desc": "(:36) M.Stafford pass short right to K.Williams for 7 yards, TOUCHDOWN.",
+     "net_for_winner": -11.98,
+     "players": {
+      "6": [],
+      "8": [
+       {
+        "name": "Matthew Stafford",
+        "pts": 0.28
+       },
+       {
+        "name": "Matthew Stafford",
+        "pts": 4.0
+       },
+       {
+        "name": "Kyren Williams",
+        "pts": 1.7
+       },
+       {
+        "name": "Kyren Williams",
+        "pts": 6.0
+       }
+      ]
+     },
+     "score_before": [
+      135.88,
+      105.96
+     ],
+     "score_after": [
+      135.88,
+      117.94
+     ],
+     "changed_lead": false,
+     "id": "m2-p8"
+    }
+   ],
+   "entering_final_day": {
+    "day": "Monday",
+    "score": [
+     152.08,
+     123.24
+    ],
+    "remaining": {
+     "6": [
+      "Patrick Mahomes"
+     ],
+     "8": [
+      "Rhamondre Stevenson"
+     ]
+    }
+   },
+   "race": [
+    [
+     0.0,
+     0.0,
+     0.0
+    ],
+    [
+     0.029,
+     0.0,
+     0.76
+    ],
+    [
+     0.082,
+     0.0,
+     1.04
+    ],
+    [
+     0.267,
+     0.0,
+     1.84
+    ],
+    [
+     0.281,
+     0.0,
+     2.52
+    ],
+    [
+     0.323,
+     0.0,
+     2.92
+    ],
+    [
+     0.356,
+     0.0,
+     3.02
+    ],
+    [
+     0.378,
+     0.0,
+     7.06
+    ],
+    [
+     0.589,
+     0.0,
+     7.42
+    ],
+    [
+     0.862,
+     0.0,
+     7.7
+    ],
+    [
+     1.222,
+     0.0,
+     7.94
+    ],
+    [
+     1.228,
+     0.0,
+     8.64
+    ],
+    [
+     1.294,
+     0.0,
+     8.92
+    ],
+    [
+     1.432,
+     0.0,
+     9.36
+    ],
+    [
+     1.861,
+     0.0,
+     10.16
+    ],
+    [
+     1.991,
+     0.0,
+     10.8
+    ],
+    [
+     2.01,
+     0.0,
+     11.28
+    ],
+    [
+     2.023,
+     0.0,
+     11.44
+    ],
+    [
+     2.307,
+     0.0,
+     12.24
+    ],
+    [
+     2.336,
+     0.0,
+     12.68
+    ],
+    [
+     2.493,
+     0.0,
+     12.96
+    ],
+    [
+     2.514,
+     0.0,
+     13.72
+    ],
+    [
+     2.53,
+     0.0,
+     13.88
+    ],
+    [
+     2.549,
+     0.0,
+     14.16
+    ],
+    [
+     2.838,
+     0.0,
+     14.32
+    ],
+    [
+     2.862,
+     0.0,
+     14.96
+    ],
+    [
+     2.869,
+     0.0,
+     15.44
+    ],
+    [
+     2.876,
+     0.0,
+     15.56
+    ],
+    [
+     2.883,
+     0.0,
+     15.84
+    ],
+    [
+     2.916,
+     0.0,
+     15.88
+    ],
+    [
+     3.135,
+     0.0,
+     22.44
+    ],
+    [
+     44.85,
+     0.0,
+     24.44
+    ],
+    [
+     44.978,
+     0.0,
+     26.54
+    ],
+    [
+     45.383,
+     0.0,
+     28.94
+    ],
+    [
+     46.272,
+     0.0,
+     31.34
+    ],
+    [
+     46.417,
+     0.0,
+     45.64
+    ],
+    [
+     46.574,
+     0.0,
+     47.74
+    ],
+    [
+     46.662,
+     0.0,
+     56.24
+    ],
+    [
+     46.839,
+     0.0,
+     57.64
+    ],
+    [
+     47.579,
+     0.0,
+     59.84
+    ],
+    [
+     48.155,
+     7.8,
+     59.84
+    ],
+    [
+     48.436,
+     10.5,
+     59.84
+    ],
+    [
+     48.448,
+     10.7,
+     59.84
+    ],
+    [
+     48.459,
+     10.9,
+     59.84
+    ],
+    [
+     48.543,
+     13.3,
+     59.84
+    ],
+    [
+     48.555,
+     16.0,
+     59.84
+    ],
+    [
+     48.597,
+     25.2,
+     59.84
+    ],
+    [
+     48.74,
+     25.6,
+     59.84
+    ],
+    [
+     48.852,
+     28.0,
+     59.84
+    ],
+    [
+     48.862,
+     33.2,
+     59.84
+    ],
+    [
+     49.248,
+     34.0,
+     59.84
+    ],
+    [
+     49.26,
+     34.1,
+     59.84
+    ],
+    [
+     49.284,
+     34.4,
+     59.84
+    ],
+    [
+     50.18,
+     41.8,
+     59.84
+    ],
+    [
+     50.276,
+     42.2,
+     59.84
+    ],
+    [
+     64.797,
+     44.7,
+     59.84
+    ],
+    [
+     64.802,
+     46.2,
+     59.84
+    ],
+    [
+     64.831,
+     46.4,
+     59.84
+    ],
+    [
+     64.881,
+     46.5,
+     59.84
+    ],
+    [
+     64.965,
+     46.82,
+     59.84
+    ],
+    [
+     64.976,
+     47.22,
+     59.84
+    ],
+    [
+     64.985,
+     48.62,
+     59.84
+    ],
+    [
+     64.987,
+     48.62,
+     60.04
+    ],
+    [
+     64.989,
+     48.94,
+     60.04
+    ],
+    [
+     65.041,
+     50.64,
+     60.04
+    ],
+    [
+     65.05,
+     50.64,
+     64.04
+    ],
+    [
+     65.149,
+     50.6,
+     64.04
+    ],
+    [
+     65.161,
+     50.8,
+     64.04
+    ],
+    [
+     65.172,
+     51.16,
+     64.04
+    ],
+    [
+     65.183,
+     51.16,
+     65.64
+    ],
+    [
+     65.184,
+     51.86,
+     65.64
+    ],
+    [
+     65.193,
+     51.86,
+     65.94
+    ],
+    [
+     65.265,
+     52.16,
+     65.94
+    ],
+    [
+     65.29,
+     52.16,
+     66.14
+    ],
+    [
+     65.349,
+     53.66,
+     66.14
+    ],
+    [
+     65.368,
+     53.66,
+     66.94
+    ],
+    [
+     65.393,
+     53.86,
+     66.94
+    ],
+    [
+     65.403,
+     54.16,
+     66.94
+    ],
+    [
+     65.456,
+     54.76,
+     66.94
+    ],
+    [
+     65.482,
+     55.16,
+     66.94
+    ],
+    [
+     65.522,
+     56.16,
+     66.94
+    ],
+    [
+     65.534,
+     56.66,
+     66.94
+    ],
+    [
+     65.545,
+     56.76,
+     66.94
+    ],
+    [
+     65.558,
+     58.16,
+     66.94
+    ],
+    [
+     65.57,
+     58.44,
+     66.94
+    ],
+    [
+     65.585,
+     64.14,
+     66.94
+    ],
+    [
+     65.594,
+     64.24,
+     66.94
+    ],
+    [
+     65.597,
+     64.24,
+     69.14
+    ],
+    [
+     65.607,
+     64.32,
+     69.14
+    ],
+    [
+     65.618,
+     68.84,
+     69.14
+    ],
+    [
+     65.677,
+     68.84,
+     69.44
+    ],
+    [
+     65.688,
+     68.84,
+     71.24
+    ],
+    [
+     65.721,
+     70.14,
+     71.24
+    ],
+    [
+     65.836,
+     70.14,
+     71.54
+    ],
+    [
+     65.849,
+     71.24,
+     71.54
+    ],
+    [
+     65.858,
+     71.84,
+     72.64
+    ],
+    [
+     65.868,
+     72.52,
+     72.64
+    ],
+    [
+     65.891,
+     72.52,
+     75.64
+    ],
+    [
+     65.907,
+     72.82,
+     75.64
+    ],
+    [
+     65.914,
+     72.82,
+     82.84
+    ],
+    [
+     66.022,
+     72.82,
+     84.94
+    ],
+    [
+     66.035,
+     72.82,
+     85.24
+    ],
+    [
+     66.069,
+     73.02,
+     85.24
+    ],
+    [
+     66.126,
+     76.12,
+     85.24
+    ],
+    [
+     66.131,
+     76.52,
+     85.24
+    ],
+    [
+     66.15,
+     76.52,
+     85.44
+    ],
+    [
+     66.151,
+     78.42,
+     85.44
+    ],
+    [
+     66.23,
+     78.62,
+     85.44
+    ],
+    [
+     66.298,
+     79.62,
+     85.44
+    ],
+    [
+     66.319,
+     80.02,
+     85.44
+    ],
+    [
+     66.369,
+     80.32,
+     85.44
+    ],
+    [
+     66.477,
+     82.32,
+     85.44
+    ],
+    [
+     66.566,
+     82.62,
+     85.44
+    ],
+    [
+     66.61,
+     82.52,
+     85.44
+    ],
+    [
+     66.622,
+     82.42,
+     85.44
+    ],
+    [
+     66.681,
+     83.22,
+     85.44
+    ],
+    [
+     66.691,
+     84.52,
+     85.44
+    ],
+    [
+     66.702,
+     84.32,
+     85.44
+    ],
+    [
+     66.711,
+     84.32,
+     86.04
+    ],
+    [
+     66.722,
+     84.32,
+     86.34
+    ],
+    [
+     66.829,
+     84.62,
+     86.34
+    ],
+    [
+     66.869,
+     85.92,
+     86.34
+    ],
+    [
+     66.881,
+     87.92,
+     86.34
+    ],
+    [
+     66.89,
+     88.52,
+     86.34
+    ],
+    [
+     66.907,
+     88.32,
+     86.34
+    ],
+    [
+     66.917,
+     92.52,
+     86.34
+    ],
+    [
+     66.918,
+     94.62,
+     86.34
+    ],
+    [
+     66.924,
+     94.62,
+     86.54
+    ],
+    [
+     66.935,
+     94.62,
+     88.04
+    ],
+    [
+     66.965,
+     96.82,
+     88.04
+    ],
+    [
+     67.01,
+     98.42,
+     88.04
+    ],
+    [
+     67.019,
+     98.42,
+     88.44
+    ],
+    [
+     67.022,
+     101.72,
+     88.44
+    ],
+    [
+     67.024,
+     103.12,
+     88.44
+    ],
+    [
+     67.03,
+     103.12,
+     86.94
+    ],
+    [
+     67.08,
+     103.12,
+     90.94
+    ],
+    [
+     67.081,
+     103.48,
+     90.94
+    ],
+    [
+     67.094,
+     103.58,
+     90.94
+    ],
+    [
+     67.1,
+     104.02,
+     90.94
+    ],
+    [
+     67.128,
+     104.52,
+     90.94
+    ],
+    [
+     67.152,
+     105.44,
+     90.94
+    ],
+    [
+     67.177,
+     105.54,
+     90.94
+    ],
+    [
+     67.18,
+     105.54,
+     91.14
+    ],
+    [
+     67.189,
+     110.38,
+     91.14
+    ],
+    [
+     67.322,
+     110.68,
+     91.14
+    ],
+    [
+     67.343,
+     112.78,
+     91.14
+    ],
+    [
+     67.373,
+     112.78,
+     91.94
+    ],
+    [
+     67.384,
+     112.78,
+     92.24
+    ],
+    [
+     67.387,
+     114.18,
+     92.24
+    ],
+    [
+     67.398,
+     122.98,
+     92.24
+    ],
+    [
+     67.498,
+     132.78,
+     92.24
+    ],
+    [
+     67.524,
+     133.38,
+     92.24
+    ],
+    [
+     67.533,
+     133.68,
+     92.24
+    ],
+    [
+     67.54,
+     133.68,
+     93.34
+    ],
+    [
+     67.544,
+     133.58,
+     93.34
+    ],
+    [
+     67.553,
+     133.58,
+     93.24
+    ],
+    [
+     67.572,
+     133.68,
+     93.24
+    ],
+    [
+     67.698,
+     133.68,
+     93.44
+    ],
+    [
+     67.726,
+     132.68,
+     93.44
+    ],
+    [
+     67.731,
+     132.68,
+     94.74
+    ],
+    [
+     67.743,
+     133.68,
+     94.74
+    ],
+    [
+     67.842,
+     133.68,
+     91.74
+    ],
+    [
+     67.871,
+     135.88,
+     91.74
+    ],
+    [
+     67.944,
+     135.88,
+     93.04
+    ],
+    [
+     67.99,
+     135.88,
+     94.04
+    ],
+    [
+     68.016,
+     135.88,
+     94.34
+    ],
+    [
+     68.225,
+     135.88,
+     94.38
+    ],
+    [
+     68.237,
+     135.88,
+     94.58
+    ],
+    [
+     68.278,
+     135.88,
+     94.66
+    ],
+    [
+     68.287,
+     135.88,
+     94.98
+    ],
+    [
+     68.361,
+     135.88,
+     95.66
+    ],
+    [
+     68.397,
+     135.88,
+     95.7
+    ],
+    [
+     68.41,
+     135.88,
+     97.82
+    ],
+    [
+     68.898,
+     135.88,
+     98.66
+    ],
+    [
+     68.909,
+     135.88,
+     99.76
+    ],
+    [
+     68.932,
+     135.88,
+     100.06
+    ],
+    [
+     68.942,
+     135.88,
+     100.18
+    ],
+    [
+     68.955,
+     135.88,
+     100.58
+    ],
+    [
+     68.966,
+     135.88,
+     100.7
+    ],
+    [
+     68.977,
+     135.88,
+     100.9
+    ],
+    [
+     68.989,
+     135.88,
+     101.18
+    ],
+    [
+     69.428,
+     135.88,
+     101.08
+    ],
+    [
+     69.694,
+     135.88,
+     101.24
+    ],
+    [
+     69.701,
+     135.88,
+     102.4
+    ],
+    [
+     69.747,
+     135.88,
+     103.4
+    ],
+    [
+     69.931,
+     135.88,
+     103.8
+    ],
+    [
+     69.942,
+     135.88,
+     104.6
+    ],
+    [
+     69.965,
+     135.88,
+     105.0
+    ],
+    [
+     70.037,
+     135.88,
+     105.4
+    ],
+    [
+     70.238,
+     135.88,
+     105.44
+    ],
+    [
+     70.262,
+     135.88,
+     105.56
+    ],
+    [
+     70.275,
+     135.88,
+     105.96
+    ],
+    [
+     70.288,
+     135.88,
+     117.94
+    ],
+    [
+     70.579,
+     135.88,
+     118.54
+    ],
+    [
+     70.615,
+     135.88,
+     119.02
+    ],
+    [
+     70.662,
+     135.88,
+     123.14
+    ],
+    [
+     70.943,
+     135.88,
+     123.34
+    ],
+    [
+     71.046,
+     135.88,
+     123.24
+    ],
+    [
+     73.318,
+     136.98,
+     123.24
+    ],
+    [
+     73.42,
+     139.08,
+     123.24
+    ],
+    [
+     74.697,
+     140.78,
+     123.24
+    ],
+    [
+     74.736,
+     142.68,
+     123.24
+    ],
+    [
+     74.788,
+     149.78,
+     123.24
+    ],
+    [
+     74.932,
+     151.08,
+     123.24
+    ],
+    [
+     74.962,
+     152.08,
+     123.24
+    ],
+    [
+     96.031,
+     152.32,
+     123.24
+    ],
+    [
+     96.064,
+     152.32,
+     123.34
+    ],
+    [
+     96.107,
+     152.32,
+     123.54
+    ],
+    [
+     96.23,
+     152.84,
+     123.54
+    ],
+    [
+     96.261,
+     153.14,
+     123.54
+    ],
+    [
+     96.464,
+     153.14,
+     123.74
+    ],
+    [
+     96.518,
+     153.14,
+     123.94
+    ],
+    [
+     96.529,
+     153.14,
+     124.34
+    ],
+    [
+     96.539,
+     153.14,
+     125.04
+    ],
+    [
+     96.594,
+     153.14,
+     125.34
+    ],
+    [
+     96.615,
+     153.14,
+     126.44
+    ],
+    [
+     96.75,
+     153.9,
+     126.44
+    ],
+    [
+     96.761,
+     154.02,
+     126.44
+    ],
+    [
+     96.894,
+     154.02,
+     127.94
+    ],
+    [
+     96.968,
+     154.42,
+     127.94
+    ],
+    [
+     97.046,
+     154.66,
+     127.94
+    ],
+    [
+     97.14,
+     154.66,
+     130.64
+    ],
+    [
+     97.194,
+     154.66,
+     130.94
+    ],
+    [
+     97.206,
+     154.66,
+     132.54
+    ],
+    [
+     97.302,
+     154.66,
+     132.94
+    ],
+    [
+     97.365,
+     154.66,
+     133.14
+    ],
+    [
+     97.661,
+     154.66,
+     133.44
+    ],
+    [
+     97.852,
+     155.06,
+     133.44
+    ],
+    [
+     97.872,
+     155.42,
+     133.44
+    ],
+    [
+     97.905,
+     155.58,
+     133.44
+    ],
+    [
+     98.103,
+     155.82,
+     133.44
+    ],
+    [
+     98.202,
+     155.82,
+     134.14
+    ],
+    [
+     98.213,
+     155.82,
+     134.44
+    ],
+    [
+     98.298,
+     155.82,
+     134.24
+    ],
+    [
+     98.359,
+     156.1,
+     134.24
+    ],
+    [
+     98.401,
+     156.82,
+     134.24
+    ],
+    [
+     98.413,
+     156.94,
+     134.24
+    ],
+    [
+     98.52,
+     156.94,
+     134.44
+    ],
+    [
+     98.538,
+     156.94,
+     134.94
+    ],
+    [
+     98.561,
+     156.94,
+     135.04
+    ],
+    [
+     98.656,
+     156.94,
+     135.54
+    ],
+    [
+     98.769,
+     157.14,
+     135.54
+    ],
+    [
+     98.802,
+     158.54,
+     135.54
+    ],
+    [
+     98.879,
+     158.54,
+     137.44
+    ],
+    [
+     99.072,
+     158.54,
+     139.64
+    ]
+   ],
+   "rebuilt_matches_official": true
+  }
+ ],
+ "transactions": [
+  {
+   "time": "Wed 12:10 AM",
+   "ts": 1797408641412,
+   "type": "waiver",
+   "rosters": [
+    5
+   ],
+   "adds": [
+    {
+     "name": "Pittsburgh Steelers D/ST",
+     "to": 5,
+     "pts": 9.0,
+     "started": false
+    }
+   ],
+   "drops": [
+    {
+     "name": "Mike Gesicki",
+     "from": 5,
+     "pts_this_week": 0.0
+    }
+   ],
+   "faab": null
+  },
+  {
+   "time": "Wed 12:10 AM",
+   "ts": 1797408641412,
+   "type": "waiver",
+   "rosters": [
+    3
+   ],
+   "adds": [
+    {
+     "name": "Sean Tucker",
+     "to": 3,
+     "pts": 21.3,
+     "started": true
+    }
+   ],
+   "drops": [
+    {
+     "name": "Sione Vaki",
+     "from": 3,
+     "pts_this_week": 0.0
+    }
+   ],
+   "faab": null
+  },
+  {
+   "time": "Fri 10:16 PM",
+   "ts": 1797660984150,
+   "type": "free_agent",
+   "rosters": [
+    4
+   ],
+   "adds": [
+    {
+     "name": "Shedeur Sanders",
+     "to": 4,
+     "pts": 6.52,
+     "started": true
+    }
+   ],
+   "drops": [
+    {
+     "name": "Michael Penix Jr.",
+     "from": 4,
+     "pts_this_week": 0.0
+    }
+   ],
+   "faab": null
+  },
+  {
+   "time": "Sat 9:08 AM",
+   "ts": 1797700088927,
+   "type": "free_agent",
+   "rosters": [
+    3
+   ],
+   "adds": [
+    {
+     "name": "Spencer Shrader",
+     "to": 3,
+     "pts": 2.0,
+     "started": true
+    }
+   ],
+   "drops": [
+    {
+     "name": "Will Reichard",
+     "from": 3,
+     "pts_this_week": 7.0
+    }
+   ],
+   "faab": null
+  }
+ ],
+ "timeline_segments": [
+  {
+   "label": "THU",
+   "start_h": 0.0,
+   "end_h": 3.135
+  },
+  {
+   "label": "SAT",
+   "start_h": 44.774,
+   "end_h": 51.289
+  },
+  {
+   "label": "SUN",
+   "start_h": 64.768,
+   "end_h": 74.962
+  },
+  {
+   "label": "MON",
+   "start_h": 96.0,
+   "end_h": 99.072
+  }
+ ],
+ "first_kick_utc": "2026-12-18T01:16:14.917000+00:00",
+ "pbp_complete": true,
+ "pbp_missing_games": [],
+ "awards": {
+  "high_score": [
+   159.0,
+   4
+  ],
+  "low_score": [
+   133.04,
+   3
+  ],
+  "closest": 4,
+  "biggest_blowout": 1,
+  "best_pickup_started": {
+   "name": "Sean Tucker",
+   "to": 3,
+   "pts": 21.3,
+   "started": true
+  }
+ },
+ "history": {
+  "seasons": {
+   "2026": {
+    "teams": {
+     "1": {
+      "owner": "mikestric",
+      "name": "Big Stric Energy",
+      "record": "4-11",
+      "pf": 2124.4,
+      "moves": 13,
+      "bench_20plus_games": 5,
+      "current_roster_id": 1
+     },
+     "2": {
+      "owner": "Poochinskii",
+      "name": "Poochinski",
+      "record": "12-2",
+      "pf": 2417.4,
+      "moves": 12,
+      "bench_20plus_games": 4,
+      "current_roster_id": 2
+     },
+     "3": {
+      "owner": "csalguero",
+      "name": "Maye I touch your TDs?",
+      "record": "6-9",
+      "pf": 2424.28,
+      "moves": 26,
+      "bench_20plus_games": 6,
+      "current_roster_id": 3
+     },
+     "4": {
+      "owner": "benshapiro12",
+      "name": "Cherry Blossom",
+      "record": "8-7",
+      "pf": 2403.02,
+      "moves": 7,
+      "bench_20plus_games": 6,
+      "current_roster_id": 4
+     },
+     "5": {
+      "owner": "originallobcity",
+      "name": "Bad things man bad things",
+      "record": "11-3",
+      "pf": 2409.36,
+      "moves": 41,
+      "bench_20plus_games": 6,
+      "current_roster_id": 5
+     },
+     "6": {
+      "owner": "deeboliciouskins",
+      "name": "deeboliciouskins",
+      "record": "7-8",
+      "pf": 2365.84,
+      "moves": 7,
+      "bench_20plus_games": 5,
+      "current_roster_id": 6
+     },
+     "7": {
+      "owner": "PurdyAvg",
+      "name": "Santa Clara\u2019s Finest",
+      "record": "3-12",
+      "pf": 2088.12,
+      "moves": 29,
+      "bench_20plus_games": 5,
+      "current_roster_id": 7
+     },
+     "8": {
+      "owner": "AB81",
+      "name": "AB81",
+      "record": "8-7",
+      "pf": 2039.1,
+      "moves": 10,
+      "bench_20plus_games": 6,
+      "current_roster_id": 8
+     }
+    },
+    "champion": null,
+    "playoffs": [],
+    "notable_draft_picks": [
+     {
+      "round": 1,
+      "pick": 1,
+      "roster_id": 2,
+      "player": "Jahmyr Gibbs",
+      "pos": "RB",
+      "nfl_team_now": "DET",
+      "birth_year": "2002"
+     },
+     {
+      "round": 1,
+      "pick": 2,
+      "roster_id": 8,
+      "player": "Jaxon Smith-Njigba",
+      "pos": "WR",
+      "nfl_team_now": "SEA",
+      "birth_year": "2002"
+     },
+     {
+      "round": 1,
+      "pick": 3,
+      "roster_id": 1,
+      "player": "Josh Allen",
+      "pos": "QB",
+      "nfl_team_now": "BUF",
+      "birth_year": "1996"
+     },
+     {
+      "round": 1,
+      "pick": 4,
+      "roster_id": 5,
+      "player": "Bijan Robinson",
+      "pos": "RB",
+      "nfl_team_now": "ATL",
+      "birth_year": "2002"
+     },
+     {
+      "round": 1,
+      "pick": 5,
+      "roster_id": 6,
+      "player": "Ja'Marr Chase",
+      "pos": "WR",
+      "nfl_team_now": "CIN",
+      "birth_year": "2000"
+     },
+     {
+      "round": 1,
+      "pick": 6,
+      "roster_id": 4,
+      "player": "Puka Nacua",
+      "pos": "WR",
+      "nfl_team_now": "LAR",
+      "birth_year": "2001"
+     },
+     {
+      "round": 1,
+      "pick": 7,
+      "roster_id": 3,
+      "player": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "nfl_team_now": "DET",
+      "birth_year": "1999"
+     },
+     {
+      "round": 1,
+      "pick": 8,
+      "roster_id": 7,
+      "player": "Joe Burrow",
+      "pos": "QB",
+      "nfl_team_now": "CIN",
+      "birth_year": "1996"
+     },
+     {
+      "round": 2,
+      "pick": 9,
+      "roster_id": 7,
+      "player": "Lamar Jackson",
+      "pos": "QB",
+      "nfl_team_now": "BAL",
+      "birth_year": "1997"
+     },
+     {
+      "round": 2,
+      "pick": 10,
+      "roster_id": 3,
+      "player": "Drake Maye",
+      "pos": "QB",
+      "nfl_team_now": "NE",
+      "birth_year": "2002"
+     },
+     {
+      "round": 2,
+      "pick": 11,
+      "roster_id": 4,
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "nfl_team_now": "SF",
+      "birth_year": "1996"
+     },
+     {
+      "round": 2,
+      "pick": 12,
+      "roster_id": 6,
+      "player": "Jonathan Taylor",
+      "pos": "RB",
+      "nfl_team_now": "IND",
+      "birth_year": "1999"
+     },
+     {
+      "round": 2,
+      "pick": 13,
+      "roster_id": 5,
+      "player": "James Cook",
+      "pos": "RB",
+      "nfl_team_now": "BUF",
+      "birth_year": "1999"
+     },
+     {
+      "round": 2,
+      "pick": 14,
+      "roster_id": 1,
+      "player": "Saquon Barkley",
+      "pos": "RB",
+      "nfl_team_now": "PHI",
+      "birth_year": "1997"
+     },
+     {
+      "round": 2,
+      "pick": 15,
+      "roster_id": 8,
+      "player": "Jalen Hurts",
+      "pos": "QB",
+      "nfl_team_now": "PHI",
+      "birth_year": "1998"
+     },
+     {
+      "round": 2,
+      "pick": 16,
+      "roster_id": 2,
+      "player": "CeeDee Lamb",
+      "pos": "WR",
+      "nfl_team_now": "DAL",
+      "birth_year": "1999"
+     },
+     {
+      "round": 9,
+      "pick": 70,
+      "roster_id": 4,
+      "player": "Rob Gronkowski",
+      "pos": "TE",
+      "nfl_team_now": null,
+      "birth_year": "1989"
+     },
+     {
+      "round": 14,
+      "pick": 107,
+      "roster_id": 4,
+      "player": "Tom Brady",
+      "pos": "QB",
+      "nfl_team_now": null,
+      "birth_year": "1977"
+     },
+     {
+      "round": 16,
+      "pick": 128,
+      "roster_id": 2,
+      "player": "Marquise Goodwin",
+      "pos": "WR",
+      "nfl_team_now": null,
+      "birth_year": "1990"
+     }
+    ]
+   },
+   "2025": {
+    "teams": {
+     "1": {
+      "owner": "mikestric",
+      "name": "Big Stric Energy",
+      "record": "6-8",
+      "pf": 2056.5,
+      "moves": 16,
+      "bench_20plus_games": 11,
+      "current_roster_id": 1
+     },
+     "2": {
+      "owner": "Poochinskii",
+      "name": "Poochinski",
+      "record": "8-6",
+      "pf": 2171.96,
+      "moves": 11,
+      "bench_20plus_games": 6,
+      "current_roster_id": 2
+     },
+     "3": {
+      "owner": "csalguero",
+      "name": "Maye I touch your TDs?",
+      "record": "9-5",
+      "pf": 2308.24,
+      "moves": 46,
+      "bench_20plus_games": 4,
+      "current_roster_id": 3
+     },
+     "4": {
+      "owner": "benshapiro12",
+      "name": "benshapiro12",
+      "record": "5-9",
+      "pf": 2046.04,
+      "moves": 3,
+      "bench_20plus_games": 7,
+      "current_roster_id": 4
+     },
+     "5": {
+      "owner": "originallobcity",
+      "name": "Bad things man bad things",
+      "record": "9-5",
+      "pf": 2250.06,
+      "moves": 29,
+      "bench_20plus_games": 13,
+      "current_roster_id": 5
+     },
+     "6": {
+      "owner": "deeboliciouskins",
+      "name": "deeboliciouskins",
+      "record": "6-8",
+      "pf": 1901.24,
+      "moves": 33,
+      "bench_20plus_games": 8,
+      "current_roster_id": 6
+     },
+     "7": {
+      "owner": "PurdyAvg",
+      "name": "PurdyAvg",
+      "record": "10-4",
+      "pf": 2209.54,
+      "moves": 16,
+      "bench_20plus_games": 8,
+      "current_roster_id": 7
+     },
+     "8": {
+      "owner": "AB81",
+      "name": "AB81",
+      "record": "3-11",
+      "pf": 1545.14,
+      "moves": 8,
+      "bench_20plus_games": 16,
+      "current_roster_id": 8
+     }
+    },
+    "champion": 3,
+    "playoffs": [
+     {
+      "round": "Round 1",
+      "week": 15,
+      "winner": 2,
+      "loser": 1,
+      "score": [
+       139.78,
+       124.58
+      ],
+      "loser_best_bench": {
+       "name": "Trevor Lawrence",
+       "pts": 44.3
+      }
+     },
+     {
+      "round": "Round 1",
+      "week": 15,
+      "winner": 5,
+      "loser": 6,
+      "score": [
+       187.94,
+       104.96
+      ],
+      "loser_best_bench": {
+       "name": "Jakobi Meyers",
+       "pts": 12.1
+      }
+     },
+     {
+      "round": "Round 2",
+      "week": 16,
+      "winner": 7,
+      "loser": 2,
+      "score": [
+       161.84,
+       154.6
+      ],
+      "loser_best_bench": {
+       "name": "Aaron Jones Sr.",
+       "pts": 11.3
+      }
+     },
+     {
+      "round": "Round 2",
+      "week": 16,
+      "winner": 3,
+      "loser": 5,
+      "score": [
+       180.7,
+       153.28
+      ],
+      "loser_best_bench": {
+       "name": "Dak Prescott",
+       "pts": 19.16
+      }
+     },
+     {
+      "round": "5th place",
+      "week": 16,
+      "winner": 6,
+      "loser": 1,
+      "score": [
+       167.18,
+       141.82
+      ],
+      "loser_best_bench": {
+       "name": "Trevor Lawrence",
+       "pts": 31.16
+      }
+     },
+     {
+      "round": "Championship",
+      "week": 17,
+      "winner": 3,
+      "loser": 7,
+      "score": [
+       143.92,
+       136.52
+      ],
+      "loser_best_bench": {
+       "name": "Philadelphia Eagles D/ST",
+       "pts": 14.0
+      }
+     },
+     {
+      "round": "3rd place",
+      "week": 17,
+      "winner": 5,
+      "loser": 2,
+      "score": [
+       156.46,
+       146.52
+      ],
+      "loser_best_bench": {
+       "name": "Aaron Jones Sr.",
+       "pts": 15.3
+      }
+     }
+    ],
+    "notable_draft_picks": [
+     {
+      "round": 1,
+      "pick": 1,
+      "roster_id": 3,
+      "player": "Josh Allen",
+      "pos": "QB",
+      "nfl_team_now": "BUF",
+      "birth_year": "1996"
+     },
+     {
+      "round": 1,
+      "pick": 2,
+      "roster_id": 5,
+      "player": "Ja'Marr Chase",
+      "pos": "WR",
+      "nfl_team_now": "CIN",
+      "birth_year": "2000"
+     },
+     {
+      "round": 1,
+      "pick": 3,
+      "roster_id": 7,
+      "player": "Lamar Jackson",
+      "pos": "QB",
+      "nfl_team_now": "BAL",
+      "birth_year": "1997"
+     },
+     {
+      "round": 1,
+      "pick": 4,
+      "roster_id": 4,
+      "player": "Bijan Robinson",
+      "pos": "RB",
+      "nfl_team_now": "ATL",
+      "birth_year": "2002"
+     },
+     {
+      "round": 1,
+      "pick": 5,
+      "roster_id": 8,
+      "player": "Jalen Hurts",
+      "pos": "QB",
+      "nfl_team_now": "PHI",
+      "birth_year": "1998"
+     },
+     {
+      "round": 1,
+      "pick": 6,
+      "roster_id": 1,
+      "player": "Justin Jefferson",
+      "pos": "WR",
+      "nfl_team_now": "MIN",
+      "birth_year": "1999"
+     },
+     {
+      "round": 1,
+      "pick": 7,
+      "roster_id": 6,
+      "player": "Jayden Daniels",
+      "pos": "QB",
+      "nfl_team_now": "WAS",
+      "birth_year": "2000"
+     },
+     {
+      "round": 1,
+      "pick": 8,
+      "roster_id": 2,
+      "player": "Joe Burrow",
+      "pos": "QB",
+      "nfl_team_now": "CIN",
+      "birth_year": "1996"
+     },
+     {
+      "round": 2,
+      "pick": 9,
+      "roster_id": 2,
+      "player": "Jahmyr Gibbs",
+      "pos": "RB",
+      "nfl_team_now": "DET",
+      "birth_year": "2002"
+     },
+     {
+      "round": 2,
+      "pick": 10,
+      "roster_id": 6,
+      "player": "Saquon Barkley",
+      "pos": "RB",
+      "nfl_team_now": "PHI",
+      "birth_year": "1997"
+     },
+     {
+      "round": 2,
+      "pick": 11,
+      "roster_id": 1,
+      "player": "CeeDee Lamb",
+      "pos": "WR",
+      "nfl_team_now": "DAL",
+      "birth_year": "1999"
+     },
+     {
+      "round": 2,
+      "pick": 12,
+      "roster_id": 8,
+      "player": "A.J. Brown",
+      "pos": "WR",
+      "nfl_team_now": "NE",
+      "birth_year": "1997"
+     },
+     {
+      "round": 2,
+      "pick": 13,
+      "roster_id": 4,
+      "player": "Amon-Ra St. Brown",
+      "pos": "WR",
+      "nfl_team_now": "DET",
+      "birth_year": "1999"
+     },
+     {
+      "round": 2,
+      "pick": 14,
+      "roster_id": 7,
+      "player": "Patrick Mahomes",
+      "pos": "QB",
+      "nfl_team_now": "KC",
+      "birth_year": "1995"
+     },
+     {
+      "round": 2,
+      "pick": 15,
+      "roster_id": 5,
+      "player": "Nico Collins",
+      "pos": "WR",
+      "nfl_team_now": "HOU",
+      "birth_year": "1999"
+     },
+     {
+      "round": 2,
+      "pick": 16,
+      "roster_id": 3,
+      "player": "Christian McCaffrey",
+      "pos": "RB",
+      "nfl_team_now": "SF",
+      "birth_year": "1996"
+     },
+     {
+      "round": 7,
+      "pick": 55,
+      "roster_id": 6,
+      "player": "Tyreek Hill",
+      "pos": "WR",
+      "nfl_team_now": null,
+      "birth_year": "1994"
+     },
+     {
+      "round": 10,
+      "pick": 73,
+      "roster_id": 2,
+      "player": "Jauan Jennings",
+      "pos": "WR",
+      "nfl_team_now": null,
+      "birth_year": "1997"
+     }
+    ]
+   }
+  },
+  "trades_all_time": 0,
+  "close_games": {
+   "5": {
+    "wins": 3,
+    "losses": 1
+   },
+   "1": {
+    "wins": 2,
+    "losses": 5
+   },
+   "2": {
+    "wins": 5,
+    "losses": 2
+   },
+   "4": {
+    "wins": 2,
+    "losses": 2
+   },
+   "8": {
+    "wins": 4,
+    "losses": 1
+   },
+   "3": {
+    "wins": 3,
+    "losses": 5
+   },
+   "6": {
+    "wins": 2,
+    "losses": 4
+   },
+   "7": {
+    "wins": 0,
+    "losses": 1
+   }
+  },
+  "repeat_adds": [
+   {
+    "roster_id": 5,
+    "player": "Pittsburgh Steelers D/ST",
+    "times": 3
+   },
+   {
+    "roster_id": 6,
+    "player": "Marcus Mariota",
+    "times": 4
+   },
+   {
+    "roster_id": 5,
+    "player": "Los Angeles Rams D/ST",
+    "times": 3
+   },
+   {
+    "roster_id": 5,
+    "player": "Seattle Seahawks D/ST",
+    "times": 3
+   },
+   {
+    "roster_id": 3,
+    "player": "Darren Waller",
+    "times": 3
+   }
+  ],
+  "late_night_moves_this_season": {
+   "3": 1,
+   "7": 5,
+   "4": 1
+  }
+ },
+ "unrostered_scorers": [
+  {
+   "name": "Andy Dalton",
+   "pos": "QB",
+   "nfl_team": "ATL",
+   "pts": 25.26
+  },
+  {
+   "name": "Khalil Shakir",
+   "pos": "WR",
+   "nfl_team": "BUF",
+   "pts": 25.0
+  },
+  {
+   "name": "Jordan Addison",
+   "pos": "WR",
+   "nfl_team": "MIN",
+   "pts": 23.6
+  },
+  {
+   "name": "Joe Milton",
+   "pos": "QB",
+   "nfl_team": "PHI",
+   "pts": 22.8
+  },
+  {
+   "name": "Pat Bryant",
+   "pos": "WR",
+   "nfl_team": "DEN",
+   "pts": 21.4
+  },
+  {
+   "name": "Audric Estime",
+   "pos": "RB",
+   "nfl_team": "NO",
+   "pts": 21.3
+  },
+  {
+   "name": "Harrison Wallace III",
+   "pos": "WR",
+   "nfl_team": "ARI",
+   "pts": 19.4
+  },
+  {
+   "name": "Elic Ayomanor",
+   "pos": "WR",
+   "nfl_team": "TEN",
+   "pts": 19.0
+  },
+  {
+   "name": "Reggie Virgil",
+   "pos": "WR",
+   "nfl_team": "ARI",
+   "pts": 18.9
+  },
+  {
+   "name": "Jahan Dotson",
+   "pos": "WR",
+   "nfl_team": "ATL",
+   "pts": 18.0
+  }
+ ],
+ "decision_candidates": [
+  {
+   "kind": "lineup_cost",
+   "roster_id": 7,
+   "impact": 39.82,
+   "changed_result": true,
+   "detail": {
+    "optimal_points": 175.88,
+    "actual": 136.06,
+    "opponent": 145.64,
+    "should_have_started": [
+     {
+      "name": "Bryce Young",
+      "pos": "QB",
+      "pts": 30.5
+     },
+     {
+      "name": "Cam Skattebo",
+      "pos": "RB",
+      "pts": 19.2
+     },
+     {
+      "name": "Garrett Wilson",
+      "pos": "WR",
+      "pts": 17.7
+     }
+    ],
+    "should_have_sat": [
+     {
+      "name": "Baker Mayfield",
+      "pos": "QB",
+      "pts": 5.88
+     },
+     {
+      "name": "Stefon Diggs",
+      "pos": "WR",
+      "pts": 12.4
+     },
+     {
+      "name": "Aaron Jones Sr.",
+      "pos": "RB",
+      "pts": 9.3
+     }
+    ]
+   }
+  },
+  {
+   "kind": "lineup_cost",
+   "roster_id": 1,
+   "impact": 39.2,
+   "changed_result": false,
+   "detail": {
+    "optimal_points": 184.84,
+    "actual": 145.64,
+    "opponent": 136.06,
+    "should_have_started": [
+     {
+      "name": "Ashton Jeanty",
+      "pos": "RB",
+      "pts": 22.5
+     },
+     {
+      "name": "Josh Jacobs",
+      "pos": "RB",
+      "pts": 17.5
+     },
+     {
+      "name": "DK Metcalf",
+      "pos": "WR",
+      "pts": 12.7
+     },
+     {
+      "name": "Dalton Kincaid",
+      "pos": "TE",
+      "pts": 1.6
+     }
+    ],
+    "should_have_sat": [
+     {
+      "name": "Saquon Barkley",
+      "pos": "RB",
+      "pts": 7.6
+     },
+     {
+      "name": "Tucker Kraft",
+      "pos": "TE",
+      "pts": 0.0
+     },
+     {
+      "name": "Jalen Coker",
+      "pos": "WR",
+      "pts": 4.8
+     },
+     {
+      "name": "Rashee Rice",
+      "pos": "WR",
+      "pts": 2.7
+     }
+    ]
+   }
+  },
+  {
+   "kind": "lineup_cost",
+   "roster_id": 6,
+   "impact": 26.0,
+   "changed_result": false,
+   "detail": {
+    "optimal_points": 184.54,
+    "actual": 158.54,
+    "opponent": 139.64,
+    "should_have_started": [
+     {
+      "name": "D'Andre Swift",
+      "pos": "RB",
+      "pts": 16.5
+     },
+     {
+      "name": "Jason Myers",
+      "pos": "K",
+      "pts": 15.0
+     },
+     {
+      "name": "George Pickens",
+      "pos": "WR",
+      "pts": 14.0
+     },
+     {
+      "name": "Kansas City Chiefs D/ST",
+      "pos": "DEF",
+      "pts": 6.0
+     }
+    ],
+    "should_have_sat": [
+     {
+      "name": "Jonathan Taylor",
+      "pos": "RB",
+      "pts": 9.6
+     },
+     {
+      "name": "Kyle Monangai",
+      "pos": "RB",
+      "pts": 12.9
+     },
+     {
+      "name": "Drew Stevens",
+      "pos": "K",
+      "pts": 2.0
+     },
+     {
+      "name": "Minnesota Vikings D/ST",
+      "pos": "DEF",
+      "pts": 1.0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "pickup_paid_off",
+   "roster_id": 3,
+   "impact": 21.3,
+   "detail": {
+    "name": "Sean Tucker",
+    "to": 3,
+    "pts": 21.3,
+    "started": true,
+    "time": "Wed 12:10 AM"
+   }
+  },
+  {
+   "kind": "lineup_cost",
+   "roster_id": 8,
+   "impact": 19.04,
+   "changed_result": true,
+   "detail": {
+    "optimal_points": 158.68,
+    "actual": 139.64,
+    "opponent": 158.54,
+    "should_have_started": [
+     {
+      "name": "Sam Darnold",
+      "pos": "QB",
+      "pts": 16.74
+     },
+     {
+      "name": "Mike Evans",
+      "pos": "WR",
+      "pts": 15.6
+     },
+     {
+      "name": "George Kittle",
+      "pos": "TE",
+      "pts": 13.8
+     }
+    ],
+    "should_have_sat": [
+     {
+      "name": "Matthew Stafford",
+      "pos": "QB",
+      "pts": 15.0
+     },
+     {
+      "name": "Mark Andrews",
+      "pos": "TE",
+      "pts": 5.3
+     },
+     {
+      "name": "Rico Dowdle",
+      "pos": "RB",
+      "pts": 6.8
+     }
+    ]
+   }
+  },
+  {
+   "kind": "lineup_cost",
+   "roster_id": 3,
+   "impact": 10.4,
+   "changed_result": false,
+   "detail": {
+    "optimal_points": 143.44,
+    "actual": 133.04,
+    "opponent": 159.0,
+    "should_have_started": [
+     {
+      "name": "Jaylen Waddle",
+      "pos": "WR",
+      "pts": 10.4
+     }
+    ],
+    "should_have_sat": [
+     {
+      "name": "Drake London",
+      "pos": "WR",
+      "pts": 0.0
+     }
+    ]
+   }
+  }
+ ],
+ "analysis": {
+  "teams": {
+   "1": {
+    "all_play": "35-70",
+    "all_play_pct": 0.333,
+    "expected_wins": 5.0,
+    "luck": -1.0,
+    "avg_points": 141.63,
+    "last3_avg": 152.2,
+    "high": 213.66,
+    "low": 95.76,
+    "playoff_odds": 0.0,
+    "top2_odds": 0.0,
+    "projected_final_wins": 4.0,
+    "games_left": 0,
+    "next_week": {
+     "projected": 151.7,
+     "lineup": [
+      {
+       "name": "Josh Allen",
+       "pos": "QB",
+       "proj": 22.77,
+       "slot": "QB"
+      },
+      {
+       "name": "Jordan Love",
+       "pos": "QB",
+       "proj": 19.27,
+       "slot": "QB"
+      },
+      {
+       "name": "Ashton Jeanty",
+       "pos": "RB",
+       "proj": 17.49,
+       "slot": "RB"
+      },
+      {
+       "name": "Josh Jacobs",
+       "pos": "RB",
+       "proj": 15.5,
+       "slot": "RB"
+      },
+      {
+       "name": "Justin Jefferson",
+       "pos": "WR",
+       "proj": 17.82,
+       "slot": "WR"
+      },
+      {
+       "name": "Nico Collins",
+       "pos": "WR",
+       "proj": 13.73,
+       "slot": "WR"
+      },
+      {
+       "name": "Dalton Kincaid",
+       "pos": "TE",
+       "proj": 9.28,
+       "slot": "TE"
+      },
+      {
+       "name": "Tyler Bass",
+       "pos": "K",
+       "proj": 6.84,
+       "slot": "K"
+      },
+      {
+       "name": "Jacksonville Jaguars D/ST",
+       "pos": "DEF",
+       "proj": 6.38,
+       "slot": "DEF"
+      },
+      {
+       "name": "Jalen Coker",
+       "pos": "WR",
+       "proj": 12.34,
+       "slot": "FLEX"
+      },
+      {
+       "name": "Rashee Rice",
+       "pos": "WR",
+       "proj": 10.28,
+       "slot": "FLEX"
+      }
+     ],
+     "bye_players": [],
+     "qbs_available": 3,
+     "qb_slots": 2,
+     "empty_slots": []
+    }
+   },
+   "2": {
+    "all_play": "74-31",
+    "all_play_pct": 0.705,
+    "expected_wins": 10.6,
+    "luck": 1.4,
+    "avg_points": 171.59,
+    "last3_avg": 151.57,
+    "high": 212.54,
+    "low": 117.98,
+    "playoff_odds": 1.0,
+    "top2_odds": 1.0,
+    "projected_final_wins": 12.0,
+    "games_left": 0,
+    "next_week": {
+     "projected": 168.05,
+     "lineup": [
+      {
+       "name": "Fernando Mendoza",
+       "pos": "QB",
+       "proj": 19.21,
+       "slot": "QB"
+      },
+      {
+       "name": "Dak Prescott",
+       "pos": "QB",
+       "proj": 18.81,
+       "slot": "QB"
+      },
+      {
+       "name": "Jahmyr Gibbs",
+       "pos": "RB",
+       "proj": 26.93,
+       "slot": "RB"
+      },
+      {
+       "name": "Javonte Williams",
+       "pos": "RB",
+       "proj": 15.19,
+       "slot": "RB"
+      },
+      {
+       "name": "CeeDee Lamb",
+       "pos": "WR",
+       "proj": 20.13,
+       "slot": "WR"
+      },
+      {
+       "name": "Chris Olave",
+       "pos": "WR",
+       "proj": 14.61,
+       "slot": "WR"
+      },
+      {
+       "name": "Sam LaPorta",
+       "pos": "TE",
+       "proj": 10.7,
+       "slot": "TE"
+      },
+      {
+       "name": "Cairo Santos",
+       "pos": "K",
+       "proj": 6.31,
+       "slot": "K"
+      },
+      {
+       "name": "Seattle Seahawks D/ST",
+       "pos": "DEF",
+       "proj": 8.15,
+       "slot": "DEF"
+      },
+      {
+       "name": "Chase Brown",
+       "pos": "RB",
+       "proj": 14.1,
+       "slot": "FLEX"
+      },
+      {
+       "name": "Luther Burden III",
+       "pos": "WR",
+       "proj": 13.91,
+       "slot": "FLEX"
+      }
+     ],
+     "bye_players": [],
+     "qbs_available": 3,
+     "qb_slots": 2,
+     "empty_slots": []
+    }
+   },
+   "3": {
+    "all_play": "52-53",
+    "all_play_pct": 0.495,
+    "expected_wins": 7.4,
+    "luck": -1.4,
+    "avg_points": 161.62,
+    "last3_avg": 160.69,
+    "high": 205.82,
+    "low": 112.76,
+    "playoff_odds": 1.0,
+    "top2_odds": 0.0,
+    "projected_final_wins": 6.0,
+    "games_left": 0,
+    "next_week": {
+     "projected": 140.65,
+     "lineup": [
+      {
+       "name": "Brock Purdy",
+       "pos": "QB",
+       "proj": 19.52,
+       "slot": "QB"
+      },
+      {
+       "name": "Cam Ward",
+       "pos": "QB",
+       "proj": 18.33,
+       "slot": "QB"
+      },
+      {
+       "name": "Omarion Hampton",
+       "pos": "RB",
+       "proj": 13.28,
+       "slot": "RB"
+      },
+      {
+       "name": "Breece Hall",
+       "pos": "RB",
+       "proj": 12.85,
+       "slot": "RB"
+      },
+      {
+       "name": "Christian Watson",
+       "pos": "WR",
+       "proj": 17.18,
+       "slot": "WR"
+      },
+      {
+       "name": "Zay Flowers",
+       "pos": "WR",
+       "proj": 15.79,
+       "slot": "WR"
+      },
+      {
+       "name": "Harold Fannin Jr.",
+       "pos": "TE",
+       "proj": 11.27,
+       "slot": "TE"
+      },
+      {
+       "name": "Spencer Shrader",
+       "pos": "K",
+       "proj": 7.77,
+       "slot": "K"
+      },
+      {
+       "name": "Denver Broncos D/ST",
+       "pos": "DEF",
+       "proj": 6.45,
+       "slot": "DEF"
+      },
+      {
+       "name": "Jaylen Waddle",
+       "pos": "WR",
+       "proj": 9.84,
+       "slot": "FLEX"
+      },
+      {
+       "name": "Malachi Fields",
+       "pos": "WR",
+       "proj": 8.37,
+       "slot": "FLEX"
+      }
+     ],
+     "bye_players": [],
+     "qbs_available": 2,
+     "qb_slots": 2,
+     "empty_slots": []
+    }
+   },
+   "4": {
+    "all_play": "56-49",
+    "all_play_pct": 0.533,
+    "expected_wins": 8.0,
+    "luck": 0.0,
+    "avg_points": 160.2,
+    "last3_avg": 143.41,
+    "high": 228.58,
+    "low": 108.48,
+    "playoff_odds": 1.0,
+    "top2_odds": 0.0,
+    "projected_final_wins": 8.0,
+    "games_left": 0,
+    "next_week": {
+     "projected": 162.53,
+     "lineup": [
+      {
+       "name": "Jared Goff",
+       "pos": "QB",
+       "proj": 17.75,
+       "slot": "QB"
+      },
+      {
+       "name": "Shedeur Sanders",
+       "pos": "QB",
+       "proj": 16.09,
+       "slot": "QB"
+      },
+      {
+       "name": "Christian McCaffrey",
+       "pos": "RB",
+       "proj": 18.42,
+       "slot": "RB"
+      },
+      {
+       "name": "Jaylen Warren",
+       "pos": "RB",
+       "proj": 14.91,
+       "slot": "RB"
+      },
+      {
+       "name": "Tee Higgins",
+       "pos": "WR",
+       "proj": 16.85,
+       "slot": "WR"
+      },
+      {
+       "name": "Parker Washington",
+       "pos": "WR",
+       "proj": 16.68,
+       "slot": "WR"
+      },
+      {
+       "name": "Brock Bowers",
+       "pos": "TE",
+       "proj": 18.69,
+       "slot": "TE"
+      },
+      {
+       "name": "Jake Bates",
+       "pos": "K",
+       "proj": 7.63,
+       "slot": "K"
+      },
+      {
+       "name": "Baltimore Ravens D/ST",
+       "pos": "DEF",
+       "proj": 7.8,
+       "slot": "DEF"
+      },
+      {
+       "name": "Jameson Williams",
+       "pos": "WR",
+       "proj": 13.88,
+       "slot": "FLEX"
+      },
+      {
+       "name": "Jonah Coleman",
+       "pos": "RB",
+       "proj": 13.83,
+       "slot": "FLEX"
+      }
+     ],
+     "bye_players": [],
+     "qbs_available": 2,
+     "qb_slots": 2,
+     "empty_slots": []
+    }
+   },
+   "5": {
+    "all_play": "77-28",
+    "all_play_pct": 0.733,
+    "expected_wins": 11.0,
+    "luck": 0.0,
+    "avg_points": 171.79,
+    "last3_avg": 180.21,
+    "high": 206.42,
+    "low": 117.94,
+    "playoff_odds": 1.0,
+    "top2_odds": 1.0,
+    "projected_final_wins": 11.0,
+    "games_left": 0,
+    "next_week": {
+     "projected": 166.0,
+     "lineup": [
+      {
+       "name": "Kirk Cousins",
+       "pos": "QB",
+       "proj": 17.78,
+       "slot": "QB"
+      },
+      {
+       "name": "C.J. Stroud",
+       "pos": "QB",
+       "proj": 17.55,
+       "slot": "QB"
+      },
+      {
+       "name": "Chuba Hubbard",
+       "pos": "RB",
+       "proj": 18.07,
+       "slot": "RB"
+      },
+      {
+       "name": "Bijan Robinson",
+       "pos": "RB",
+       "proj": 17.14,
+       "slot": "RB"
+      },
+      {
+       "name": "Matthew Golden",
+       "pos": "WR",
+       "proj": 17.71,
+       "slot": "WR"
+      },
+      {
+       "name": "Tetairoa McMillan",
+       "pos": "WR",
+       "proj": 15.01,
+       "slot": "WR"
+      },
+      {
+       "name": "Trey McBride",
+       "pos": "TE",
+       "proj": 17.26,
+       "slot": "TE"
+      },
+      {
+       "name": "Evan McPherson",
+       "pos": "K",
+       "proj": 8.88,
+       "slot": "K"
+      },
+      {
+       "name": "Chicago Bears D/ST",
+       "pos": "DEF",
+       "proj": 6.84,
+       "slot": "DEF"
+      },
+      {
+       "name": "James Cook III",
+       "pos": "RB",
+       "proj": 16.27,
+       "slot": "FLEX"
+      },
+      {
+       "name": "Travis Etienne Jr.",
+       "pos": "RB",
+       "proj": 13.49,
+       "slot": "FLEX"
+      }
+     ],
+     "bye_players": [],
+     "qbs_available": 3,
+     "qb_slots": 2,
+     "empty_slots": []
+    }
+   },
+   "6": {
+    "all_play": "55-50",
+    "all_play_pct": 0.524,
+    "expected_wins": 7.9,
+    "luck": -0.9,
+    "avg_points": 157.72,
+    "last3_avg": 145.77,
+    "high": 223.42,
+    "low": 105.3,
+    "playoff_odds": 1.0,
+    "top2_odds": 0.0,
+    "projected_final_wins": 7.0,
+    "games_left": 0,
+    "next_week": {
+     "projected": 159.12,
+     "lineup": [
+      {
+       "name": "Patrick Mahomes",
+       "pos": "QB",
+       "proj": 18.09,
+       "slot": "QB"
+      },
+      {
+       "name": "Jayden Daniels",
+       "pos": "QB",
+       "proj": 16.41,
+       "slot": "QB"
+      },
+      {
+       "name": "Tony Pollard",
+       "pos": "RB",
+       "proj": 16.59,
+       "slot": "RB"
+      },
+      {
+       "name": "Jonathan Taylor",
+       "pos": "RB",
+       "proj": 16.48,
+       "slot": "RB"
+      },
+      {
+       "name": "Ja'Marr Chase",
+       "pos": "WR",
+       "proj": 19.66,
+       "slot": "WR"
+      },
+      {
+       "name": "Malik Nabers",
+       "pos": "WR",
+       "proj": 16.15,
+       "slot": "WR"
+      },
+      {
+       "name": "Tyler Warren",
+       "pos": "TE",
+       "proj": 11.99,
+       "slot": "TE"
+      },
+      {
+       "name": "Jason Myers",
+       "pos": "K",
+       "proj": 6.81,
+       "slot": "K"
+      },
+      {
+       "name": "Minnesota Vikings D/ST",
+       "pos": "DEF",
+       "proj": 8.61,
+       "slot": "DEF"
+      },
+      {
+       "name": "George Pickens",
+       "pos": "WR",
+       "proj": 14.83,
+       "slot": "FLEX"
+      },
+      {
+       "name": "D'Andre Swift",
+       "pos": "RB",
+       "proj": 13.5,
+       "slot": "FLEX"
+      }
+     ],
+     "bye_players": [],
+     "qbs_available": 2,
+     "qb_slots": 2,
+     "empty_slots": []
+    }
+   },
+   "7": {
+    "all_play": "35-70",
+    "all_play_pct": 0.333,
+    "expected_wins": 5.0,
+    "luck": -2.0,
+    "avg_points": 139.21,
+    "last3_avg": 139.29,
+    "high": 190.86,
+    "low": 107.26,
+    "playoff_odds": 0.0,
+    "top2_odds": 0.0,
+    "projected_final_wins": 3.0,
+    "games_left": 0,
+    "next_week": {
+     "projected": 157.54,
+     "lineup": [
+      {
+       "name": "Joe Burrow",
+       "pos": "QB",
+       "proj": 23.79,
+       "slot": "QB"
+      },
+      {
+       "name": "Bryce Young",
+       "pos": "QB",
+       "proj": 17.3,
+       "slot": "QB"
+      },
+      {
+       "name": "Kenneth Walker III",
+       "pos": "RB",
+       "proj": 19.27,
+       "slot": "RB"
+      },
+      {
+       "name": "Bhayshul Tuten",
+       "pos": "RB",
+       "proj": 16.2,
+       "slot": "RB"
+      },
+      {
+       "name": "Garrett Wilson",
+       "pos": "WR",
+       "proj": 14.11,
+       "slot": "WR"
+      },
+      {
+       "name": "Rome Odunze",
+       "pos": "WR",
+       "proj": 13.56,
+       "slot": "WR"
+      },
+      {
+       "name": "Isaiah Likely",
+       "pos": "TE",
+       "proj": 14.79,
+       "slot": "TE"
+      },
+      {
+       "name": "Jake Elliott",
+       "pos": "K",
+       "proj": 4.94,
+       "slot": "K"
+      },
+      {
+       "name": "Houston Texans D/ST",
+       "pos": "DEF",
+       "proj": 8.54,
+       "slot": "DEF"
+      },
+      {
+       "name": "Blake Corum",
+       "pos": "RB",
+       "proj": 13.66,
+       "slot": "FLEX"
+      },
+      {
+       "name": "Stefon Diggs",
+       "pos": "WR",
+       "proj": 11.38,
+       "slot": "FLEX"
+      }
+     ],
+     "bye_players": [],
+     "qbs_available": 3,
+     "qb_slots": 2,
+     "empty_slots": []
+    }
+   },
+   "8": {
+    "all_play": "36-69",
+    "all_play_pct": 0.343,
+    "expected_wins": 5.1,
+    "luck": 2.9,
+    "avg_points": 135.94,
+    "last3_avg": 109.02,
+    "high": 190.74,
+    "low": 48.1,
+    "playoff_odds": 1.0,
+    "top2_odds": 0.0,
+    "projected_final_wins": 8.0,
+    "games_left": 0,
+    "next_week": {
+     "projected": 147.47,
+     "lineup": [
+      {
+       "name": "Justin Herbert",
+       "pos": "QB",
+       "proj": 18.09,
+       "slot": "QB"
+      },
+      {
+       "name": "Sam Darnold",
+       "pos": "QB",
+       "proj": 14.4,
+       "slot": "QB"
+      },
+      {
+       "name": "Derrick Henry",
+       "pos": "RB",
+       "proj": 15.7,
+       "slot": "RB"
+      },
+      {
+       "name": "Rhamondre Stevenson",
+       "pos": "RB",
+       "proj": 15.38,
+       "slot": "RB"
+      },
+      {
+       "name": "Jaxon Smith-Njigba",
+       "pos": "WR",
+       "proj": 22.83,
+       "slot": "WR"
+      },
+      {
+       "name": "DeVonta Smith",
+       "pos": "WR",
+       "proj": 13.53,
+       "slot": "WR"
+      },
+      {
+       "name": "George Kittle",
+       "pos": "TE",
+       "proj": 13.38,
+       "slot": "TE"
+      },
+      {
+       "name": "Cam Little",
+       "pos": "K",
+       "proj": 8.07,
+       "slot": "K"
+      },
+      {
+       "name": "Cincinnati Bengals D/ST",
+       "pos": "DEF",
+       "proj": 6.98,
+       "slot": "DEF"
+      },
+      {
+       "name": "Rico Dowdle",
+       "pos": "RB",
+       "proj": 10.19,
+       "slot": "FLEX"
+      },
+      {
+       "name": "Kyren Williams",
+       "pos": "RB",
+       "proj": 8.92,
+       "slot": "FLEX"
+      }
+     ],
+     "bye_players": [],
+     "qbs_available": 3,
+     "qb_slots": 2,
+     "empty_slots": []
+    }
+   }
+  },
+  "next_week": [],
+  "next_week_number": 16,
+  "usage_rising": [
+   {
+    "player_id": "12472",
+    "name": "Raheim Sanders",
+    "pos": "RB",
+    "nfl_team": "CLE",
+    "roster_id": 2,
+    "games": 9,
+    "opps_last2": 18.5,
+    "opps_before": 3.6,
+    "opps_change": 14.9,
+    "snap_last2": 0.48,
+    "snap_before": 0.24,
+    "target_share_last2": 0.05,
+    "rz_opps_season": 7.0,
+    "ppg": 6.54,
+    "ppg_last2": 17.45,
+    "td_share_of_points": 0.31,
+    "proj_next": 5.94
+   },
+   {
+    "player_id": "9506",
+    "name": "Sean Tucker",
+    "pos": "RB",
+    "nfl_team": "TB",
+    "roster_id": 3,
+    "games": 12,
+    "opps_last2": 13.5,
+    "opps_before": 1.6,
+    "opps_change": 11.9,
+    "snap_last2": 0.34,
+    "snap_before": 0.04,
+    "target_share_last2": 0.03,
+    "rz_opps_season": 9.0,
+    "ppg": 3.8,
+    "ppg_last2": 11.85,
+    "td_share_of_points": 0.53,
+    "proj_next": 7.5
+   },
+   {
+    "player_id": "8132",
+    "name": "Tyler Allgeier",
+    "pos": "RB",
+    "nfl_team": "ARI",
+    "roster_id": null,
+    "games": 14,
+    "opps_last2": 23.0,
+    "opps_before": 12.4,
+    "opps_change": 10.6,
+    "snap_last2": 0.71,
+    "snap_before": 0.58,
+    "target_share_last2": 0.05,
+    "rz_opps_season": 29.0,
+    "ppg": 9.94,
+    "ppg_last2": 14.1,
+    "td_share_of_points": 0.22,
+    "proj_next": 8.59
+   },
+   {
+    "player_id": "7611",
+    "name": "Rhamondre Stevenson",
+    "pos": "RB",
+    "nfl_team": "NE",
+    "roster_id": 8,
+    "games": 14,
+    "opps_last2": 24.0,
+    "opps_before": 15.4,
+    "opps_change": 8.6,
+    "snap_last2": 0.77,
+    "snap_before": 0.65,
+    "target_share_last2": 0.18,
+    "rz_opps_season": 27.0,
+    "ppg": 14.05,
+    "ppg_last2": 11.95,
+    "td_share_of_points": 0.24,
+    "proj_next": 15.38
+   },
+   {
+    "player_id": "11576",
+    "name": "Braelon Allen",
+    "pos": "RB",
+    "nfl_team": "NYJ",
+    "roster_id": 1,
+    "games": 14,
+    "opps_last2": 23.0,
+    "opps_before": 15.4,
+    "opps_change": 7.6,
+    "snap_last2": 0.58,
+    "snap_before": 0.63,
+    "target_share_last2": 0.1,
+    "rz_opps_season": 34.0,
+    "ppg": 11.24,
+    "ppg_last2": 14.45,
+    "td_share_of_points": 0.15,
+    "proj_next": 9.76
+   },
+   {
+    "player_id": "13670",
+    "name": "Harrison Wallace III",
+    "pos": "WR",
+    "nfl_team": "ARI",
+    "roster_id": null,
+    "games": 6,
+    "opps_last2": 10.0,
+    "opps_before": 3.2,
+    "opps_change": 6.8,
+    "snap_last2": 0.76,
+    "snap_before": 0.3,
+    "target_share_last2": 0.34,
+    "rz_opps_season": 1.0,
+    "ppg": 9.72,
+    "ppg_last2": 20.4,
+    "td_share_of_points": 0.1,
+    "proj_next": 11.74
+   },
+   {
+    "player_id": "7594",
+    "name": "Chuba Hubbard",
+    "pos": "RB",
+    "nfl_team": "CAR",
+    "roster_id": 5,
+    "games": 14,
+    "opps_last2": 28.5,
+    "opps_before": 22.6,
+    "opps_change": 5.9,
+    "snap_last2": 0.74,
+    "snap_before": 0.82,
+    "target_share_last2": 0.12,
+    "rz_opps_season": 66.0,
+    "ppg": 23.54,
+    "ppg_last2": 32.75,
+    "td_share_of_points": 0.35,
+    "proj_next": 18.07
+   },
+   {
+    "player_id": "11584",
+    "name": "Bucky Irving",
+    "pos": "RB",
+    "nfl_team": "TB",
+    "roster_id": 3,
+    "games": 13,
+    "opps_last2": 27.0,
+    "opps_before": 21.3,
+    "opps_change": 5.7,
+    "snap_last2": 0.77,
+    "snap_before": 0.64,
+    "target_share_last2": 0.11,
+    "rz_opps_season": 61.0,
+    "ppg": 18.34,
+    "ppg_last2": 15.3,
+    "td_share_of_points": 0.3,
+    "proj_next": 16.26
+   },
+   {
+    "player_id": "13297",
+    "name": "Reggie Virgil",
+    "pos": "WR",
+    "nfl_team": "ARI",
+    "roster_id": null,
+    "games": 10,
+    "opps_last2": 7.0,
+    "opps_before": 1.4,
+    "opps_change": 5.6,
+    "snap_last2": 0.7,
+    "snap_before": 0.2,
+    "target_share_last2": 0.22,
+    "rz_opps_season": 4.0,
+    "ppg": 5.27,
+    "ppg_last2": 22.15,
+    "td_share_of_points": 0.34,
+    "proj_next": 9.05
+   },
+   {
+    "player_id": "11586",
+    "name": "Blake Corum",
+    "pos": "RB",
+    "nfl_team": "LAR",
+    "roster_id": 7,
+    "games": 14,
+    "opps_last2": 20.5,
+    "opps_before": 15.0,
+    "opps_change": 5.5,
+    "snap_last2": 0.56,
+    "snap_before": 0.41,
+    "target_share_last2": 0.05,
+    "rz_opps_season": 34.0,
+    "ppg": 13.75,
+    "ppg_last2": 17.75,
+    "td_share_of_points": 0.25,
+    "proj_next": 13.66
+   }
+  ],
+  "usage_falling": [
+   {
+    "player_id": "8150",
+    "name": "Kyren Williams",
+    "pos": "RB",
+    "nfl_team": "LAR",
+    "roster_id": 8,
+    "games": 14,
+    "opps_last2": 8.0,
+    "opps_before": 17.8,
+    "opps_change": -9.8,
+    "snap_last2": 0.56,
+    "snap_before": 0.63,
+    "target_share_last2": 0.07,
+    "rz_opps_season": 39.0,
+    "ppg": 14.34,
+    "ppg_last2": 8.7,
+    "td_share_of_points": 0.27,
+    "proj_next": 8.92
+   },
+   {
+    "player_id": "13337",
+    "name": "Emmett Johnson",
+    "pos": "RB",
+    "nfl_team": "KC",
+    "roster_id": 3,
+    "games": 14,
+    "opps_last2": 3.0,
+    "opps_before": 10.2,
+    "opps_change": -7.2,
+    "snap_last2": 0.19,
+    "snap_before": 0.43,
+    "target_share_last2": 0.02,
+    "rz_opps_season": 15.0,
+    "ppg": 10.58,
+    "ppg_last2": 1.15,
+    "td_share_of_points": 0.24,
+    "proj_next": 6.19
+   },
+   {
+    "player_id": "6790",
+    "name": "D'Andre Swift",
+    "pos": "RB",
+    "nfl_team": "CHI",
+    "roster_id": 6,
+    "games": 13,
+    "opps_last2": 13.0,
+    "opps_before": 19.7,
+    "opps_change": -6.7,
+    "snap_last2": 0.54,
+    "snap_before": 0.61,
+    "target_share_last2": 0.08,
+    "rz_opps_season": 44.0,
+    "ppg": 16.53,
+    "ppg_last2": 10.0,
+    "td_share_of_points": 0.36,
+    "proj_next": 13.5
+   },
+   {
+    "player_id": "6786",
+    "name": "CeeDee Lamb",
+    "pos": "WR",
+    "nfl_team": "DAL",
+    "roster_id": 2,
+    "games": 14,
+    "opps_last2": 6.5,
+    "opps_before": 12.1,
+    "opps_change": -5.6,
+    "snap_last2": 0.85,
+    "snap_before": 0.82,
+    "target_share_last2": 0.25,
+    "rz_opps_season": 24.0,
+    "ppg": 21.26,
+    "ppg_last2": 12.5,
+    "td_share_of_points": 0.2,
+    "proj_next": 20.13
+   },
+   {
+    "player_id": "3198",
+    "name": "Derrick Henry",
+    "pos": "RB",
+    "nfl_team": "BAL",
+    "roster_id": 8,
+    "games": 14,
+    "opps_last2": 15.0,
+    "opps_before": 20.4,
+    "opps_change": -5.4,
+    "snap_last2": 0.55,
+    "snap_before": 0.55,
+    "target_share_last2": 0.07,
+    "rz_opps_season": 57.0,
+    "ppg": 15.14,
+    "ppg_last2": 11.0,
+    "td_share_of_points": 0.4,
+    "proj_next": 15.7
+   },
+   {
+    "player_id": "7525",
+    "name": "DeVonta Smith",
+    "pos": "WR",
+    "nfl_team": "PHI",
+    "roster_id": 8,
+    "games": 9,
+    "opps_last2": 5.5,
+    "opps_before": 10.7,
+    "opps_change": -5.2,
+    "snap_last2": 0.86,
+    "snap_before": 0.84,
+    "target_share_last2": 0.21,
+    "rz_opps_season": 5.0,
+    "ppg": 17.44,
+    "ppg_last2": 9.95,
+    "td_share_of_points": 0.23,
+    "proj_next": 13.53
+   },
+   {
+    "player_id": "9509",
+    "name": "Bijan Robinson",
+    "pos": "RB",
+    "nfl_team": "ATL",
+    "roster_id": 5,
+    "games": 14,
+    "opps_last2": 19.0,
+    "opps_before": 23.8,
+    "opps_change": -4.8,
+    "snap_last2": 0.64,
+    "snap_before": 0.75,
+    "target_share_last2": 0.09,
+    "rz_opps_season": 48.0,
+    "ppg": 18.94,
+    "ppg_last2": 12.95,
+    "td_share_of_points": 0.2,
+    "proj_next": 17.14
+   },
+   {
+    "player_id": "8138",
+    "name": "James Cook III",
+    "pos": "RB",
+    "nfl_team": "BUF",
+    "roster_id": 5,
+    "games": 14,
+    "opps_last2": 18.5,
+    "opps_before": 23.3,
+    "opps_change": -4.8,
+    "snap_last2": 0.62,
+    "snap_before": 0.63,
+    "target_share_last2": 0.05,
+    "rz_opps_season": 60.0,
+    "ppg": 18.52,
+    "ppg_last2": 19.1,
+    "td_share_of_points": 0.32,
+    "proj_next": 16.27
+   },
+   {
+    "player_id": "12517",
+    "name": "Colston Loveland",
+    "pos": "TE",
+    "nfl_team": "CHI",
+    "roster_id": 7,
+    "games": 11,
+    "opps_last2": 2.0,
+    "opps_before": 6.3,
+    "opps_change": -4.3,
+    "snap_last2": 0.51,
+    "snap_before": 0.86,
+    "target_share_last2": 0.08,
+    "rz_opps_season": 11.0,
+    "ppg": 8.61,
+    "ppg_last2": 5.7,
+    "td_share_of_points": 0.19,
+    "proj_next": 10.96
+   },
+   {
+    "player_id": "7588",
+    "name": "Javonte Williams",
+    "pos": "RB",
+    "nfl_team": "DAL",
+    "roster_id": 2,
+    "games": 14,
+    "opps_last2": 17.0,
+    "opps_before": 21.1,
+    "opps_change": -4.1,
+    "snap_last2": 0.76,
+    "snap_before": 0.74,
+    "target_share_last2": 0.1,
+    "rz_opps_season": 64.0,
+    "ppg": 17.29,
+    "ppg_last2": 8.7,
+    "td_share_of_points": 0.37,
+    "proj_next": 15.19
+   }
+  ],
+  "td_dependent": [
+   {
+    "player_id": "3198",
+    "name": "Derrick Henry",
+    "pos": "RB",
+    "nfl_team": "BAL",
+    "roster_id": 8,
+    "games": 14,
+    "opps_last2": 15.0,
+    "opps_before": 20.4,
+    "opps_change": -5.4,
+    "snap_last2": 0.55,
+    "snap_before": 0.55,
+    "target_share_last2": 0.07,
+    "rz_opps_season": 57.0,
+    "ppg": 15.14,
+    "ppg_last2": 11.0,
+    "td_share_of_points": 0.4,
+    "proj_next": 15.7
+   }
+  ],
+  "waiver_targets": [
+   {
+    "player_id": "11562",
+    "name": "Spencer Rattler",
+    "pos": "QB",
+    "nfl_team": "NO",
+    "proj_next": 17.73,
+    "season_points": 61.78,
+    "last_week": 14.84,
+    "opps_change": null,
+    "snap_last2": null
+   },
+   {
+    "player_id": "9229",
+    "name": "Anthony Richardson Sr.",
+    "pos": "QB",
+    "nfl_team": "IND",
+    "proj_next": 17.52,
+    "season_points": 62.24,
+    "last_week": 16.4,
+    "opps_change": null,
+    "snap_last2": null
+   },
+   {
+    "player_id": "8161",
+    "name": "Malik Willis",
+    "pos": "QB",
+    "nfl_team": "MIA",
+    "proj_next": 16.65,
+    "season_points": 123.24,
+    "last_week": 12.2,
+    "opps_change": null,
+    "snap_last2": null
+   },
+   {
+    "player_id": "11565",
+    "name": "J.J. McCarthy",
+    "pos": "QB",
+    "nfl_team": "NYG",
+    "proj_next": 16.64,
+    "season_points": 118.62,
+    "last_week": 8.52,
+    "opps_change": null,
+    "snap_last2": null
+   },
+   {
+    "player_id": "11292",
+    "name": "Tommy DeVito",
+    "pos": "QB",
+    "nfl_team": "NE",
+    "proj_next": 15.05,
+    "season_points": 69.02,
+    "last_week": 16.4,
+    "opps_change": null,
+    "snap_last2": null
+   },
+   {
+    "player_id": "13272",
+    "name": "Carson Beck",
+    "pos": "QB",
+    "nfl_team": "ARI",
+    "proj_next": 13.78,
+    "season_points": 15.96,
+    "last_week": 13.54,
+    "opps_change": null,
+    "snap_last2": null
+   },
+   {
+    "player_id": "829",
+    "name": "Andy Dalton",
+    "pos": "QB",
+    "nfl_team": "ATL",
+    "proj_next": 12.24,
+    "season_points": 54.68,
+    "last_week": 25.26,
+    "opps_change": null,
+    "snap_last2": null
+   },
+   {
+    "player_id": "12511",
+    "name": "Will Howard",
+    "pos": "QB",
+    "nfl_team": "PIT",
+    "proj_next": 12.21,
+    "season_points": 0.0,
+    "last_week": 0.0,
+    "opps_change": null,
+    "snap_last2": null
+   },
+   {
+    "player_id": "3257",
+    "name": "Jacoby Brissett",
+    "pos": "QB",
+    "nfl_team": "BAL",
+    "proj_next": 12.16,
+    "season_points": 189.0,
+    "last_week": 6.34,
+    "opps_change": null,
+    "snap_last2": null
+   },
+   {
+    "player_id": "11635",
+    "name": "Ladd McConkey",
+    "pos": "WR",
+    "nfl_team": "LAC",
+    "proj_next": 14.43,
+    "season_points": 117.6,
+    "last_week": 4.3,
+    "opps_change": 0.3,
+    "snap_last2": 0.82
+   },
+   {
+    "player_id": "12492",
+    "name": "Pat Bryant",
+    "pos": "WR",
+    "nfl_team": "DEN",
+    "proj_next": 13.72,
+    "season_points": 132.7,
+    "last_week": 21.4,
+    "opps_change": 2.9,
+    "snap_last2": 0.74
+   },
+   {
+    "player_id": "9230",
+    "name": "Tanner McKee",
+    "pos": "QB",
+    "nfl_team": "PHI",
+    "proj_next": 9.96,
+    "season_points": 35.76,
+    "last_week": 1.76,
+    "opps_change": null,
+    "snap_last2": null
+   }
+  ],
+  "qbs_rostered": {
+   "1": 3,
+   "2": 3,
+   "3": 2,
+   "4": 3,
+   "5": 3,
+   "6": 2,
+   "7": 4,
+   "8": 4
+  },
+  "model_notes": {
+   "score_sd": 31.0,
+   "sims": 10000,
+   "method": "Each remaining game simulated with team scores drawn from a normal distribution: mean = 60% season average + 40% next-week projection; tiebreak = points for."
+  }
+ },
+ "bench_report": [
+  {
+   "roster_id": 7,
+   "points_left": 39.82,
+   "optimal_points": 175.88,
+   "actual": 136.06,
+   "opponent": 145.64,
+   "lost": true,
+   "cost_the_game": true,
+   "margin": 9.58,
+   "swaps": [
+    {
+     "start": {
+      "name": "Bryce Young",
+      "pos": "QB",
+      "pts": 30.5
+     },
+     "instead_of": {
+      "name": "Baker Mayfield",
+      "pos": "QB",
+      "pts": 5.88
+     },
+     "gain": 24.62
+    },
+    {
+     "start": {
+      "name": "Cam Skattebo",
+      "pos": "RB",
+      "pts": 19.2
+     },
+     "instead_of": {
+      "name": "Aaron Jones Sr.",
+      "pos": "RB",
+      "pts": 9.3
+     },
+     "gain": 9.9
+    },
+    {
+     "start": {
+      "name": "Garrett Wilson",
+      "pos": "WR",
+      "pts": 17.7
+     },
+     "instead_of": {
+      "name": "Stefon Diggs",
+      "pos": "WR",
+      "pts": 12.4
+     },
+     "gain": 5.3
+    }
+   ]
+  },
+  {
+   "roster_id": 8,
+   "points_left": 19.04,
+   "optimal_points": 158.68,
+   "actual": 139.64,
+   "opponent": 158.54,
+   "lost": true,
+   "cost_the_game": true,
+   "margin": 18.9,
+   "swaps": [
+    {
+     "start": {
+      "name": "Mike Evans",
+      "pos": "WR",
+      "pts": 15.6
+     },
+     "instead_of": {
+      "name": "Rico Dowdle",
+      "pos": "RB",
+      "pts": 6.8
+     },
+     "gain": 8.8
+    },
+    {
+     "start": {
+      "name": "George Kittle",
+      "pos": "TE",
+      "pts": 13.8
+     },
+     "instead_of": {
+      "name": "Mark Andrews",
+      "pos": "TE",
+      "pts": 5.3
+     },
+     "gain": 8.5
+    },
+    {
+     "start": {
+      "name": "Sam Darnold",
+      "pos": "QB",
+      "pts": 16.74
+     },
+     "instead_of": {
+      "name": "Matthew Stafford",
+      "pos": "QB",
+      "pts": 15.0
+     },
+     "gain": 1.74
+    }
+   ]
+  },
+  {
+   "roster_id": 1,
+   "points_left": 39.2,
+   "optimal_points": 184.84,
+   "actual": 145.64,
+   "opponent": 136.06,
+   "lost": false,
+   "cost_the_game": false,
+   "margin": 9.58,
+   "swaps": [
+    {
+     "start": {
+      "name": "Ashton Jeanty",
+      "pos": "RB",
+      "pts": 22.5
+     },
+     "instead_of": {
+      "name": "Saquon Barkley",
+      "pos": "RB",
+      "pts": 7.6
+     },
+     "gain": 14.9
+    },
+    {
+     "start": {
+      "name": "Josh Jacobs",
+      "pos": "RB",
+      "pts": 17.5
+     },
+     "instead_of": {
+      "name": "Jalen Coker",
+      "pos": "WR",
+      "pts": 4.8
+     },
+     "gain": 12.7
+    },
+    {
+     "start": {
+      "name": "DK Metcalf",
+      "pos": "WR",
+      "pts": 12.7
+     },
+     "instead_of": {
+      "name": "Rashee Rice",
+      "pos": "WR",
+      "pts": 2.7
+     },
+     "gain": 10.0
+    },
+    {
+     "start": {
+      "name": "Dalton Kincaid",
+      "pos": "TE",
+      "pts": 1.6
+     },
+     "instead_of": {
+      "name": "Tucker Kraft",
+      "pos": "TE",
+      "pts": 0.0
+     },
+     "gain": 1.6
+    }
+   ]
+  },
+  {
+   "roster_id": 6,
+   "points_left": 26.0,
+   "optimal_points": 184.54,
+   "actual": 158.54,
+   "opponent": 139.64,
+   "lost": false,
+   "cost_the_game": false,
+   "margin": 18.9,
+   "swaps": [
+    {
+     "start": {
+      "name": "Jason Myers",
+      "pos": "K",
+      "pts": 15.0
+     },
+     "instead_of": {
+      "name": "Drew Stevens",
+      "pos": "K",
+      "pts": 2.0
+     },
+     "gain": 13.0
+    },
+    {
+     "start": {
+      "name": "D'Andre Swift",
+      "pos": "RB",
+      "pts": 16.5
+     },
+     "instead_of": {
+      "name": "Jonathan Taylor",
+      "pos": "RB",
+      "pts": 9.6
+     },
+     "gain": 6.9
+    },
+    {
+     "start": {
+      "name": "Kansas City Chiefs D/ST",
+      "pos": "DEF",
+      "pts": 6.0
+     },
+     "instead_of": {
+      "name": "Minnesota Vikings D/ST",
+      "pos": "DEF",
+      "pts": 1.0
+     },
+     "gain": 5.0
+    },
+    {
+     "start": {
+      "name": "George Pickens",
+      "pos": "WR",
+      "pts": 14.0
+     },
+     "instead_of": {
+      "name": "Kyle Monangai",
+      "pos": "RB",
+      "pts": 12.9
+     },
+     "gain": 1.1
+    }
+   ]
+  },
+  {
+   "roster_id": 3,
+   "points_left": 10.4,
+   "optimal_points": 143.44,
+   "actual": 133.04,
+   "opponent": 159.0,
+   "lost": true,
+   "cost_the_game": false,
+   "margin": 25.96,
+   "swaps": [
+    {
+     "start": {
+      "name": "Jaylen Waddle",
+      "pos": "WR",
+      "pts": 10.4
+     },
+     "instead_of": {
+      "name": "Drake London",
+      "pos": "WR",
+      "pts": 0.0
+     },
+     "gain": 10.4
+    }
+   ]
+  },
+  {
+   "roster_id": 4,
+   "points_left": 4.6,
+   "optimal_points": 163.6,
+   "actual": 159.0,
+   "opponent": 133.04,
+   "lost": false,
+   "cost_the_game": false,
+   "margin": 25.96,
+   "swaps": [
+    {
+     "start": {
+      "name": "Tre Tucker",
+      "pos": "WR",
+      "pts": 9.5
+     },
+     "instead_of": {
+      "name": "Jaylen Warren",
+      "pos": "RB",
+      "pts": 4.9
+     },
+     "gain": 4.6
+    }
+   ]
+  }
+ ],
+ "busted_lineups": [
+  {
+   "roster_id": 1,
+   "starters": [
+    {
+     "name": "Tucker Kraft",
+     "pos": "TE",
+     "reason": "did not play",
+     "injury_status_now": "IR",
+     "best_replacement": {
+      "name": "Dalton Kincaid",
+      "pos": "TE",
+      "pts": 1.6
+     },
+     "points_lost": 1.6
+    }
+   ],
+   "points_lost": 1.6,
+   "won_anyway": true,
+   "cost_the_game": false
+  }
+ ]
+}
