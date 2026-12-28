@@ -1,112 +1,92 @@
 {
   "lead": {
-    "kicker": "After the Late Games",
-    "headline": "deebo claws back; Malik Nabers holds the semifinal",
-    "dek": "deeboliciouskins went from 104.04 to 138.66 in one afternoon. Bad things man bad things is finished at 160.4, and the whole semifinal now waits on one receiver on Monday night.",
-    "matchup_key": "w16-m2",
-    "by_roster_id": 6,
-    "roster_ids": [
-      6,
-      5
-    ],
-    "pull": "Bad things is done scoring. deebo isn’t. That’s the whole semifinal now.",
+    "kicker": "After Sunday Night",
+    "headline": "Poochinski’s Sunday-night stack flips the semifinal",
+    "dek": "Poochinski trailed Cherry Blossom by 9.8 at dinner. Four players and one night later it leads 85.48 to 64.34, and the whole thing goes to Monday with six players left between them.",
+    "matchup_key": "w16-m1",
+    "by_roster_id": 2,
+    "roster_ids": [2, 4],
+    "pull": "Four players, one night, 46.98 points. Cherry Blossom got 16.04.",
     "body": [
-      "At lunch this franchise was a footnote. deeboliciouskins trailed Bad things man bad things 154.7 to 104.04, and Sleeper gave Bad things a 78.2% shot. I’ve covered this team all season, and I wrote it off too. Then the afternoon happened. deebo now sits at 138.66, and Bad things is stuck on 160.4 with nobody left to play.",
-      "Tony Pollard did the heavy lifting: 20.5 on an 18.42 projection, after sitting on 0.6 at the early-window break. Patrick Mahomes turned 0.12 into 14.84. Add D’Andre Swift’s 22.0 from the early slate and Ja’Marr Chase’s 14.0, and you have a lineup that refused to take the eviction notice. Elic Ayomanor, Bad things’ last man standing, finished at 7.2 on a 13.04 projection. The drive-through closed early.",
-      "Now the math is simple, which is a different thing from easy. deebo trails by 21.74. Malik Nabers, its receiver, plays Monday night with a 16.42 projection. Sleeper’s live projection lands at 160.4 to 155.08, and Bad things’ win probability has slid to 70.5%. Nabers needs a game well above his number. Not a miracle. A really good Monday.",
-      "And yes, the bench is going to come up. Tyler Warren scored 21.3 for deebo and never left the bench, while T.J. Hockenson started and scored 9.4. The Kansas City Chiefs D/ST put up 14.0 on the bench while the Minnesota Vikings D/ST started and scored 7.0. Those are the calls that turn a Monday-night chase into a Monday-night lead. For now they’re just a reason to hope Nabers makes them irrelevant.",
-      "No busted lineups anywhere through the late games: every starter who was supposed to play, played. Pick: Bad things, still. But 160.4 is a number on a scoreboard, not a lock, and for the first time today deebo has a real path to the final."
+      "I said this franchise didn’t need to lead at halftime. It didn’t. Poochinski went into Sunday night down 48.3 to 38.5 to Cherry Blossom, sent four players into one game, and came out ahead 85.48 to 64.34. That’s a 30.94-point swing in a single window, and Sleeper now has Poochinski at 71%, up from 58.7% after the late games.",
+      "The stack did exactly what stacks are supposed to do. Dak Prescott led it with 21.88 on a 20.65 projection. Brandon Aubrey, the Wednesday waiver kicker, added 8.0. CeeDee Lamb (11.2) and Javonte Williams (5.9) came in under their numbers, and it didn’t matter: the four of them combined for 46.98. Cherry Blossom’s answer in the same game was Trevor Lawrence’s 14.64 and Parker Washington’s 1.4, on a 16.55 projection. Washington’s 1.4 is the number of the night.",
+      "Now the Monday math. Cherry Blossom trails by 21.14 and has four players left: Jared Goff (18.29 projected), Jameson Williams (14.12), Jake Bates (7.75) and the Detroit Lions D/ST (6.75). That’s 46.91 projected points. Poochinski has two: Jahmyr Gibbs (27.33) and Sam LaPorta (10.77), 38.1 projected. Cherry Blossom needs its four to outscore Poochinski’s two by 21.14 or more. The projections say they win the night by 8.81, which is nowhere near enough. Live projection: 123.58 to 111.25, Poochinski.",
+      "Here’s what makes Monday fun. All six of those players play in the same game, on the same sideline. Cherry Blossom is rooting for Goff to Williams, and for every Gibbs carry to go nowhere. Poochinski is rooting for Gibbs touchdowns. A LaPorta score helps both teams, which I suppose is the only peace this semifinal will ever see. Cherry Blossom’s defense also gets the other team’s offense, and that offense includes deeboliciouskins’ last hope, Malik Nabers. Monday night has a lot of jobs.",
+      "No busted lineups anywhere through Sunday night: every starter who was supposed to play, played. Pick: Poochinski. The 12-2 top seed got its lead the hard way, and Cherry Blossom now needs Monday to be its best night of the season."
     ]
   },
   "quick_hits": [
     {
       "kicker": "Semifinal",
-      "headline": "Poochinski becomes the favorite without playing",
-      "roster_ids": [
-        2,
-        4
-      ],
-      "body": "Cherry Blossom leads Poochinski 48.3 to 38.5, yet Sleeper has flipped this one to 58.7% Poochinski, up from 54% Cherry Blossom at the early break. The reason is what’s left: Poochinski has 101.85 projected points still to play, Cherry Blossom 84.77. Each team has six players left, and every one of them goes Sunday night or Monday night."
+      "headline": "deebo needs 21.74 from Malik Nabers",
+      "roster_ids": [6, 5],
+      "body": "Nothing moved in this one tonight, because nobody had a Sunday night player. Bad things man bad things is finished at 160.4; deeboliciouskins sits at 138.66 with one man left. Nabers is projected for 16.35, so he needs a big night, not just a good one. Sleeper: 70.8% Bad things."
     },
     {
-      "kicker": "Sunday Night",
-      "headline": "Poochinski’s Dallas stack is on deck",
-      "roster_ids": [
-        2,
-        4,
-        8
-      ],
-      "body": "Tonight Poochinski sends four players into one game: Dak Prescott, CeeDee Lamb, Javonte Williams and Brandon Aubrey. Cherry Blossom answers in the same game with Trevor Lawrence and Parker Washington, and AB81’s kicker Cam Little is the last player that franchise has. Then Monday’s Detroit game settles the rest: Jahmyr Gibbs and Sam LaPorta for Poochinski against Jared Goff, Jameson Williams, Jake Bates and the Detroit Lions D/ST for Cherry Blossom."
-    },
-    {
-      "kicker": "Cherry Blossom",
-      "headline": "Brock Bowers carried the afternoon",
-      "roster_ids": [
-        4
-      ],
-      "body": "Bowers finished with 19.0 on an 18.42 projection, the best score either semifinalist has so far. Christian McCaffrey ended at 9.7 on a 19.46 projection. Meanwhile Travis Kelce scored 12.0 on the bench, next to Shedeur Sanders’ 14.68 and the Baltimore Ravens D/ST’s 10.0. Cherry Blossom needs Goff, Lawrence and the Detroit Lions D/ST to make that bench irrelevant."
+      "kicker": "deeboliciouskins",
+      "headline": "George Pickens scored 31.3 on the bench",
+      "roster_ids": [6],
+      "body": "This is the one. Pickens put up 31.3 tonight on deebo’s bench, on a 15.15 projection, while DJ Moore started at flex and scored 14.0 on a 14.13 projection. Add Tyler Warren’s 21.3 on the bench (T.J. Hockenson started, 9.4) and the Kansas City Chiefs D/ST’s 14.0 (the Minnesota Vikings D/ST started, 7.0), and those three calls add up to more than the 21.74 deebo now needs from Nabers. If Nabers gets there, nobody remembers. If he doesn’t, this is the story."
     },
     {
       "kicker": "Fifth Place",
-      "headline": "Maye’s QBs stalled, and St. Brown is the answer",
-      "roster_ids": [
-        3,
-        8
-      ],
-      "body": "Maye I touch your TDs? entered the late window at 91.2% and leaves it at 65.6%. Brock Purdy finished with 4.64 and Cam Ward with 9.5, so Maye trails AB81 105.56 to 100.7. Sean Tucker’s 21.9 kept it close. Maye has Amon-Ra St. Brown on Monday; AB81 has Cam Little tonight. Live projection: 119.01 to 113.71, Maye."
+      "headline": "Cam Little kicks AB81 into the lead",
+      "roster_ids": [8, 3],
+      "body": "AB81’s last player was a kicker, and the kicker delivered: Cam Little scored 18.0 on an 8.23 projection, taking AB81 from 105.56 to 123.56. AB81 is done. Maye I touch your TDs? trails by 22.86 at 100.7 and has Amon-Ra St. Brown left, projected for 18.3. Sleeper flipped it from 65.6% Maye to 66.1% AB81."
+    },
+    {
+      "kicker": "Cherry Blossom",
+      "headline": "Shedeur Sanders outscored the starter by 0.04",
+      "roster_ids": [4],
+      "body": "Shedeur Sanders scored 14.68 on Cherry Blossom’s bench. Trevor Lawrence started and scored 14.64. That one is a rounding error. Travis Kelce’s 12.0 and the Baltimore Ravens D/ST’s 10.0 on the same bench are bigger, and Parker Washington’s 1.4 at flex is the biggest of all."
     },
     {
       "kicker": "Poochinski",
-      "headline": "Fernando Mendoza outscored the starter",
-      "roster_ids": [
-        2
-      ],
-      "body": "At the early break, the bench call on Fernando Mendoza looked right. Then Mendoza finished with 11.24 on Poochinski’s bench, while Caleb Williams started and scored 7.4. It hasn’t cost anything yet. Dak Prescott and the Dallas stack get the chance to make sure it never does."
-    },
-    {
-      "kicker": "Bench Beat",
-      "headline": "Bo Nix outscored both Bad things QBs",
-      "roster_ids": [
-        5
-      ],
-      "body": "Bo Nix scored 18.44 on Bad things man bad things’ bench. The two starters, C.J. Stroud (14.06) and Kirk Cousins (14.34), both came in under him. At 160.4 nobody was auditing the bench this afternoon. If Nabers goes off on Monday, the audit starts."
+      "headline": "Aubrey’s waiver claim paid off on cue",
+      "roster_ids": [2],
+      "body": "Poochinski swapped Cairo Santos for Brandon Aubrey at 12:11 a.m. Wednesday so the kicker would ride with the Sunday night stack. Aubrey scored 8.0 on a 7.72 projection. The bench still has a footnote: Fernando Mendoza scored 11.24 there while Caleb Williams started and scored 7.4. It hasn’t cost anything, and after tonight it probably won’t."
     }
   ],
   "previews": {
     "w16-m1": {
-      "headline": "Six against six, all of it after dark",
-      "blurb": "Cherry Blossom 48.3, Poochinski 38.5. Live projection 140.35 to 133.07, 58.7% Poochinski. The Dallas stack goes tonight against Cherry Blossom’s Lawrence and Washington; Monday’s Detroit split settles it.",
+      "headline": "Two against four, all from one offense",
+      "blurb": "Poochinski 85.48, Cherry Blossom 64.34. Monday: Gibbs and LaPorta (38.1 projected) against Goff, Jameson Williams, Bates and the Detroit Lions D/ST (46.91). Live projection 123.58 to 111.25, 71% Poochinski.",
       "pick": 2
     },
     "w16-m2": {
-      "headline": "One receiver against 160.4",
-      "blurb": "Bad things man bad things is done at 160.4. deeboliciouskins has 138.66 and Malik Nabers left on Monday night, projected for 16.42. Live projection 160.4 to 155.08, 70.5% Bad things.",
+      "headline": "Malik Nabers against 160.4",
+      "blurb": "Bad things man bad things is done at 160.4. deeboliciouskins has 138.66 and Nabers left, projected for 16.35. Live projection 160.4 to 155.01, 70.8% Bad things.",
       "pick": 5
     },
     "w16-m3": {
-      "headline": "A kicker tonight, St. Brown on Monday",
-      "blurb": "AB81 105.56, Maye I touch your TDs? 100.7. AB81 has Cam Little tonight; Maye has Amon-Ra St. Brown on Monday. Live projection 119.01 to 113.71, 65.6% Maye.",
-      "pick": 3
+      "headline": "St. Brown needs 22.86",
+      "blurb": "AB81 is finished at 123.56 after Cam Little’s 18.0. Maye I touch your TDs? has 100.7 and Amon-Ra St. Brown, projected for 18.3 and Questionable. Live projection 123.56 to 119.0, 66.1% AB81.",
+      "pick": 8
     }
   },
   "decision_notes": {
     "w16-r3-s7": {
-      "headline": "Fifth place may hang on St. Brown’s ribs",
-      "blurb": "Amon-Ra St. Brown is still Questionable with a ribs injury and still in Maye’s flex at 18.31 projected. The fallback is Malachi Fields at 8.79. The call has until 5:15 p.m. Monday, and now it matters: Maye trails AB81 and St. Brown is the only player it has left."
+      "headline": "St. Brown or Fields, and now Maye needs 22.86",
+      "blurb": "Amon-Ra St. Brown is still Questionable with a ribs injury and still in Maye’s flex at 18.3 projected. The fallback is Malachi Fields at 8.79. The call has until 5:15 p.m. Monday. If St. Brown plays, he’s the only realistic way to 22.86; if he doesn’t, Fields would need the game of his life. I’d ride St. Brown as long as he’s active."
     }
   },
   "alert_notes": {},
   "trending_notes": {
-    "12499": "Elic Ayomanor: one of the most-added receivers on Sleeper. Bad things man bad things added him at 9:38 a.m. today, and he finished with 7.2 on a 13.04 projection.",
+    "DET": "Detroit Lions D/ST: trending up, and Cherry Blossom starts it Monday needing a big night. It also faces deeboliciouskins’ Malik Nabers.",
+    "13285": "Malachi Fields: trending up, and he’s Maye’s fallback if Amon-Ra St. Brown can’t go on Monday. Projected for 8.79.",
     "13269": "Fernando Mendoza: trending up, and he scored 11.24 on Poochinski’s bench while Caleb Williams started and scored 7.4.",
-    "DET": "Detroit Lions D/ST: trending up, and Cherry Blossom starts it in the semifinal on Monday night.",
-    "13285": "Malachi Fields: trending up, and he’s Maye’s fallback if Amon-Ra St. Brown can’t go on Monday.",
+    "12499": "Elic Ayomanor: one of the most-added receivers on Sleeper. Bad things man bad things added him at 9:38 a.m. today, and he finished with 7.2 on a 13.04 projection.",
+    "12472": "Raheim Sanders: one of the most-dropped backs on Sleeper. He scored 1.4 on Poochinski’s bench.",
     "12534": "Kyle Monangai: one of the most-dropped players on Sleeper. He’s Out and on deeboliciouskins’ bench."
   },
   "move_grades": {
     "2026-12-27-m1": {
       "grade": "A",
       "blurb": "Pat Bryant for the Pittsburgh Steelers D/ST. Bryant scored 27.1 on a 14.31 projection, the top score on a Bad things roster that finished at 160.4. Move of the week."
+    },
+    "2026-12-27-m4": {
+      "grade": "B+",
+      "blurb": "Cairo Santos out, Brandon Aubrey in, and the kicker joined Poochinski’s Sunday night stack. Aubrey scored 8.0 on a 7.72 projection in the window that flipped the semifinal."
     },
     "2026-12-27-m8": {
       "grade": "C",
@@ -119,23 +99,23 @@
     "2026-12-27-m3": {
       "grade": "B",
       "blurb": "Emanuel Wilson for Emeka Egbuka. Wilson scored 13.9, all of it on the bench, but depth in a semifinal isn’t nothing."
-    },
-    "2026-12-27-m4": {
-      "grade": "B",
-      "blurb": "Poochinski swaps Cairo Santos for Brandon Aubrey, and the kicker joins the Dallas stack tonight. Small upgrade, on theme."
     }
   },
   "external_facts": [
     {
-      "claim": "The after-early update had Bad things man bad things leading deeboliciouskins 154.7 to 104.04 with a 78.2% win probability, Cherry Blossom at 54% against Poochinski, and Maye I touch your TDs? at 91.2% against AB81; Pollard had 0.6 and Mahomes 0.12 at that point",
-      "source": "content/daily/2026-12-27/stories.json and facts.json, after_early version (commit 78bbb3d)"
+      "claim": "The after-late update had Cherry Blossom leading Poochinski 48.3 to 38.5 with Poochinski at 58.7%, AB81 leading Maye I touch your TDs? 105.56 to 100.7 with Maye at 65.6%",
+      "source": "content/daily/2026-12-27/stories.json, after_late version (commit e4699ad)"
     },
     {
-      "claim": "deeboliciouskins trails Bad things man bad things by 21.74 (160.4 minus 138.66)",
-      "source": "computed from live scores in content/daily/2026-12-27/facts.json"
+      "claim": "Cherry Blossom trailed by 9.8 entering Sunday night (48.3 minus 38.5); Poochinski scored 46.98 in the window (85.48 minus 38.5: Prescott 21.88, Lamb 11.2, Javonte Williams 5.9, Aubrey 8.0) and Cherry Blossom 16.04 (Lawrence 14.64, Washington 1.4), a 30.94-point swing; Poochinski now leads by 21.14",
+      "source": "computed from live scores in content/daily/2026-12-27/facts.json and the after_late version"
     },
     {
-      "claim": "Jacksonville at Dallas is the Sunday night game and New York Giants at Detroit is Monday night",
+      "claim": "Cherry Blossom's remaining players project 8.81 more than Poochinski's (46.91 minus 38.1); deeboliciouskins trails by 21.74 (160.4 minus 138.66); Maye I touch your TDs? trails by 22.86 (123.56 minus 100.7)",
+      "source": "computed from content/daily/2026-12-27/facts.json"
+    },
+    {
+      "claim": "Jacksonville at Dallas was the Sunday night game and New York Giants at Detroit is Monday night",
       "source": "nflverse schedule, data/raw/games.csv (2026 week 16)"
     }
   ]
